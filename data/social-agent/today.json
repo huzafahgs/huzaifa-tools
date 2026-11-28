@@ -1,12 +1,12 @@
 {
-  "id": "2026-11-28-url-slug-generator",
-  "date": "2026-11-28",
+  "id": "2026-11-29-morse-code-converter",
+  "date": "2026-11-29",
   "version": 2,
   "tool": {
-    "name": "URL Slug Generator",
-    "slug": "url-slug-generator",
+    "name": "Morse Code Converter",
+    "slug": "morse-code-converter",
     "category": "Text",
-    "description": "Generate URL-friendly slugs."
+    "description": "Convert text to Morse code."
   },
   "lesson": {
     "hook": "Working through a text task?",
@@ -15,11 +15,11 @@
     "check": "Check the result against the requirements of your task.",
     "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "Generate URL-friendly slugs."
+      "Convert text to Morse code."
     ]
   },
   "score": {
-    "total": 7.99,
+    "total": 8,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,34 +37,24 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Draft Page Meta Tags, Then Verify the Rendered Head",
-      "slug": "draft-and-verify-page-meta-tags",
-      "primaryKeyword": "meta tag generator"
-    },
-    {
-      "title": "Percent-Encode a URL Component Without Breaking the Whole Address",
-      "slug": "percent-encode-a-url-component",
-      "primaryKeyword": "url encoder/decoder"
-    },
-    {
-      "title": "Create a Readable URL Slug and Plan for Its Future",
-      "slug": "create-a-readable-url-slug",
-      "primaryKeyword": "url slug generator"
+      "title": "Turn Text into Written Morse Code and Check the Separators",
+      "slug": "turn-text-into-written-morse-code",
+      "primaryKeyword": "morse code converter"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_social",
   "facebook": {
-    "title": "Work through a small text task and check the result: URL Slug Generator",
+    "title": "Work through a small text task and check the result: Morse Code Converter",
     "hook": "Working through a text task?",
-    "message": "QUICK WALKTHROUGH · URL Slug Generator\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
-    "caption": "QUICK WALKTHROUGH · URL Slug Generator\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
+    "message": "QUICK WALKTHROUGH · Morse Code Converter\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
+    "caption": "QUICK WALKTHROUGH · Morse Code Converter\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
     "keywords": [
-      "URL Slug Generator",
+      "Morse Code Converter",
       "Text tool",
       "Huzaifa Tools",
-      "url",
-      "slug",
-      "generator",
+      "morse",
+      "code",
+      "converter",
       "step by step",
       "online utility"
     ],
@@ -73,7 +63,7 @@
       "#TextTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -85,8 +75,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
       },
       {
         "seconds": "7–14",
@@ -109,16 +99,16 @@
     ]
   },
   "instagram": {
-    "title": "Working through a text task · URL Slug Generator",
+    "title": "Working through a text task · Morse Code Converter",
     "hook": "Working through a text task?",
-    "caption": "Working through a text task? Here is a short, practical demo of URL Slug Generator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
+    "caption": "Working through a text task? Here is a short, practical demo of Morse Code Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
     "keywords": [
-      "URL Slug Generator",
+      "Morse Code Converter",
       "Text tool",
       "Huzaifa Tools",
-      "url",
-      "slug",
-      "generator",
+      "morse",
+      "code",
+      "converter",
       "quick tutorial",
       "practical tip"
     ],
@@ -128,7 +118,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -140,8 +130,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
       },
       {
         "seconds": "7–14",
@@ -162,20 +152,20 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-11-28-url-slug-generator.jpg"
+    "imagePath": "assets/2026-11-29-morse-code-converter.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Working through a text task | URL Slug Generator #Shorts",
+    "title": "Working through a text task | Morse Code Converter #Shorts",
     "hook": "Working through a text task?",
-    "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
+    "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
     "keywords": [
-      "URL Slug Generator",
+      "Morse Code Converter",
       "Text tool",
       "Huzaifa Tools",
-      "url",
-      "slug",
-      "generator",
+      "morse",
+      "code",
+      "converter",
       "how to",
       "short tutorial"
     ],
@@ -185,7 +175,7 @@
       "#TextTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-slug-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261128&utm_content=url-slug-generator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -196,8 +186,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
       },
       {
         "seconds": "7–14",
@@ -241,8 +231,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
       },
       {
         "seconds": "7–14",
@@ -274,8 +264,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
         },
         {
           "seconds": "7–14",
@@ -306,8 +296,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
         },
         {
           "seconds": "7–14",
@@ -338,8 +328,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Slug Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Slug Generator."
+          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
         },
         {
           "seconds": "7–14",
@@ -363,13 +353,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-11-28-url-slug-generator.jpg",
-    "alt": "URL Slug Generator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-11-29-morse-code-converter.jpg",
+    "alt": "Morse Code Converter practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-11-27T21:45:51.429Z",
+  "createdAt": "2026-11-28T20:41:19.135Z",
   "contentHashes": {
-    "facebook": "ff23dcd5",
-    "instagram": "60064989",
-    "youtube": "d5ee0816"
+    "facebook": "48f13097",
+    "instagram": "be1aad2a",
+    "youtube": "54e92415"
   }
 }
