@@ -1,12 +1,12 @@
 {
-  "id": "2026-11-29-morse-code-converter",
-  "date": "2026-11-29",
+  "id": "2026-11-30-csv-to-json",
+  "date": "2026-11-30",
   "version": 2,
   "tool": {
-    "name": "Morse Code Converter",
-    "slug": "morse-code-converter",
+    "name": "CSV to JSON",
+    "slug": "csv-to-json",
     "category": "Text",
-    "description": "Convert text to Morse code."
+    "description": "Convert CSV data to JSON format."
   },
   "lesson": {
     "hook": "Working through a text task?",
@@ -15,7 +15,7 @@
     "check": "Check the result against the requirements of your task.",
     "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "Convert text to Morse code."
+      "Convert CSV data to JSON format."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 1,
+        "relatedArticleCount": 2,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,24 +37,29 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Turn Text into Written Morse Code and Check the Separators",
-      "slug": "turn-text-into-written-morse-code",
-      "primaryKeyword": "morse code converter"
+      "title": "Convert Flat JSON to CSV: Columns, Quoting, and Spreadsheet Checks",
+      "slug": "json-to-csv-flat-data",
+      "primaryKeyword": "convert flat JSON to CSV"
+    },
+    {
+      "title": "CSV Rows to JSON Objects: Headers, Quotes and Type Checks",
+      "slug": "csv-rows-to-json-objects",
+      "primaryKeyword": "csv to json"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_social",
   "facebook": {
-    "title": "Work through a small text task and check the result: Morse Code Converter",
+    "title": "Work through a small text task and check the result: CSV to JSON",
     "hook": "Working through a text task?",
-    "message": "QUICK WALKTHROUGH · Morse Code Converter\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
-    "caption": "QUICK WALKTHROUGH · Morse Code Converter\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
+    "message": "QUICK WALKTHROUGH · CSV to JSON\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
+    "caption": "QUICK WALKTHROUGH · CSV to JSON\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
     "keywords": [
-      "Morse Code Converter",
+      "CSV to JSON",
       "Text tool",
       "Huzaifa Tools",
-      "morse",
-      "code",
-      "converter",
+      "csv",
+      "to",
+      "json",
       "step by step",
       "online utility"
     ],
@@ -63,7 +68,7 @@
       "#TextTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -75,8 +80,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+        "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using CSV to JSON."
       },
       {
         "seconds": "7–14",
@@ -99,16 +104,16 @@
     ]
   },
   "instagram": {
-    "title": "Working through a text task · Morse Code Converter",
+    "title": "Working through a text task · CSV to JSON",
     "hook": "Working through a text task?",
-    "caption": "Working through a text task? Here is a short, practical demo of Morse Code Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
+    "caption": "Working through a text task? Here is a short, practical demo of CSV to JSON.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
     "keywords": [
-      "Morse Code Converter",
+      "CSV to JSON",
       "Text tool",
       "Huzaifa Tools",
-      "morse",
-      "code",
-      "converter",
+      "csv",
+      "to",
+      "json",
       "quick tutorial",
       "practical tip"
     ],
@@ -118,7 +123,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -130,8 +135,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+        "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using CSV to JSON."
       },
       {
         "seconds": "7–14",
@@ -152,20 +157,20 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-11-29-morse-code-converter.jpg"
+    "imagePath": "assets/2026-11-30-csv-to-json.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Working through a text task | Morse Code Converter #Shorts",
+    "title": "Working through a text task | CSV to JSON #Shorts",
     "hook": "Working through a text task?",
-    "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
+    "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
     "keywords": [
-      "Morse Code Converter",
+      "CSV to JSON",
       "Text tool",
       "Huzaifa Tools",
-      "morse",
-      "code",
-      "converter",
+      "csv",
+      "to",
+      "json",
       "how to",
       "short tutorial"
     ],
@@ -175,7 +180,7 @@
       "#TextTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/morse-code-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261129&utm_content=morse-code-converter_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/csv-to-json?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261130&utm_content=csv-to-json_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -186,8 +191,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+        "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using CSV to JSON."
       },
       {
         "seconds": "7–14",
@@ -231,8 +236,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+        "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using CSV to JSON."
       },
       {
         "seconds": "7–14",
@@ -264,8 +269,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+          "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using CSV to JSON."
         },
         {
           "seconds": "7–14",
@@ -296,8 +301,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+          "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using CSV to JSON."
         },
         {
           "seconds": "7–14",
@@ -328,8 +333,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Morse Code Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Morse Code Converter."
+          "visual": "Open the real Huzaifa Tools page for CSV to JSON and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using CSV to JSON."
         },
         {
           "seconds": "7–14",
@@ -353,13 +358,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-11-29-morse-code-converter.jpg",
-    "alt": "Morse Code Converter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-11-30-csv-to-json.jpg",
+    "alt": "CSV to JSON practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-11-28T20:41:19.135Z",
+  "createdAt": "2026-11-29T21:04:57.056Z",
   "contentHashes": {
-    "facebook": "48f13097",
-    "instagram": "be1aad2a",
-    "youtube": "54e92415"
+    "facebook": "760a5a3",
+    "instagram": "b5b8bbea",
+    "youtube": "407e077b"
   }
 }
