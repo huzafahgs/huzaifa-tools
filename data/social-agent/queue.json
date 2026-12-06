@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T21:03:41.295Z",
+  "generatedAt": "2026-12-06T21:01:47.839Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-06",
-    "end": "2027-01-04",
+    "start": "2026-12-07",
+    "end": "2027-01-05",
     "days": 30
   },
   "evidenceStatus": {
@@ -13,11 +13,11 @@
     "registeredToolInventory": 116
   },
   "categoryDistribution": {
-    "Text": 2,
     "Developer": 5,
+    "Text": 1,
     "Calculator": 4,
     "Converter": 2,
-    "SEO": 1,
+    "SEO": 2,
     "Security": 2,
     "Business": 2,
     "Finance": 1,
@@ -29,371 +29,6 @@
     "Utility": 2
   },
   "items": [
-    {
-      "id": "2026-12-06-lorem-ipsum-generator",
-      "date": "2026-12-06",
-      "version": 2,
-      "tool": {
-        "name": "Lorem Ipsum Generator",
-        "slug": "lorem-ipsum-generator",
-        "category": "Text",
-        "description": "Generate clean placeholder text for designs and drafts."
-      },
-      "lesson": {
-        "hook": "Working through a text task?",
-        "problem": "Work through a small text task and check the result",
-        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-        "check": "Check the result against the requirements of your task.",
-        "takeaway": "Check the result against the requirements of your task.",
-        "factualBasis": [
-          "Generate clean placeholder text for designs and drafts."
-        ]
-      },
-      "score": {
-        "total": 8,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 1,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Use Lorem Ipsum to Test Layout, Then Replace It with Real Copy",
-          "slug": "lorem-ipsum-for-layout-testing",
-          "primaryKeyword": "lorem ipsum generator"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_social",
-      "facebook": {
-        "title": "Work through a small text task and check the result: Lorem Ipsum Generator",
-        "hook": "Working through a text task?",
-        "message": "QUICK WALKTHROUGH · Lorem Ipsum Generator\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
-        "caption": "QUICK WALKTHROUGH · Lorem Ipsum Generator\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
-        "keywords": [
-          "Lorem Ipsum Generator",
-          "Text tool",
-          "Huzaifa Tools",
-          "lorem",
-          "ipsum",
-          "generator",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#TextTools"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Working through a text task?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Working through a text task · Lorem Ipsum Generator",
-        "hook": "Working through a text task?",
-        "caption": "Working through a text task? Here is a short, practical demo of Lorem Ipsum Generator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
-        "keywords": [
-          "Lorem Ipsum Generator",
-          "Text tool",
-          "Huzaifa Tools",
-          "lorem",
-          "ipsum",
-          "generator",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#TextTools",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Working through a text task?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-06-lorem-ipsum-generator.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Working through a text task | Lorem Ipsum Generator #Shorts",
-        "hook": "Working through a text task?",
-        "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
-        "keywords": [
-          "Lorem Ipsum Generator",
-          "Text tool",
-          "Huzaifa Tools",
-          "lorem",
-          "ipsum",
-          "generator",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#TextTools"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/lorem-ipsum-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261206&utm_content=lorem-ipsum-generator_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Working through a text task?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Working through a text task?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Working through a text task?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Working through a text task?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Working through a text task?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Lorem Ipsum Generator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Lorem Ipsum Generator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-06-lorem-ipsum-generator.jpg",
-        "alt": "Lorem Ipsum Generator practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-05T21:03:41.241Z",
-      "contentHashes": {
-        "facebook": "e1ecbd4e",
-        "instagram": "2c6447b3",
-        "youtube": "7acdb1e9"
-      }
-    },
     {
       "id": "2026-12-07-css-minifier",
       "date": "2026-12-07",
@@ -754,7 +389,7 @@
         "imagePath": "assets/2026-12-07-css-minifier.jpg",
         "alt": "CSS Minifier practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.245Z",
+      "createdAt": "2026-12-06T21:01:47.779Z",
       "contentHashes": {
         "facebook": "834c0f1",
         "instagram": "15174427",
@@ -782,7 +417,7 @@
         ]
       },
       "score": {
-        "total": -26.01,
+        "total": 7.99,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -794,7 +429,7 @@
             "relatedArticleCount": 3,
             "editorialGapBoost": 0
           },
-          "categoryBalancePenalty": 34
+          "categoryBalancePenalty": 0
         }
       },
       "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
@@ -1129,7 +764,7 @@
         "imagePath": "assets/2026-12-08-text-diff-checker.jpg",
         "alt": "Text Diff Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.248Z",
+      "createdAt": "2026-12-06T21:01:47.782Z",
       "contentHashes": {
         "facebook": "d8bcd66b",
         "instagram": "97758ea0",
@@ -1491,7 +1126,7 @@
         "imagePath": "assets/2026-12-09-mortgage-calculator.jpg",
         "alt": "Mortgage Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.249Z",
+      "createdAt": "2026-12-06T21:01:47.785Z",
       "contentHashes": {
         "facebook": "408265f7",
         "instagram": "ab8e8785",
@@ -1863,7 +1498,7 @@
         "imagePath": "assets/2026-12-10-energy-converter.jpg",
         "alt": "Energy Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.250Z",
+      "createdAt": "2026-12-06T21:01:47.788Z",
       "contentHashes": {
         "facebook": "7c3a99ff",
         "instagram": "a52ef9c2",
@@ -2225,7 +1860,7 @@
         "imagePath": "assets/2026-12-11-javascript-minifier.jpg",
         "alt": "JavaScript Minifier practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.252Z",
+      "createdAt": "2026-12-06T21:01:47.789Z",
       "contentHashes": {
         "facebook": "5fa3727f",
         "instagram": "d91cae84",
@@ -2600,7 +2235,7 @@
         "imagePath": "assets/2026-12-12-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.253Z",
+      "createdAt": "2026-12-06T21:01:47.791Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "3828c781",
@@ -2972,7 +2607,7 @@
         "imagePath": "assets/2026-12-13-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.255Z",
+      "createdAt": "2026-12-06T21:01:47.794Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "c0942664",
@@ -3339,7 +2974,7 @@
         "imagePath": "assets/2026-12-14-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.257Z",
+      "createdAt": "2026-12-06T21:01:47.796Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "a3133337",
@@ -3706,7 +3341,7 @@
         "imagePath": "assets/2026-12-15-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.260Z",
+      "createdAt": "2026-12-06T21:01:47.798Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "d0b9bcbb",
@@ -4073,7 +3708,7 @@
         "imagePath": "assets/2026-12-16-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.265Z",
+      "createdAt": "2026-12-06T21:01:47.801Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "72bccd5a",
@@ -4435,7 +4070,7 @@
         "imagePath": "assets/2026-12-17-tip-calculator.jpg",
         "alt": "Tip Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.266Z",
+      "createdAt": "2026-12-06T21:01:47.802Z",
       "contentHashes": {
         "facebook": "ce17cefa",
         "instagram": "4096058f",
@@ -4802,7 +4437,7 @@
         "imagePath": "assets/2026-12-18-currency-converter.jpg",
         "alt": "Currency Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.267Z",
+      "createdAt": "2026-12-06T21:01:47.804Z",
       "contentHashes": {
         "facebook": "b882d682",
         "instagram": "6907a19f",
@@ -5174,7 +4809,7 @@
         "imagePath": "assets/2026-12-19-xml-formatter.jpg",
         "alt": "XML Formatter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.268Z",
+      "createdAt": "2026-12-06T21:01:47.805Z",
       "contentHashes": {
         "facebook": "b6086466",
         "instagram": "b144915d",
@@ -5541,7 +5176,7 @@
         "imagePath": "assets/2026-12-20-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.270Z",
+      "createdAt": "2026-12-06T21:01:47.807Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "6bca424d",
@@ -5916,7 +5551,7 @@
         "imagePath": "assets/2026-12-21-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.272Z",
+      "createdAt": "2026-12-06T21:01:47.809Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "66329baf",
@@ -6280,7 +5915,7 @@
         "imagePath": "assets/2026-12-22-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.274Z",
+      "createdAt": "2026-12-06T21:01:47.812Z",
       "contentHashes": {
         "facebook": "ab18519f",
         "instagram": "75342da5",
@@ -6652,7 +6287,7 @@
         "imagePath": "assets/2026-12-23-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.276Z",
+      "createdAt": "2026-12-06T21:01:47.814Z",
       "contentHashes": {
         "facebook": "a7403c75",
         "instagram": "300fa7a",
@@ -7024,7 +6659,7 @@
         "imagePath": "assets/2026-12-24-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.278Z",
+      "createdAt": "2026-12-06T21:01:47.817Z",
       "contentHashes": {
         "facebook": "cc5f4178",
         "instagram": "13f17793",
@@ -7396,7 +7031,7 @@
         "imagePath": "assets/2026-12-25-discount-calculator.jpg",
         "alt": "Discount Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.279Z",
+      "createdAt": "2026-12-06T21:01:47.818Z",
       "contentHashes": {
         "facebook": "3bc8c56e",
         "instagram": "c3656a14",
@@ -7760,7 +7395,7 @@
         "imagePath": "assets/2026-12-26-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.280Z",
+      "createdAt": "2026-12-06T21:01:47.820Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "b9a8f6f3",
@@ -8135,7 +7770,7 @@
         "imagePath": "assets/2026-12-27-xml-to-json.jpg",
         "alt": "XML to JSON Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.282Z",
+      "createdAt": "2026-12-06T21:01:47.821Z",
       "contentHashes": {
         "facebook": "bca75d9f",
         "instagram": "a98c2bdd",
@@ -8507,7 +8142,7 @@
         "imagePath": "assets/2026-12-28-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.283Z",
+      "createdAt": "2026-12-06T21:01:47.823Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "6fae4be1",
@@ -8874,7 +8509,7 @@
         "imagePath": "assets/2026-12-29-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.286Z",
+      "createdAt": "2026-12-06T21:01:47.826Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "b29b5506",
@@ -9246,7 +8881,7 @@
         "imagePath": "assets/2026-12-30-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.288Z",
+      "createdAt": "2026-12-06T21:01:47.829Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "5b04e5b3",
@@ -9621,7 +9256,7 @@
         "imagePath": "assets/2026-12-31-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.290Z",
+      "createdAt": "2026-12-06T21:01:47.831Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "b230d52a",
@@ -9993,7 +9628,7 @@
         "imagePath": "assets/2027-01-01-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.291Z",
+      "createdAt": "2026-12-06T21:01:47.833Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "56900649",
@@ -10365,7 +10000,7 @@
         "imagePath": "assets/2027-01-02-markup-calculator.jpg",
         "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.292Z",
+      "createdAt": "2026-12-06T21:01:47.834Z",
       "contentHashes": {
         "facebook": "8333a20d",
         "instagram": "3a4f298d",
@@ -10730,7 +10365,7 @@
         "imagePath": "assets/2027-01-03-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.294Z",
+      "createdAt": "2026-12-06T21:01:47.836Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "be1922f9",
@@ -11105,11 +10740,376 @@
         "imagePath": "assets/2027-01-04-json-to-xml.jpg",
         "alt": "JSON to XML Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-05T21:03:41.295Z",
+      "createdAt": "2026-12-06T21:01:47.837Z",
       "contentHashes": {
         "facebook": "1c892e61",
         "instagram": "ce84c04b",
         "youtube": "7d968e51"
+      }
+    },
+    {
+      "id": "2027-01-05-robots-txt-generator",
+      "date": "2027-01-05",
+      "version": 2,
+      "tool": {
+        "name": "Robots.txt Generator",
+        "slug": "robots-txt-generator",
+        "category": "SEO",
+        "description": "Create clean robots.txt rules for search engines."
+      },
+      "lesson": {
+        "hook": "Need a quick way to create clean robots.txt rules for search engines?",
+        "problem": "Create clean robots.txt rules for search engines",
+        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
+        "check": "Check the result against the requirements of your task.",
+        "takeaway": "Check the result against the requirements of your task.",
+        "factualBasis": [
+          "Create clean robots.txt rules for search engines."
+        ]
+      },
+      "score": {
+        "total": -29.11,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 1,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 34
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Draft robots.txt Rules Without Accidentally Blocking Useful Content",
+          "slug": "draft-robots-txt-without-blocking-content",
+          "primaryKeyword": "robots.txt generator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_social",
+      "facebook": {
+        "title": "Create clean robots.txt rules for search engines: Robots.txt Generator",
+        "hook": "Need a quick way to create clean robots.txt rules for search engines?",
+        "message": "QUICK WALKTHROUGH · Robots.txt Generator\n\nCreate clean robots.txt rules for search engines.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SEOTools",
+        "caption": "QUICK WALKTHROUGH · Robots.txt Generator\n\nCreate clean robots.txt rules for search engines.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SEOTools",
+        "keywords": [
+          "Robots.txt Generator",
+          "SEO tool",
+          "Huzaifa Tools",
+          "robots",
+          "txt",
+          "generator",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SEOTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need a quick way to create clean robots.txt rules for search engines · Robots.txt Generator",
+        "hook": "Need a quick way to create clean robots.txt rules for search engines?",
+        "caption": "Need a quick way to create clean robots.txt rules for search engines? Here is a short, practical demo of Robots.txt Generator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SEOTools #QuickTutorial",
+        "keywords": [
+          "Robots.txt Generator",
+          "SEO tool",
+          "Huzaifa Tools",
+          "robots",
+          "txt",
+          "generator",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SEOTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-05-robots-txt-generator.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need a quick way to create clean robots.txt rules for search engines | Robots.txt Generator #Shorts",
+        "hook": "Need a quick way to create clean robots.txt rules for search engines?",
+        "description": "Create clean robots.txt rules for search engines. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SEOTools",
+        "keywords": [
+          "Robots.txt Generator",
+          "SEO tool",
+          "Huzaifa Tools",
+          "robots",
+          "txt",
+          "generator",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#SEOTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=robots-txt-generator_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to create clean robots.txt rules for search engines?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Robots.txt Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-05-robots-txt-generator.jpg",
+        "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-06T21:01:47.839Z",
+      "contentHashes": {
+        "facebook": "ebfd22c",
+        "instagram": "11d5cbe3",
+        "youtube": "9e41b387"
       }
     }
   ]
