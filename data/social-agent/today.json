@@ -1,25 +1,25 @@
 {
-  "id": "2026-12-08-text-diff-checker",
-  "date": "2026-12-08",
+  "id": "2026-12-09-mortgage-calculator",
+  "date": "2026-12-09",
   "version": 2,
   "tool": {
-    "name": "Text Diff Checker",
-    "slug": "text-diff-checker",
-    "category": "Text",
-    "description": "Compare two text blocks line by line."
+    "name": "Mortgage Calculator",
+    "slug": "mortgage-calculator",
+    "category": "Calculator",
+    "description": "Estimate monthly mortgage payments and total interest."
   },
   "lesson": {
-    "hook": "Working through a text task?",
-    "problem": "Work through a small text task and check the result",
-    "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-    "check": "Check the result against the requirements of your task.",
-    "takeaway": "Check the result against the requirements of your task.",
+    "hook": "Checking a calculation before you use it?",
+    "problem": "Estimate a result from your own inputs and check the assumptions",
+    "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
+    "check": "Check the inputs, units, rounding, and assumptions before using the result.",
+    "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
     "factualBasis": [
-      "Compare two text blocks line by line."
+      "Estimate monthly mortgage payments and total interest."
     ]
   },
   "score": {
-    "total": 7.99,
+    "total": 8,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,68 +37,57 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Character Counts: Spaces, Emoji and the Limit That Actually Applies",
-      "slug": "character-count-spaces-emoji-and-lines",
-      "primaryKeyword": "character counter"
-    },
-    {
-      "title": "JavaScript Minification: Inspect Simple Snippets Before Reusing Them",
-      "slug": "javascript-minification-snippet-limitations",
-      "primaryKeyword": "javascript minifier"
-    },
-    {
-      "title": "Test a JavaScript Regex with Matches and Counterexamples",
-      "slug": "test-javascript-regex-with-counterexamples",
-      "primaryKeyword": "regex tester"
+      "title": "Mortgage Principal and Interest Are Only Part of Home Costs",
+      "slug": "mortgage-principal-interest-and-home-costs",
+      "primaryKeyword": "mortgage calculator"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_social",
   "facebook": {
-    "title": "Work through a small text task and check the result: Text Diff Checker",
-    "hook": "Working through a text task?",
-    "message": "QUICK WALKTHROUGH · Text Diff Checker\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
-    "caption": "QUICK WALKTHROUGH · Text Diff Checker\n\nWork through a small text task and check the result.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TextTools",
+    "title": "Estimate a result from your own inputs and check the assumptions: Mortgage Calculator",
+    "hook": "Checking a calculation before you use it?",
+    "message": "QUICK WALKTHROUGH · Mortgage Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "caption": "QUICK WALKTHROUGH · Mortgage Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
     "keywords": [
-      "Text Diff Checker",
-      "Text tool",
+      "Mortgage Calculator",
+      "Calculator tool",
       "Huzaifa Tools",
-      "text",
-      "diff",
-      "checker",
+      "mortgage",
+      "calculator",
       "step by step",
       "online utility"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#TextTools"
+      "#Calculators"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Working through a text task?"
+        "voiceover": "Checking a calculation before you use it?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+        "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
       },
       {
         "seconds": "20–25",
@@ -109,51 +98,50 @@
     ]
   },
   "instagram": {
-    "title": "Working through a text task · Text Diff Checker",
-    "hook": "Working through a text task?",
-    "caption": "Working through a text task? Here is a short, practical demo of Text Diff Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TextTools #QuickTutorial",
+    "title": "Checking a calculation before you use it · Mortgage Calculator",
+    "hook": "Checking a calculation before you use it?",
+    "caption": "Checking a calculation before you use it? Here is a short, practical demo of Mortgage Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
     "keywords": [
-      "Text Diff Checker",
-      "Text tool",
+      "Mortgage Calculator",
+      "Calculator tool",
       "Huzaifa Tools",
-      "text",
-      "diff",
-      "checker",
+      "mortgage",
+      "calculator",
       "quick tutorial",
       "practical tip"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#TextTools",
+      "#Calculators",
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Working through a text task?"
+        "voiceover": "Checking a calculation before you use it?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+        "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
       },
       {
         "seconds": "20–25",
@@ -162,54 +150,53 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-08-text-diff-checker.jpg"
+    "imagePath": "assets/2026-12-09-mortgage-calculator.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Working through a text task | Text Diff Checker #Shorts",
-    "hook": "Working through a text task?",
-    "description": "Work through a small text task and check the result. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TextTools",
+    "title": "Checking a calculation before you use it | Mortgage Calculator #Shorts",
+    "hook": "Checking a calculation before you use it?",
+    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
     "keywords": [
-      "Text Diff Checker",
-      "Text tool",
+      "Mortgage Calculator",
+      "Calculator tool",
       "Huzaifa Tools",
-      "text",
-      "diff",
-      "checker",
+      "mortgage",
+      "calculator",
       "how to",
       "short tutorial"
     ],
     "hashtags": [
       "#Shorts",
       "#HuzaifaTools",
-      "#TextTools"
+      "#Calculators"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/text-diff-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261208&utm_content=text-diff-checker_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/mortgage-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261209&utm_content=mortgage-calculator_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Working through a text task?"
+        "voiceover": "Checking a calculation before you use it?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+        "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
       },
       {
         "seconds": "20–25",
@@ -236,25 +223,25 @@
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Working through a text task?"
+        "voiceover": "Checking a calculation before you use it?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+        "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
       },
       {
         "seconds": "20–25",
@@ -269,25 +256,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Working through a text task?"
+          "voiceover": "Checking a calculation before you use it?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+          "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
         },
         {
           "seconds": "20–25",
@@ -301,25 +288,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Working through a text task?"
+          "voiceover": "Checking a calculation before you use it?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+          "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
         },
         {
           "seconds": "20–25",
@@ -333,25 +320,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Working through a text task?"
+          "voiceover": "Checking a calculation before you use it?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Text Diff Checker and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Text Diff Checker."
+          "visual": "Open the real Huzaifa Tools page for Mortgage Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Mortgage Calculator."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
         },
         {
           "seconds": "20–25",
@@ -363,13 +350,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-08-text-diff-checker.jpg",
-    "alt": "Text Diff Checker practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-09-mortgage-calculator.jpg",
+    "alt": "Mortgage Calculator practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-08T02:43:46.827Z",
+  "createdAt": "2026-12-08T23:52:10.784Z",
   "contentHashes": {
-    "facebook": "d8bcd66b",
-    "instagram": "97758ea0",
-    "youtube": "12a11fbd"
+    "facebook": "408265f7",
+    "instagram": "ab8e8785",
+    "youtube": "159195f3"
   }
 }
