@@ -1,25 +1,25 @@
 {
-  "id": "2026-12-10-energy-converter",
-  "date": "2026-12-10",
+  "id": "2026-12-11-javascript-minifier",
+  "date": "2026-12-11",
   "version": 2,
   "tool": {
-    "name": "Energy Converter",
-    "slug": "energy-converter",
-    "category": "Converter",
-    "description": "Convert between energy units."
+    "name": "JavaScript Minifier",
+    "slug": "javascript-minifier",
+    "category": "Developer",
+    "description": "Minify JavaScript safely for simple production snippets."
   },
   "lesson": {
-    "hook": "Need to convert a value?",
-    "problem": "Convert a value and confirm the output units or format",
-    "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-    "check": "Check the result against the requirements of your task.",
-    "takeaway": "Check the result against the requirements of your task.",
+    "hook": "Need to inspect a small sample?",
+    "problem": "Inspect a small, non-sensitive sample before using the output",
+    "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
+    "check": "Use a small, non-sensitive sample and inspect the output before using it.",
+    "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Convert between energy units."
+      "Minify JavaScript safely for simple production snippets."
     ]
   },
   "score": {
-    "total": 7.92,
+    "total": 7.98,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,67 +37,57 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "BMR Formula Estimates Are Different from Total Daily Energy Use",
-      "slug": "bmr-formula-estimate-versus-daily-energy",
-      "primaryKeyword": "bmr calculator"
-    },
-    {
-      "title": "Calorie Estimates: Activity Factors and Fixed Offsets Explained",
-      "slug": "calorie-estimates-activity-factors-and-fixed-offsets",
-      "primaryKeyword": "calorie calculator"
-    },
-    {
-      "title": "Energy Units: Joules, Kilowatt-Hours and Calories",
-      "slug": "energy-units-joules-kwh-and-calories",
-      "primaryKeyword": "energy converter"
+      "title": "JavaScript Minification: Inspect Simple Snippets Before Reusing Them",
+      "slug": "javascript-minification-snippet-limitations",
+      "primaryKeyword": "javascript minifier"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_social",
   "facebook": {
-    "title": "Convert a value and confirm the output units or format: Energy Converter",
-    "hook": "Need to convert a value?",
-    "message": "QUICK WALKTHROUGH · Energy Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
-    "caption": "QUICK WALKTHROUGH · Energy Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
+    "title": "Inspect a small, non-sensitive sample before using the output: JavaScript Minifier",
+    "hook": "Need to inspect a small sample?",
+    "message": "QUICK WALKTHROUGH · JavaScript Minifier\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · JavaScript Minifier\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Energy Converter",
-      "Converter tool",
+      "JavaScript Minifier",
+      "Developer tool",
       "Huzaifa Tools",
-      "energy",
-      "converter",
+      "javascript",
+      "minifier",
       "step by step",
       "online utility"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Converters"
+      "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Energy Converter."
+        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -108,50 +98,50 @@
     ]
   },
   "instagram": {
-    "title": "Need to convert a value · Energy Converter",
-    "hook": "Need to convert a value?",
-    "caption": "Need to convert a value? Here is a short, practical demo of Energy Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Converters #QuickTutorial",
+    "title": "Need to inspect a small sample · JavaScript Minifier",
+    "hook": "Need to inspect a small sample?",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of JavaScript Minifier.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "Energy Converter",
-      "Converter tool",
+      "JavaScript Minifier",
+      "Developer tool",
       "Huzaifa Tools",
-      "energy",
-      "converter",
+      "javascript",
+      "minifier",
       "quick tutorial",
       "practical tip"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Converters",
+      "#DeveloperTools",
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Energy Converter."
+        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -160,53 +150,53 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-10-energy-converter.jpg"
+    "imagePath": "assets/2026-12-11-javascript-minifier.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to convert a value | Energy Converter #Shorts",
-    "hook": "Need to convert a value?",
-    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Converters",
+    "title": "Need to inspect a small sample | JavaScript Minifier #Shorts",
+    "hook": "Need to inspect a small sample?",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Energy Converter",
-      "Converter tool",
+      "JavaScript Minifier",
+      "Developer tool",
       "Huzaifa Tools",
-      "energy",
-      "converter",
+      "javascript",
+      "minifier",
       "how to",
       "short tutorial"
     ],
     "hashtags": [
       "#Shorts",
       "#HuzaifaTools",
-      "#Converters"
+      "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Energy Converter."
+        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -233,25 +223,25 @@
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Energy Converter."
+        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -266,25 +256,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Energy Converter."
+          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -298,25 +288,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Energy Converter."
+          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -330,25 +320,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Energy Converter."
+          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -360,13 +350,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-10-energy-converter.jpg",
-    "alt": "Energy Converter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-11-javascript-minifier.jpg",
+    "alt": "JavaScript Minifier practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-10T03:51:55.300Z",
+  "createdAt": "2026-12-11T06:19:28.465Z",
   "contentHashes": {
-    "facebook": "7c3a99ff",
-    "instagram": "a52ef9c2",
-    "youtube": "79fe1239"
+    "facebook": "5fa3727f",
+    "instagram": "d91cae84",
+    "youtube": "1e307302"
   }
 }

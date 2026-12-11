@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T03:51:55.369Z",
+  "generatedAt": "2026-12-11T06:19:28.518Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-10",
-    "end": "2027-01-08",
+    "start": "2026-12-11",
+    "end": "2027-01-09",
     "days": 30
   },
   "evidenceStatus": {
@@ -13,13 +13,13 @@
     "registeredToolInventory": 116
   },
   "categoryDistribution": {
-    "Converter": 2,
     "Developer": 4,
     "Calculator": 4,
+    "Converter": 1,
     "Time": 2,
     "Number": 2,
     "Utility": 2,
-    "Security": 2,
+    "Security": 3,
     "Business": 3,
     "Finance": 1,
     "Health": 3,
@@ -28,378 +28,6 @@
     "SEO": 2
   },
   "items": [
-    {
-      "id": "2026-12-10-energy-converter",
-      "date": "2026-12-10",
-      "version": 2,
-      "tool": {
-        "name": "Energy Converter",
-        "slug": "energy-converter",
-        "category": "Converter",
-        "description": "Convert between energy units."
-      },
-      "lesson": {
-        "hook": "Need to convert a value?",
-        "problem": "Convert a value and confirm the output units or format",
-        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-        "check": "Check the result against the requirements of your task.",
-        "takeaway": "Check the result against the requirements of your task.",
-        "factualBasis": [
-          "Convert between energy units."
-        ]
-      },
-      "score": {
-        "total": 7.92,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 3,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "BMR Formula Estimates Are Different from Total Daily Energy Use",
-          "slug": "bmr-formula-estimate-versus-daily-energy",
-          "primaryKeyword": "bmr calculator"
-        },
-        {
-          "title": "Calorie Estimates: Activity Factors and Fixed Offsets Explained",
-          "slug": "calorie-estimates-activity-factors-and-fixed-offsets",
-          "primaryKeyword": "calorie calculator"
-        },
-        {
-          "title": "Energy Units: Joules, Kilowatt-Hours and Calories",
-          "slug": "energy-units-joules-kwh-and-calories",
-          "primaryKeyword": "energy converter"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_social",
-      "facebook": {
-        "title": "Convert a value and confirm the output units or format: Energy Converter",
-        "hook": "Need to convert a value?",
-        "message": "QUICK WALKTHROUGH · Energy Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
-        "caption": "QUICK WALKTHROUGH · Energy Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
-        "keywords": [
-          "Energy Converter",
-          "Converter tool",
-          "Huzaifa Tools",
-          "energy",
-          "converter",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Converters"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Energy Converter."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Need to convert a value · Energy Converter",
-        "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Energy Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Converters #QuickTutorial",
-        "keywords": [
-          "Energy Converter",
-          "Converter tool",
-          "Huzaifa Tools",
-          "energy",
-          "converter",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Converters",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Energy Converter."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-10-energy-converter.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Need to convert a value | Energy Converter #Shorts",
-        "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Converters",
-        "keywords": [
-          "Energy Converter",
-          "Converter tool",
-          "Huzaifa Tools",
-          "energy",
-          "converter",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#Converters"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/energy-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261210&utm_content=energy-converter_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Energy Converter."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Energy Converter."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Energy Converter."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Energy Converter."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Energy Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Energy Converter."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-10-energy-converter.jpg",
-        "alt": "Energy Converter practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-10T03:51:55.300Z",
-      "contentHashes": {
-        "facebook": "7c3a99ff",
-        "instagram": "a52ef9c2",
-        "youtube": "79fe1239"
-      }
-    },
     {
       "id": "2026-12-11-javascript-minifier",
       "date": "2026-12-11",
@@ -755,7 +383,7 @@
         "imagePath": "assets/2026-12-11-javascript-minifier.jpg",
         "alt": "JavaScript Minifier practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.307Z",
+      "createdAt": "2026-12-11T06:19:28.465Z",
       "contentHashes": {
         "facebook": "5fa3727f",
         "instagram": "d91cae84",
@@ -1117,7 +745,7 @@
         "imagePath": "assets/2026-12-12-tip-calculator.jpg",
         "alt": "Tip Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.311Z",
+      "createdAt": "2026-12-11T06:19:28.469Z",
       "contentHashes": {
         "facebook": "ce17cefa",
         "instagram": "c906c68a",
@@ -1125,8 +753,375 @@
       }
     },
     {
-      "id": "2026-12-13-stopwatch",
+      "id": "2026-12-13-currency-converter",
       "date": "2026-12-13",
+      "version": 2,
+      "tool": {
+        "name": "Currency Converter",
+        "slug": "currency-converter",
+        "category": "Converter",
+        "description": "Convert between currencies."
+      },
+      "lesson": {
+        "hook": "Need to convert a value?",
+        "problem": "Convert a value and confirm the output units or format",
+        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
+        "check": "Check the result against the requirements of your task.",
+        "takeaway": "Check the result against the requirements of your task.",
+        "factualBasis": [
+          "Convert between currencies."
+        ]
+      },
+      "score": {
+        "total": 7.99,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 8,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 2,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 0
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Fixed-Rate Currency Conversion: A Worked Example, Not a Live Quote",
+          "slug": "fixed-rate-currency-conversion-example",
+          "primaryKeyword": "currency converter"
+        },
+        {
+          "title": "Calculate Zakat with Gold or Silver Nisab: A Transparent Worksheet",
+          "slug": "calculate-zakat-gold-silver-nisab",
+          "primaryKeyword": "calculate Zakat with gold or silver nisab"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_social",
+      "facebook": {
+        "title": "Convert a value and confirm the output units or format: Currency Converter",
+        "hook": "Need to convert a value?",
+        "message": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
+        "caption": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
+        "keywords": [
+          "Currency Converter",
+          "Converter tool",
+          "Huzaifa Tools",
+          "currency",
+          "converter",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#Converters"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Currency Converter."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need to convert a value · Currency Converter",
+        "hook": "Need to convert a value?",
+        "caption": "Need to convert a value? Here is a short, practical demo of Currency Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Converters #QuickTutorial",
+        "keywords": [
+          "Currency Converter",
+          "Converter tool",
+          "Huzaifa Tools",
+          "currency",
+          "converter",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#Converters",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Currency Converter."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2026-12-13-currency-converter.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need to convert a value | Currency Converter #Shorts",
+        "hook": "Need to convert a value?",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Converters",
+        "keywords": [
+          "Currency Converter",
+          "Converter tool",
+          "Huzaifa Tools",
+          "currency",
+          "converter",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#Converters"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=currency-converter_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Currency Converter."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Currency Converter."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Currency Converter."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Currency Converter."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Currency Converter."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2026-12-13-currency-converter.jpg",
+        "alt": "Currency Converter practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-11T06:19:28.473Z",
+      "contentHashes": {
+        "facebook": "b882d682",
+        "instagram": "89350112",
+        "youtube": "638cbd22"
+      }
+    },
+    {
+      "id": "2026-12-14-stopwatch",
+      "date": "2026-12-14",
       "version": 2,
       "tool": {
         "name": "Stopwatch",
@@ -1145,7 +1140,7 @@
         ]
       },
       "score": {
-        "total": 4.99,
+        "total": 5,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 5,
@@ -1173,7 +1168,7 @@
           "primaryKeyword": "timer"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_social",
       "facebook": {
         "title": "Convert a value and confirm the output units or format: Stopwatch",
         "hook": "Need to convert a value?",
@@ -1192,7 +1187,7 @@
           "#TimeTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1230,7 +1225,7 @@
       "instagram": {
         "title": "Need to convert a value · Stopwatch",
         "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+        "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
         "keywords": [
           "Stopwatch",
           "Time tool",
@@ -1245,7 +1240,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -1279,13 +1274,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-13-stopwatch.jpg"
+        "imagePath": "assets/2026-12-14-stopwatch.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need to convert a value | Stopwatch #Shorts",
         "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
         "keywords": [
           "Stopwatch",
           "Time tool",
@@ -1300,7 +1295,7 @@
           "#TimeTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=stopwatch_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=stopwatch_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -1478,19 +1473,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-13-stopwatch.jpg",
+        "imagePath": "assets/2026-12-14-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.315Z",
+      "createdAt": "2026-12-11T06:19:28.475Z",
       "contentHashes": {
         "facebook": "ab18519f",
-        "instagram": "b424cf21",
-        "youtube": "afdd3719"
+        "instagram": "865042f4",
+        "youtube": "92cea8f2"
       }
     },
     {
-      "id": "2026-12-14-prime-checker",
-      "date": "2026-12-14",
+      "id": "2026-12-15-prime-checker",
+      "date": "2026-12-15",
       "version": 2,
       "tool": {
         "name": "Prime Number Checker",
@@ -1542,7 +1537,7 @@
           "primaryKeyword": "prime number checker"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_social",
       "facebook": {
         "title": "Convert a value and confirm the output units or format: Prime Number Checker",
         "hook": "Need to convert a value?",
@@ -1562,7 +1557,7 @@
           "#NumberTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1600,7 +1595,7 @@
       "instagram": {
         "title": "Need to convert a value · Prime Number Checker",
         "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Prime Number Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #NumberTools #QuickTutorial",
+        "caption": "Need to convert a value? Here is a short, practical demo of Prime Number Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #NumberTools #QuickTutorial",
         "keywords": [
           "Prime Number Checker",
           "Number tool",
@@ -1616,7 +1611,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -1650,13 +1645,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-14-prime-checker.jpg"
+        "imagePath": "assets/2026-12-15-prime-checker.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need to convert a value | Prime Number Checker #Shorts",
         "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #NumberTools",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #NumberTools",
         "keywords": [
           "Prime Number Checker",
           "Number tool",
@@ -1672,7 +1667,7 @@
           "#NumberTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=prime-checker_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=prime-checker_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -1850,19 +1845,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-14-prime-checker.jpg",
+        "imagePath": "assets/2026-12-15-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.317Z",
+      "createdAt": "2026-12-11T06:19:28.477Z",
       "contentHashes": {
         "facebook": "a7403c75",
-        "instagram": "24eb6a8",
-        "youtube": "b4698dae"
+        "instagram": "e33e5503",
+        "youtube": "648e0637"
       }
     },
     {
-      "id": "2026-12-15-distance-calculator",
-      "date": "2026-12-15",
+      "id": "2026-12-16-distance-calculator",
+      "date": "2026-12-16",
       "version": 2,
       "tool": {
         "name": "Distance Calculator",
@@ -1914,7 +1909,7 @@
           "primaryKeyword": "pace calculator"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_social",
       "facebook": {
         "title": "Calculate distance between coordinates: Distance Calculator",
         "hook": "Need a quick way to calculate distance between coordinates?",
@@ -1934,7 +1929,7 @@
           "#OnlineTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1972,7 +1967,7 @@
       "instagram": {
         "title": "Need a quick way to calculate distance between coordinates · Distance Calculator",
         "hook": "Need a quick way to calculate distance between coordinates?",
-        "caption": "Need a quick way to calculate distance between coordinates? Here is a short, practical demo of Distance Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #OnlineTools #QuickTutorial",
+        "caption": "Need a quick way to calculate distance between coordinates? Here is a short, practical demo of Distance Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #OnlineTools #QuickTutorial",
         "keywords": [
           "Distance Calculator",
           "Utility tool",
@@ -1988,7 +1983,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -2022,13 +2017,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-15-distance-calculator.jpg"
+        "imagePath": "assets/2026-12-16-distance-calculator.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need a quick way to calculate distance between coordinates | Distance Calculator #Shorts",
         "hook": "Need a quick way to calculate distance between coordinates?",
-        "description": "Calculate distance between coordinates. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #OnlineTools",
+        "description": "Calculate distance between coordinates. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #OnlineTools",
         "keywords": [
           "Distance Calculator",
           "Utility tool",
@@ -2044,7 +2039,7 @@
           "#OnlineTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=distance-calculator_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=distance-calculator_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -2222,384 +2217,14 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-15-distance-calculator.jpg",
+        "imagePath": "assets/2026-12-16-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.320Z",
+      "createdAt": "2026-12-11T06:19:28.479Z",
       "contentHashes": {
         "facebook": "cc5f4178",
-        "instagram": "7f800ebf",
-        "youtube": "64b9620e"
-      }
-    },
-    {
-      "id": "2026-12-16-password-strength-checker",
-      "date": "2026-12-16",
-      "version": 2,
-      "tool": {
-        "name": "Password Strength Checker",
-        "slug": "password-strength-checker",
-        "category": "Security",
-        "description": "Check password strength and get security suggestions."
-      },
-      "lesson": {
-        "hook": "Need to inspect a small sample?",
-        "problem": "Inspect a small, non-sensitive sample before using the output",
-        "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
-        "check": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
-        "takeaway": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
-        "factualBasis": [
-          "Check password strength and get security suggestions."
-        ]
-      },
-      "score": {
-        "total": 4.99,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 5,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 2,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Generate a Random Password and Keep the Account Workflow Complete",
-          "slug": "generate-a-random-password-and-store-it-safely",
-          "primaryKeyword": "password generator"
-        },
-        {
-          "title": "A Password Checklist Score Is Not a Security Verdict",
-          "slug": "password-checklist-score-is-not-a-security-verdict",
-          "primaryKeyword": "password strength checker"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_social",
-      "facebook": {
-        "title": "Inspect a small, non-sensitive sample before using the output: Password Strength Checker",
-        "hook": "Need to inspect a small sample?",
-        "message": "QUICK WALKTHROUGH · Password Strength Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
-        "caption": "QUICK WALKTHROUGH · Password Strength Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
-        "keywords": [
-          "Password Strength Checker",
-          "Security tool",
-          "Huzaifa Tools",
-          "password",
-          "strength",
-          "checker",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#SecurityTools"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Need to inspect a small sample · Password Strength Checker",
-        "hook": "Need to inspect a small sample?",
-        "caption": "Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
-        "keywords": [
-          "Password Strength Checker",
-          "Security tool",
-          "Huzaifa Tools",
-          "password",
-          "strength",
-          "checker",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#SecurityTools",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-16-password-strength-checker.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Need to inspect a small sample | Password Strength Checker #Shorts",
-        "hook": "Need to inspect a small sample?",
-        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
-        "keywords": [
-          "Password Strength Checker",
-          "Security tool",
-          "Huzaifa Tools",
-          "password",
-          "strength",
-          "checker",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#SecurityTools"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=password-strength-checker_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-16-password-strength-checker.jpg",
-        "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-10T03:51:55.322Z",
-      "contentHashes": {
-        "facebook": "7291e8fc",
-        "instagram": "7375934a",
-        "youtube": "d670bebd"
+        "instagram": "b8b0bdfa",
+        "youtube": "b8c9bc01"
       }
     },
     {
@@ -2623,7 +2248,7 @@
         ]
       },
       "score": {
-        "total": -26.08,
+        "total": -26.09,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -2967,7 +2592,7 @@
         "imagePath": "assets/2026-12-17-discount-calculator.jpg",
         "alt": "Discount Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.324Z",
+      "createdAt": "2026-12-11T06:19:28.480Z",
       "contentHashes": {
         "facebook": "3bc8c56e",
         "instagram": "91660901",
@@ -2975,30 +2600,30 @@
       }
     },
     {
-      "id": "2026-12-18-currency-converter",
+      "id": "2026-12-18-password-strength-checker",
       "date": "2026-12-18",
       "version": 2,
       "tool": {
-        "name": "Currency Converter",
-        "slug": "currency-converter",
-        "category": "Converter",
-        "description": "Convert between currencies."
+        "name": "Password Strength Checker",
+        "slug": "password-strength-checker",
+        "category": "Security",
+        "description": "Check password strength and get security suggestions."
       },
       "lesson": {
-        "hook": "Need to convert a value?",
-        "problem": "Convert a value and confirm the output units or format",
-        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-        "check": "Check the result against the requirements of your task.",
-        "takeaway": "Check the result against the requirements of your task.",
+        "hook": "Need to inspect a small sample?",
+        "problem": "Inspect a small, non-sensitive sample before using the output",
+        "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
+        "check": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
+        "takeaway": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
         "factualBasis": [
-          "Convert between currencies."
+          "Check password strength and get security suggestions."
         ]
       },
       "score": {
-        "total": -26.01,
+        "total": 4.97,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
-          "catalogUtility": 8,
+          "catalogUtility": 5,
           "searchConsole": null,
           "searchConsoleBoost": 0,
           "socialMetrics": null,
@@ -3007,68 +2632,69 @@
             "relatedArticleCount": 2,
             "editorialGapBoost": 0
           },
-          "categoryBalancePenalty": 34
+          "categoryBalancePenalty": 0
         }
       },
       "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
       "articleReferences": [
         {
-          "title": "Fixed-Rate Currency Conversion: A Worked Example, Not a Live Quote",
-          "slug": "fixed-rate-currency-conversion-example",
-          "primaryKeyword": "currency converter"
+          "title": "Generate a Random Password and Keep the Account Workflow Complete",
+          "slug": "generate-a-random-password-and-store-it-safely",
+          "primaryKeyword": "password generator"
         },
         {
-          "title": "Calculate Zakat with Gold or Silver Nisab: A Transparent Worksheet",
-          "slug": "calculate-zakat-gold-silver-nisab",
-          "primaryKeyword": "calculate Zakat with gold or silver nisab"
+          "title": "A Password Checklist Score Is Not a Security Verdict",
+          "slug": "password-checklist-score-is-not-a-security-verdict",
+          "primaryKeyword": "password strength checker"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_social",
       "facebook": {
-        "title": "Convert a value and confirm the output units or format: Currency Converter",
-        "hook": "Need to convert a value?",
-        "message": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
-        "caption": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
+        "title": "Inspect a small, non-sensitive sample before using the output: Password Strength Checker",
+        "hook": "Need to inspect a small sample?",
+        "message": "QUICK WALKTHROUGH · Password Strength Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
+        "caption": "QUICK WALKTHROUGH · Password Strength Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
         "keywords": [
-          "Currency Converter",
-          "Converter tool",
+          "Password Strength Checker",
+          "Security tool",
           "Huzaifa Tools",
-          "currency",
-          "converter",
+          "password",
+          "strength",
+          "checker",
           "step by step",
           "online utility"
         ],
         "hashtags": [
           "#HuzaifaTools",
-          "#Converters"
+          "#SecurityTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
             "seconds": "0–3",
             "goal": "Retention hook",
             "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
+            "voiceover": "Need to inspect a small sample?"
           },
           {
             "seconds": "3–7",
             "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Currency Converter."
+            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
           },
           {
             "seconds": "7–14",
             "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
           },
           {
             "seconds": "14–20",
             "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
           },
           {
             "seconds": "20–25",
@@ -3079,50 +2705,51 @@
         ]
       },
       "instagram": {
-        "title": "Need to convert a value · Currency Converter",
-        "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Currency Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Converters #QuickTutorial",
+        "title": "Need to inspect a small sample · Password Strength Checker",
+        "hook": "Need to inspect a small sample?",
+        "caption": "Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
         "keywords": [
-          "Currency Converter",
-          "Converter tool",
+          "Password Strength Checker",
+          "Security tool",
           "Huzaifa Tools",
-          "currency",
-          "converter",
+          "password",
+          "strength",
+          "checker",
           "quick tutorial",
           "practical tip"
         ],
         "hashtags": [
           "#HuzaifaTools",
-          "#Converters",
+          "#SecurityTools",
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
             "seconds": "0–3",
             "goal": "Retention hook",
             "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
+            "voiceover": "Need to inspect a small sample?"
           },
           {
             "seconds": "3–7",
             "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Currency Converter."
+            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
           },
           {
             "seconds": "7–14",
             "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
           },
           {
             "seconds": "14–20",
             "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
           },
           {
             "seconds": "20–25",
@@ -3131,53 +2758,54 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-18-currency-converter.jpg"
+        "imagePath": "assets/2026-12-18-password-strength-checker.jpg"
       },
       "youtube": {
         "status": "script_only",
-        "title": "Need to convert a value | Currency Converter #Shorts",
-        "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Converters",
+        "title": "Need to inspect a small sample | Password Strength Checker #Shorts",
+        "hook": "Need to inspect a small sample?",
+        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
         "keywords": [
-          "Currency Converter",
-          "Converter tool",
+          "Password Strength Checker",
+          "Security tool",
           "Huzaifa Tools",
-          "currency",
-          "converter",
+          "password",
+          "strength",
+          "checker",
           "how to",
           "short tutorial"
         ],
         "hashtags": [
           "#Shorts",
           "#HuzaifaTools",
-          "#Converters"
+          "#SecurityTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=password-strength-checker_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
             "goal": "Retention hook",
             "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
+            "voiceover": "Need to inspect a small sample?"
           },
           {
             "seconds": "3–7",
             "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Currency Converter."
+            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
           },
           {
             "seconds": "7–14",
             "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
           },
           {
             "seconds": "14–20",
             "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
           },
           {
             "seconds": "20–25",
@@ -3204,25 +2832,25 @@
             "seconds": "0–3",
             "goal": "Retention hook",
             "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to convert a value?"
+            "voiceover": "Need to inspect a small sample?"
           },
           {
             "seconds": "3–7",
             "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Currency Converter."
+            "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Strength Checker."
           },
           {
             "seconds": "7–14",
             "goal": "Demonstrate",
-            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
           },
           {
             "seconds": "14–20",
             "goal": "Teach a check",
-            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the result against the requirements of your task."
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
           },
           {
             "seconds": "20–25",
@@ -3237,25 +2865,25 @@
               "seconds": "0–3",
               "goal": "Retention hook",
               "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
+              "voiceover": "Need to inspect a small sample?"
             },
             {
               "seconds": "3–7",
               "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Currency Converter."
+              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
             },
             {
               "seconds": "7–14",
               "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
             },
             {
               "seconds": "14–20",
               "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
             },
             {
               "seconds": "20–25",
@@ -3269,25 +2897,25 @@
               "seconds": "0–3",
               "goal": "Retention hook",
               "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
+              "voiceover": "Need to inspect a small sample?"
             },
             {
               "seconds": "3–7",
               "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Currency Converter."
+              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
             },
             {
               "seconds": "7–14",
               "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
             },
             {
               "seconds": "14–20",
               "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
             },
             {
               "seconds": "20–25",
@@ -3301,25 +2929,25 @@
               "seconds": "0–3",
               "goal": "Retention hook",
               "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to convert a value?"
+              "voiceover": "Need to inspect a small sample?"
             },
             {
               "seconds": "3–7",
               "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Currency Converter."
+              "visual": "Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Strength Checker."
             },
             {
               "seconds": "7–14",
               "goal": "Demonstrate",
-              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
             },
             {
               "seconds": "14–20",
               "goal": "Teach a check",
-              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the result against the requirements of your task."
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
             },
             {
               "seconds": "20–25",
@@ -3331,14 +2959,14 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-18-currency-converter.jpg",
-        "alt": "Currency Converter practical walkthrough card for Huzaifa Tools"
+        "imagePath": "assets/2026-12-18-password-strength-checker.jpg",
+        "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.325Z",
+      "createdAt": "2026-12-11T06:19:28.482Z",
       "contentHashes": {
-        "facebook": "b882d682",
-        "instagram": "6907a19f",
-        "youtube": "41f4e559"
+        "facebook": "7291e8fc",
+        "instagram": "ee3a67fc",
+        "youtube": "ab48ea03"
       }
     },
     {
@@ -3362,7 +2990,7 @@
         ]
       },
       "score": {
-        "total": -26.03,
+        "total": -26,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -3706,7 +3334,7 @@
         "imagePath": "assets/2026-12-19-xml-formatter.jpg",
         "alt": "XML Formatter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.327Z",
+      "createdAt": "2026-12-11T06:19:28.483Z",
       "contentHashes": {
         "facebook": "b6086466",
         "instagram": "b144915d",
@@ -4073,7 +3701,7 @@
         "imagePath": "assets/2026-12-20-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.329Z",
+      "createdAt": "2026-12-11T06:19:28.486Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "fb09a146",
@@ -4440,7 +4068,7 @@
         "imagePath": "assets/2026-12-21-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.332Z",
+      "createdAt": "2026-12-11T06:19:28.487Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "9a349dde",
@@ -4807,7 +4435,7 @@
         "imagePath": "assets/2026-12-22-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.334Z",
+      "createdAt": "2026-12-11T06:19:28.489Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "de8f82b",
@@ -5174,7 +4802,7 @@
         "imagePath": "assets/2026-12-23-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.336Z",
+      "createdAt": "2026-12-11T06:19:28.491Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "2ea09d0c",
@@ -5549,7 +5177,7 @@
         "imagePath": "assets/2026-12-24-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.339Z",
+      "createdAt": "2026-12-11T06:19:28.493Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "adbe80b4",
@@ -5921,7 +5549,7 @@
         "imagePath": "assets/2026-12-25-markup-calculator.jpg",
         "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.340Z",
+      "createdAt": "2026-12-11T06:19:28.494Z",
       "contentHashes": {
         "facebook": "8333a20d",
         "instagram": "9f701ed",
@@ -6296,7 +5924,7 @@
         "imagePath": "assets/2026-12-26-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.343Z",
+      "createdAt": "2026-12-11T06:19:28.496Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "8135422",
@@ -6671,7 +6299,7 @@
         "imagePath": "assets/2026-12-27-xml-to-json.jpg",
         "alt": "XML to JSON Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.344Z",
+      "createdAt": "2026-12-11T06:19:28.497Z",
       "contentHashes": {
         "facebook": "bca75d9f",
         "instagram": "a98c2bdd",
@@ -7043,7 +6671,7 @@
         "imagePath": "assets/2026-12-28-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.346Z",
+      "createdAt": "2026-12-11T06:19:28.499Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "8f2dddde",
@@ -7415,7 +7043,7 @@
         "imagePath": "assets/2026-12-29-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.348Z",
+      "createdAt": "2026-12-11T06:19:28.500Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "33f55d56",
@@ -7782,7 +7410,7 @@
         "imagePath": "assets/2026-12-30-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.350Z",
+      "createdAt": "2026-12-11T06:19:28.502Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "f2bc4270",
@@ -8157,7 +7785,7 @@
         "imagePath": "assets/2026-12-31-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.352Z",
+      "createdAt": "2026-12-11T06:19:28.504Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "b230d52a",
@@ -8521,7 +8149,7 @@
         "imagePath": "assets/2027-01-01-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.355Z",
+      "createdAt": "2026-12-11T06:19:28.505Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "cdda989f",
@@ -8888,7 +8516,7 @@
         "imagePath": "assets/2027-01-02-vat-calculator.jpg",
         "alt": "VAT Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.356Z",
+      "createdAt": "2026-12-11T06:19:28.507Z",
       "contentHashes": {
         "facebook": "d760c43c",
         "instagram": "997c3016",
@@ -9260,7 +8888,7 @@
         "imagePath": "assets/2027-01-03-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.358Z",
+      "createdAt": "2026-12-11T06:19:28.509Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "6702daaf",
@@ -9635,7 +9263,7 @@
         "imagePath": "assets/2027-01-04-json-to-xml.jpg",
         "alt": "JSON to XML Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.360Z",
+      "createdAt": "2026-12-11T06:19:28.510Z",
       "contentHashes": {
         "facebook": "1c892e61",
         "instagram": "ce84c04b",
@@ -10000,7 +9628,7 @@
         "imagePath": "assets/2027-01-05-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.362Z",
+      "createdAt": "2026-12-11T06:19:28.512Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "4af4876f",
@@ -10365,7 +9993,7 @@
         "imagePath": "assets/2027-01-06-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.364Z",
+      "createdAt": "2026-12-11T06:19:28.513Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "72f66f16",
@@ -10732,7 +10360,7 @@
         "imagePath": "assets/2027-01-07-commission-calculator.jpg",
         "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.366Z",
+      "createdAt": "2026-12-11T06:19:28.515Z",
       "contentHashes": {
         "facebook": "d7a1fad4",
         "instagram": "8b51b8b9",
@@ -11097,11 +10725,383 @@
         "imagePath": "assets/2027-01-08-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-10T03:51:55.368Z",
+      "createdAt": "2026-12-11T06:19:28.517Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "3627b174",
         "youtube": "bd5576bb"
+      }
+    },
+    {
+      "id": "2027-01-09-password-generator",
+      "date": "2027-01-09",
+      "version": 2,
+      "tool": {
+        "name": "Password Generator",
+        "slug": "password-generator",
+        "category": "Security",
+        "description": "Generate a random password with selectable character sets."
+      },
+      "lesson": {
+        "hook": "Need to inspect a small sample?",
+        "problem": "Inspect a small, non-sensitive sample before using the output",
+        "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
+        "check": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
+        "takeaway": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
+        "factualBasis": [
+          "Generate a random password with selectable character sets."
+        ]
+      },
+      "score": {
+        "total": -63.04,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 3,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 68
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Generate a Random Password and Keep the Account Workflow Complete",
+          "slug": "generate-a-random-password-and-store-it-safely",
+          "primaryKeyword": "password generator"
+        },
+        {
+          "title": "A Password Checklist Score Is Not a Security Verdict",
+          "slug": "password-checklist-score-is-not-a-security-verdict",
+          "primaryKeyword": "password strength checker"
+        },
+        {
+          "title": "UUID-Shaped Identifiers for Test Records and Ordinary Labels",
+          "slug": "uuid-shaped-identifiers-for-test-records",
+          "primaryKeyword": "uuid generator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_social",
+      "facebook": {
+        "title": "Inspect a small, non-sensitive sample before using the output: Password Generator",
+        "hook": "Need to inspect a small sample?",
+        "message": "QUICK WALKTHROUGH · Password Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
+        "caption": "QUICK WALKTHROUGH · Password Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
+        "keywords": [
+          "Password Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "password",
+          "generator",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SecurityTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need to inspect a small sample · Password Generator",
+        "hook": "Need to inspect a small sample?",
+        "caption": "Need to inspect a small sample? Here is a short, practical demo of Password Generator.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
+        "keywords": [
+          "Password Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "password",
+          "generator",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SecurityTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-09-password-generator.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need to inspect a small sample | Password Generator #Shorts",
+        "hook": "Need to inspect a small sample?",
+        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
+        "keywords": [
+          "Password Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "password",
+          "generator",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#SecurityTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=password-generator_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Password Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Password Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Password Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-09-password-generator.jpg",
+        "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-11T06:19:28.518Z",
+      "contentHashes": {
+        "facebook": "541c8903",
+        "instagram": "64a76a2a",
+        "youtube": "1c29a140"
       }
     }
   ]
