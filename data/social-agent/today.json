@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-11-javascript-minifier",
-  "date": "2026-12-11",
+  "id": "2026-12-12-xml-formatter",
+  "date": "2026-12-12",
   "version": 2,
   "tool": {
-    "name": "JavaScript Minifier",
-    "slug": "javascript-minifier",
+    "name": "XML Formatter",
+    "slug": "xml-formatter",
     "category": "Developer",
-    "description": "Minify JavaScript safely for simple production snippets."
+    "description": "Format and validate XML with readable indentation."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,11 +15,11 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Minify JavaScript safely for simple production snippets."
+      "Format and validate XML with readable indentation."
     ]
   },
   "score": {
-    "total": 7.98,
+    "total": 8,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 1,
+        "relatedArticleCount": 3,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,23 +37,33 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "JavaScript Minification: Inspect Simple Snippets Before Reusing Them",
-      "slug": "javascript-minification-snippet-limitations",
-      "primaryKeyword": "javascript minifier"
+      "title": "JSON to XML: Choose a Root and Check Names, Arrays and Nulls",
+      "slug": "json-to-xml-elements-root-and-arrays",
+      "primaryKeyword": "json to xml converter"
+    },
+    {
+      "title": "Format XML for Inspection Without Assuming Schema Validity",
+      "slug": "format-xml-and-check-structure",
+      "primaryKeyword": "xml formatter"
+    },
+    {
+      "title": "XML to JSON: Inspect the Mapping Before Trusting the Conversion",
+      "slug": "xml-to-json-mapping-and-information-loss",
+      "primaryKeyword": "xml to json converter"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: JavaScript Minifier",
+    "title": "Inspect a small, non-sensitive sample before using the output: XML Formatter",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · JavaScript Minifier\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · JavaScript Minifier\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · XML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · XML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "JavaScript Minifier",
+      "XML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "javascript",
-      "minifier",
+      "xml",
+      "formatter",
       "step by step",
       "online utility"
     ],
@@ -62,7 +72,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -74,8 +84,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+        "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using XML Formatter."
       },
       {
         "seconds": "7–14",
@@ -98,15 +108,15 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · JavaScript Minifier",
+    "title": "Need to inspect a small sample · XML Formatter",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of JavaScript Minifier.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of XML Formatter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "JavaScript Minifier",
+      "XML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "javascript",
-      "minifier",
+      "xml",
+      "formatter",
       "quick tutorial",
       "practical tip"
     ],
@@ -116,7 +126,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -128,8 +138,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+        "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using XML Formatter."
       },
       {
         "seconds": "7–14",
@@ -150,19 +160,19 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-11-javascript-minifier.jpg"
+    "imagePath": "assets/2026-12-12-xml-formatter.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | JavaScript Minifier #Shorts",
+    "title": "Need to inspect a small sample | XML Formatter #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "JavaScript Minifier",
+      "XML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "javascript",
-      "minifier",
+      "xml",
+      "formatter",
       "how to",
       "short tutorial"
     ],
@@ -172,7 +182,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/javascript-minifier?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261211&utm_content=javascript-minifier_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261212&utm_content=xml-formatter_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -183,8 +193,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+        "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using XML Formatter."
       },
       {
         "seconds": "7–14",
@@ -228,8 +238,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+        "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using XML Formatter."
       },
       {
         "seconds": "7–14",
@@ -261,8 +271,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+          "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using XML Formatter."
         },
         {
           "seconds": "7–14",
@@ -293,8 +303,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+          "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using XML Formatter."
         },
         {
           "seconds": "7–14",
@@ -325,8 +335,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JavaScript Minifier and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JavaScript Minifier."
+          "visual": "Open the real Huzaifa Tools page for XML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using XML Formatter."
         },
         {
           "seconds": "7–14",
@@ -350,13 +360,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-11-javascript-minifier.jpg",
-    "alt": "JavaScript Minifier practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-12-xml-formatter.jpg",
+    "alt": "XML Formatter practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-11T06:19:28.465Z",
+  "createdAt": "2026-12-12T06:18:02.883Z",
   "contentHashes": {
-    "facebook": "5fa3727f",
-    "instagram": "d91cae84",
-    "youtube": "1e307302"
+    "facebook": "b6086466",
+    "instagram": "af1c2d6",
+    "youtube": "7d45fd0d"
   }
 }
