@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-13-xml-to-json",
-  "date": "2026-12-13",
+  "id": "2026-12-14-json-to-xml",
+  "date": "2026-12-14",
   "version": 2,
   "tool": {
-    "name": "XML to JSON Converter",
-    "slug": "xml-to-json",
+    "name": "JSON to XML Converter",
+    "slug": "json-to-xml",
     "category": "Developer",
-    "description": "Convert XML documents into structured JSON."
+    "description": "Convert JSON objects and arrays into XML."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,7 +15,7 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Convert XML documents into structured JSON."
+      "Convert JSON objects and arrays into XML."
     ]
   },
   "score": {
@@ -37,6 +37,11 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
+      "title": "Format JSON and Check the Data Behind the Indentation",
+      "slug": "format-json-and-check-data-types",
+      "primaryKeyword": "json formatter"
+    },
+    {
       "title": "JSON to XML: Choose a Root and Check Names, Arrays and Nulls",
       "slug": "json-to-xml-elements-root-and-arrays",
       "primaryKeyword": "json to xml converter"
@@ -45,26 +50,21 @@
       "title": "Format XML for Inspection Without Assuming Schema Validity",
       "slug": "format-xml-and-check-structure",
       "primaryKeyword": "xml formatter"
-    },
-    {
-      "title": "XML to JSON: Inspect the Mapping Before Trusting the Conversion",
-      "slug": "xml-to-json-mapping-and-information-loss",
-      "primaryKeyword": "xml to json converter"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: XML to JSON Converter",
+    "title": "Inspect a small, non-sensitive sample before using the output: JSON to XML Converter",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · XML to JSON Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · XML to JSON Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · JSON to XML Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · JSON to XML Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "XML to JSON Converter",
+      "JSON to XML Converter",
       "Developer tool",
       "Huzaifa Tools",
-      "xml",
-      "to",
       "json",
+      "to",
+      "xml",
       "step by step",
       "online utility"
     ],
@@ -73,7 +73,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -85,8 +85,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
       },
       {
         "seconds": "7–14",
@@ -109,16 +109,16 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · XML to JSON Converter",
+    "title": "Need to inspect a small sample · JSON to XML Converter",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of XML to JSON Converter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of JSON to XML Converter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "XML to JSON Converter",
+      "JSON to XML Converter",
       "Developer tool",
       "Huzaifa Tools",
-      "xml",
-      "to",
       "json",
+      "to",
+      "xml",
       "quick tutorial",
       "practical tip"
     ],
@@ -128,7 +128,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -140,8 +140,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
       },
       {
         "seconds": "7–14",
@@ -162,20 +162,20 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-13-xml-to-json.jpg"
+    "imagePath": "assets/2026-12-14-json-to-xml.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | XML to JSON Converter #Shorts",
+    "title": "Need to inspect a small sample | JSON to XML Converter #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "XML to JSON Converter",
+      "JSON to XML Converter",
       "Developer tool",
       "Huzaifa Tools",
-      "xml",
-      "to",
       "json",
+      "to",
+      "xml",
       "how to",
       "short tutorial"
     ],
@@ -185,7 +185,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/xml-to-json?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261213&utm_content=xml-to-json_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -196,8 +196,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
       },
       {
         "seconds": "7–14",
@@ -241,8 +241,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
       },
       {
         "seconds": "7–14",
@@ -274,8 +274,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
         },
         {
           "seconds": "7–14",
@@ -306,8 +306,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
         },
         {
           "seconds": "7–14",
@@ -338,8 +338,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for XML to JSON Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using XML to JSON Converter."
+          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
         },
         {
           "seconds": "7–14",
@@ -363,13 +363,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-13-xml-to-json.jpg",
-    "alt": "XML to JSON Converter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-14-json-to-xml.jpg",
+    "alt": "JSON to XML Converter practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-13T04:59:26.267Z",
+  "createdAt": "2026-12-14T04:04:22.897Z",
   "contentHashes": {
-    "facebook": "bca75d9f",
-    "instagram": "f028a84c",
-    "youtube": "3dbfd24e"
+    "facebook": "1c892e61",
+    "instagram": "2c68f8ad",
+    "youtube": "d99901e3"
   }
 }
