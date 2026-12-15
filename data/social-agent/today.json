@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-14-json-to-xml",
-  "date": "2026-12-14",
+  "id": "2026-12-15-html-formatter",
+  "date": "2026-12-15",
   "version": 2,
   "tool": {
-    "name": "JSON to XML Converter",
-    "slug": "json-to-xml",
+    "name": "HTML Formatter",
+    "slug": "html-formatter",
     "category": "Developer",
-    "description": "Convert JSON objects and arrays into XML."
+    "description": "Beautify HTML markup for easier reading."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,7 +15,7 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Convert JSON objects and arrays into XML."
+      "Beautify HTML markup for easier reading."
     ]
   },
   "score": {
@@ -37,34 +37,33 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Format JSON and Check the Data Behind the Indentation",
-      "slug": "format-json-and-check-data-types",
-      "primaryKeyword": "json formatter"
+      "title": "HTML Entities for Displayed Text: Encoding Is Not Sanitisation",
+      "slug": "html-entities-for-text-not-sanitization",
+      "primaryKeyword": "html entity encoder/decoder"
     },
     {
-      "title": "JSON to XML: Choose a Root and Check Names, Arrays and Nulls",
-      "slug": "json-to-xml-elements-root-and-arrays",
-      "primaryKeyword": "json to xml converter"
+      "title": "Inspect HTML Indentation Without Confusing Formatting with Validation",
+      "slug": "inspect-html-indentation-without-changing-intent",
+      "primaryKeyword": "html formatter"
     },
     {
-      "title": "Format XML for Inspection Without Assuming Schema Validity",
-      "slug": "format-xml-and-check-structure",
-      "primaryKeyword": "xml formatter"
+      "title": "Conservative HTML Minification That Keeps Text Spacing in View",
+      "slug": "conservative-html-minification-preserving-text",
+      "primaryKeyword": "html minifier"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: JSON to XML Converter",
+    "title": "Inspect a small, non-sensitive sample before using the output: HTML Formatter",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · JSON to XML Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · JSON to XML Converter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · HTML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · HTML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "JSON to XML Converter",
+      "HTML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "json",
-      "to",
-      "xml",
+      "html",
+      "formatter",
       "step by step",
       "online utility"
     ],
@@ -73,7 +72,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -85,8 +84,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using HTML Formatter."
       },
       {
         "seconds": "7–14",
@@ -109,16 +108,15 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · JSON to XML Converter",
+    "title": "Need to inspect a small sample · HTML Formatter",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of JSON to XML Converter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of HTML Formatter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "JSON to XML Converter",
+      "HTML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "json",
-      "to",
-      "xml",
+      "html",
+      "formatter",
       "quick tutorial",
       "practical tip"
     ],
@@ -128,7 +126,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -140,8 +138,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using HTML Formatter."
       },
       {
         "seconds": "7–14",
@@ -162,20 +160,19 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-14-json-to-xml.jpg"
+    "imagePath": "assets/2026-12-15-html-formatter.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | JSON to XML Converter #Shorts",
+    "title": "Need to inspect a small sample | HTML Formatter #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "JSON to XML Converter",
+      "HTML Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "json",
-      "to",
-      "xml",
+      "html",
+      "formatter",
       "how to",
       "short tutorial"
     ],
@@ -185,7 +182,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/json-to-xml?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261214&utm_content=json-to-xml_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -196,8 +193,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using HTML Formatter."
       },
       {
         "seconds": "7–14",
@@ -241,8 +238,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using HTML Formatter."
       },
       {
         "seconds": "7–14",
@@ -274,8 +271,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using HTML Formatter."
         },
         {
           "seconds": "7–14",
@@ -306,8 +303,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using HTML Formatter."
         },
         {
           "seconds": "7–14",
@@ -338,8 +335,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for JSON to XML Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using JSON to XML Converter."
+          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using HTML Formatter."
         },
         {
           "seconds": "7–14",
@@ -363,13 +360,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-14-json-to-xml.jpg",
-    "alt": "JSON to XML Converter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-15-html-formatter.jpg",
+    "alt": "HTML Formatter practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-14T04:04:22.897Z",
+  "createdAt": "2026-12-15T10:28:55.005Z",
   "contentHashes": {
-    "facebook": "1c892e61",
-    "instagram": "2c68f8ad",
-    "youtube": "d99901e3"
+    "facebook": "6f966e84",
+    "instagram": "958cd227",
+    "youtube": "87d5d3fa"
   }
 }
