@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-15-html-formatter",
-  "date": "2026-12-15",
+  "id": "2026-12-16-sql-formatter",
+  "date": "2026-12-16",
   "version": 2,
   "tool": {
-    "name": "HTML Formatter",
-    "slug": "html-formatter",
+    "name": "SQL Formatter",
+    "slug": "sql-formatter",
     "category": "Developer",
-    "description": "Beautify HTML markup for easier reading."
+    "description": "Format SQL queries with readable keyword breaks."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,7 +15,7 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Beautify HTML markup for easier reading."
+      "Format SQL queries with readable keyword breaks."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,32 +37,22 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "HTML Entities for Displayed Text: Encoding Is Not Sanitisation",
-      "slug": "html-entities-for-text-not-sanitization",
-      "primaryKeyword": "html entity encoder/decoder"
-    },
-    {
-      "title": "Inspect HTML Indentation Without Confusing Formatting with Validation",
-      "slug": "inspect-html-indentation-without-changing-intent",
-      "primaryKeyword": "html formatter"
-    },
-    {
-      "title": "Conservative HTML Minification That Keeps Text Spacing in View",
-      "slug": "conservative-html-minification-preserving-text",
-      "primaryKeyword": "html minifier"
+      "title": "Format Simple SQL for Review Without Rewriting Its Meaning",
+      "slug": "format-simple-sql-for-review",
+      "primaryKeyword": "sql formatter"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: HTML Formatter",
+    "title": "Inspect a small, non-sensitive sample before using the output: SQL Formatter",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · HTML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · HTML Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · SQL Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · SQL Formatter\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "HTML Formatter",
+      "SQL Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "html",
+      "sql",
       "formatter",
       "step by step",
       "online utility"
@@ -72,7 +62,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -84,8 +74,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using HTML Formatter."
+        "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using SQL Formatter."
       },
       {
         "seconds": "7–14",
@@ -108,14 +98,14 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · HTML Formatter",
+    "title": "Need to inspect a small sample · SQL Formatter",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of HTML Formatter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of SQL Formatter.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "HTML Formatter",
+      "SQL Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "html",
+      "sql",
       "formatter",
       "quick tutorial",
       "practical tip"
@@ -126,7 +116,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -138,8 +128,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using HTML Formatter."
+        "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using SQL Formatter."
       },
       {
         "seconds": "7–14",
@@ -160,18 +150,18 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-15-html-formatter.jpg"
+    "imagePath": "assets/2026-12-16-sql-formatter.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | HTML Formatter #Shorts",
+    "title": "Need to inspect a small sample | SQL Formatter #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "HTML Formatter",
+      "SQL Formatter",
       "Developer tool",
       "Huzaifa Tools",
-      "html",
+      "sql",
       "formatter",
       "how to",
       "short tutorial"
@@ -182,7 +172,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -193,8 +183,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using HTML Formatter."
+        "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using SQL Formatter."
       },
       {
         "seconds": "7–14",
@@ -238,8 +228,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using HTML Formatter."
+        "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using SQL Formatter."
       },
       {
         "seconds": "7–14",
@@ -271,8 +261,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using HTML Formatter."
+          "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using SQL Formatter."
         },
         {
           "seconds": "7–14",
@@ -303,8 +293,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using HTML Formatter."
+          "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using SQL Formatter."
         },
         {
           "seconds": "7–14",
@@ -335,8 +325,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for HTML Formatter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using HTML Formatter."
+          "visual": "Open the real Huzaifa Tools page for SQL Formatter and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using SQL Formatter."
         },
         {
           "seconds": "7–14",
@@ -360,13 +350,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-15-html-formatter.jpg",
-    "alt": "HTML Formatter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-16-sql-formatter.jpg",
+    "alt": "SQL Formatter practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-15T10:28:55.005Z",
+  "createdAt": "2026-12-16T06:16:10.639Z",
   "contentHashes": {
-    "facebook": "6f966e84",
-    "instagram": "958cd227",
-    "youtube": "87d5d3fa"
+    "facebook": "5afc60bd",
+    "instagram": "456de57d",
+    "youtube": "7659ece3"
   }
 }

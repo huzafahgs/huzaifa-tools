@@ -1,45 +1,45 @@
 # HGS Social Agent V2 · 30-day content pipeline
 
-Window: 2026-12-15 to 2027-01-13 (Asia/Karachi)
+Window: 2026-12-16 to 2027-01-14 (Asia/Karachi)
 Topics: 30 unique tools · catalog: 116 registered tools · article records: 119
 Search Console: no current GSC export supplied; demand left unknown
 
 | Day | Tool | Category | Topic hook | Evidence |
 |---|---|---|---|---|
-| 2026-12-15 | HTML Formatter | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-16 | Tip Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-17 | Discount Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-16 | SQL Formatter | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-17 | Tip Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-18 | Currency Converter | Converter | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-19 | SQL Formatter | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-19 | URL Parser | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-20 | HMAC Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-21 | ROI Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-22 | Retirement Calculator | Finance | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-23 | BMR Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-24 | Grade Calculator | Student | Need a quick way to calculate weighted grade scores for students? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-25 | Markup Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-25 | Discount Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-26 | Stopwatch | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-27 | URL Parser | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-27 | Cron Expression Generator | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-28 | QR Code Generator | Generator | Need a quick way to create qr codes instantly? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-29 | Prime Number Checker | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-30 | Distance Calculator | Utility | Need a quick way to calculate distance between coordinates? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-31 | Meta Tag Generator | SEO | Need a quick way to generate seo, open graph, and twitter meta tags? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-01 | Robots.txt Generator | SEO | Need a quick way to create clean robots.txt rules for search engines? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-02 | VAT Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-02 | Markup Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-03 | Timer | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-04 | Cron Expression Generator | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-04 | Color Contrast Checker | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-05 | Budget Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-06 | Calorie Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-07 | Password Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-08 | QR Code Scanner | Generator | Need a quick way to scan qr codes with your camera? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-09 | Fibonacci Generator | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-10 | GPA Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-10 | VAT Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-11 | Text to Speech | Utility | Need a quick way to convert text to speech? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-12 | Color Contrast Checker | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-13 | Commission Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-12 | Screen Resolution Tester | Utility | Need a quick way to check your screen resolution? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-13 | Password Strength Checker | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-14 | Commission Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 
-## 2026-12-15 · HTML Formatter
+## 2026-12-16 · SQL Formatter
 
-**Category:** Developer · **Tool:** Beautify HTML markup for easier reading.
+**Category:** Developer · **Tool:** Format SQL queries with readable keyword breaks.
 
 **Hook:** Need to inspect a small sample?
 
@@ -51,9 +51,9 @@ Search Console: no current GSC export supplied; demand left unknown
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: HTML Formatter
+**Title:** Inspect a small, non-sensitive sample before using the output: SQL Formatter
 
-QUICK WALKTHROUGH · HTML Formatter
+QUICK WALKTHROUGH · SQL Formatter
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -65,54 +65,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** HTML Formatter, Developer tool, Huzaifa Tools, html, formatter, step by step, online utility
+**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · HTML Formatter
+**Title:** Need to inspect a small sample · SQL Formatter
 
-Need to inspect a small sample? Here is a short, practical demo of HTML Formatter.
+Need to inspect a small sample? Here is a short, practical demo of SQL Formatter.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** HTML Formatter, Developer tool, Huzaifa Tools, html, formatter, quick tutorial, practical tip
+**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | HTML Formatter #Shorts
+**Title:** Need to inspect a small sample | SQL Formatter #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** HTML Formatter, Developer tool, Huzaifa Tools, html, formatter, how to, short tutorial
+**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/html-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261215&utm_content=html-formatter_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=sql-formatter_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HTML Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using HTML Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -120,7 +120,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HTML Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using HTML Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -128,16 +128,16 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HTML Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using HTML Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-15-html-formatter.jpg
+**JPEG preview:** assets/2026-12-16-sql-formatter.jpg
 
 ---
 
-## 2026-12-16 · Tip Calculator
+## 2026-12-17 · Tip Calculator
 
 **Category:** Calculator · **Tool:** Calculate tips easily.
 
@@ -167,7 +167,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Tip Calculator, Calculator tool, Huzaifa Tools, tip, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=tip-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_facebook
 
 ### Instagram Reels
 
@@ -179,7 +179,7 @@ Enter a small example using the units shown, then inspect each input and the dis
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=tip-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -187,7 +187,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Tip Calculator, Calculator tool, Huzaifa Tools, tip, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=tip-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -199,7 +199,7 @@ Estimate a result from your own inputs and check the assumptions. Enter a small 
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=tip-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -207,7 +207,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Tip Calculator, Calculator tool, Huzaifa Tools, tip, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261216&utm_content=tip-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -233,107 +233,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-16-tip-calculator.jpg
-
----
-
-## 2026-12-17 · Discount Calculator
-
-**Category:** Calculator · **Tool:** Calculate discounts and final price.
-
-**Hook:** Checking a calculation before you use it?
-
-**Useful action:** Enter a small example using the units shown, then inspect each input and the displayed result.
-
-**Check:** Check the inputs, units, rounding, and assumptions before using the result.
-
-**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
-
-### Facebook Page
-
-**Title:** Estimate a result from your own inputs and check the assumptions: Discount Calculator
-
-QUICK WALKTHROUGH · Discount Calculator
-
-Estimate a result from your own inputs and check the assumptions.
-
-Enter a small example using the units shown, then inspect each input and the displayed result.
-
-Check the inputs, units, rounding, and assumptions before using the result.
-
-Try one small example and tell us which everyday tool task to explain next.
-
-#HuzaifaTools #Calculators
-
-**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, step by step, online utility
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=discount-calculator_facebook
-
-### Instagram Reels
-
-**Title:** Checking a calculation before you use it · Discount Calculator
-
-Checking a calculation before you use it? Here is a short, practical demo of Discount Calculator.
-
-Enter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.
-
-Save this Reel for later, then try the same steps with a non-sensitive example.
-
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=discount-calculator_instagram
-
-Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
-
-#HuzaifaTools #Calculators #QuickTutorial
-
-**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, quick tutorial, practical tip
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=discount-calculator_instagram
-
-**Link placement:** plain-text caption URL; not guaranteed tappable
-
-### YouTube Shorts
-
-**Title:** Checking a calculation before you use it | Discount Calculator #Shorts
-
-Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.
-
-Check the inputs, units, rounding, and assumptions before using the result.
-
-Tool page: https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=discount-calculator_youtube
-
-Follow for practical walkthroughs; the tracked tool link is in the description.
-
-#Shorts #HuzaifaTools #Calculators
-
-**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, how to, short tutorial
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=discount-calculator_youtube
-
-### Facebook Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
-- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
-- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
-
-### Instagram Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
-- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
-- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
-
-### YouTube Shorts storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
-- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
-- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
-
-**JPEG preview:** assets/2026-12-17-discount-calculator.jpg
+**JPEG preview:** assets/2026-12-17-tip-calculator.jpg
 
 ---
 
@@ -437,9 +337,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2026-12-19 · SQL Formatter
+## 2026-12-19 · URL Parser
 
-**Category:** Developer · **Tool:** Format SQL queries with readable keyword breaks.
+**Category:** Developer · **Tool:** Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning.
 
 **Hook:** Need to inspect a small sample?
 
@@ -451,9 +351,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: SQL Formatter
+**Title:** Inspect a small, non-sensitive sample before using the output: URL Parser
 
-QUICK WALKTHROUGH · SQL Formatter
+QUICK WALKTHROUGH · URL Parser
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -465,54 +365,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, step by step, online utility
+**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=sql-formatter_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · SQL Formatter
+**Title:** Need to inspect a small sample · URL Parser
 
-Need to inspect a small sample? Here is a short, practical demo of SQL Formatter.
+Need to inspect a small sample? Here is a short, practical demo of URL Parser.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=sql-formatter_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, quick tutorial, practical tip
+**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=sql-formatter_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | SQL Formatter #Shorts
+**Title:** Need to inspect a small sample | URL Parser #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=sql-formatter_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** SQL Formatter, Developer tool, Huzaifa Tools, sql, formatter, how to, short tutorial
+**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/sql-formatter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=sql-formatter_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -520,7 +420,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -528,12 +428,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for SQL Formatter and show its actual controls. Voiceover: “Here is a quick walkthrough using SQL Formatter.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-19-sql-formatter.jpg
+**JPEG preview:** assets/2026-12-19-url-parser.jpg
 
 ---
 
@@ -1037,9 +937,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2026-12-25 · Markup Calculator
+## 2026-12-25 · Discount Calculator
 
-**Category:** Calculator · **Tool:** Calculate markup pricing.
+**Category:** Calculator · **Tool:** Calculate discounts and final price.
 
 **Hook:** Checking a calculation before you use it?
 
@@ -1051,9 +951,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Estimate a result from your own inputs and check the assumptions: Markup Calculator
+**Title:** Estimate a result from your own inputs and check the assumptions: Discount Calculator
 
-QUICK WALKTHROUGH · Markup Calculator
+QUICK WALKTHROUGH · Discount Calculator
 
 Estimate a result from your own inputs and check the assumptions.
 
@@ -1065,54 +965,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #Calculators
 
-**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, step by step, online utility
+**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=markup-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=discount-calculator_facebook
 
 ### Instagram Reels
 
-**Title:** Checking a calculation before you use it · Markup Calculator
+**Title:** Checking a calculation before you use it · Discount Calculator
 
-Checking a calculation before you use it? Here is a short, practical demo of Markup Calculator.
+Checking a calculation before you use it? Here is a short, practical demo of Discount Calculator.
 
 Enter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=markup-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=discount-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #Calculators #QuickTutorial
 
-**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, quick tutorial, practical tip
+**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=markup-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=discount-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Checking a calculation before you use it | Markup Calculator #Shorts
+**Title:** Checking a calculation before you use it | Discount Calculator #Shorts
 
 Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=markup-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=discount-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #Calculators
 
-**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, how to, short tutorial
+**Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=markup-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=discount-calculator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -1120,7 +1020,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -1128,12 +1028,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Discount Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Discount Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-25-markup-calculator.jpg
+**JPEG preview:** assets/2026-12-25-discount-calculator.jpg
 
 ---
 
@@ -1237,9 +1137,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2026-12-27 · URL Parser
+## 2026-12-27 · Cron Expression Generator
 
-**Category:** Developer · **Tool:** Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning.
+**Category:** Developer · **Tool:** Build common cron expressions and readable schedules.
 
 **Hook:** Need to inspect a small sample?
 
@@ -1251,9 +1151,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: URL Parser
+**Title:** Inspect a small, non-sensitive sample before using the output: Cron Expression Generator
 
-QUICK WALKTHROUGH · URL Parser
+QUICK WALKTHROUGH · Cron Expression Generator
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -1265,54 +1165,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, step by step, online utility
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=url-parser_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · URL Parser
+**Title:** Need to inspect a small sample · Cron Expression Generator
 
-Need to inspect a small sample? Here is a short, practical demo of URL Parser.
+Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=url-parser_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, quick tutorial, practical tip
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=url-parser_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | URL Parser #Shorts
+**Title:** Need to inspect a small sample | Cron Expression Generator #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=url-parser_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, how to, short tutorial
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=url-parser_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -1320,7 +1220,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -1328,12 +1228,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-27-url-parser.jpg
+**JPEG preview:** assets/2026-12-27-cron-expression-generator.jpg
 
 ---
 
@@ -1837,9 +1737,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-02 · VAT Calculator
+## 2027-01-02 · Markup Calculator
 
-**Category:** Calculator · **Tool:** Calculate VAT and taxes.
+**Category:** Calculator · **Tool:** Calculate markup pricing.
 
 **Hook:** Checking a calculation before you use it?
 
@@ -1851,9 +1751,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Estimate a result from your own inputs and check the assumptions: VAT Calculator
+**Title:** Estimate a result from your own inputs and check the assumptions: Markup Calculator
 
-QUICK WALKTHROUGH · VAT Calculator
+QUICK WALKTHROUGH · Markup Calculator
 
 Estimate a result from your own inputs and check the assumptions.
 
@@ -1865,54 +1765,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #Calculators
 
-**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, step by step, online utility
+**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=vat-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=markup-calculator_facebook
 
 ### Instagram Reels
 
-**Title:** Checking a calculation before you use it · VAT Calculator
+**Title:** Checking a calculation before you use it · Markup Calculator
 
-Checking a calculation before you use it? Here is a short, practical demo of VAT Calculator.
+Checking a calculation before you use it? Here is a short, practical demo of Markup Calculator.
 
 Enter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=vat-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=markup-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #Calculators #QuickTutorial
 
-**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, quick tutorial, practical tip
+**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=vat-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=markup-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Checking a calculation before you use it | VAT Calculator #Shorts
+**Title:** Checking a calculation before you use it | Markup Calculator #Shorts
 
 Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=vat-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=markup-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #Calculators
 
-**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, how to, short tutorial
+**Keywords:** Markup Calculator, Calculator tool, Huzaifa Tools, markup, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=vat-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=markup-calculator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -1920,7 +1820,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -1928,12 +1828,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Markup Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Markup Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-02-vat-calculator.jpg
+**JPEG preview:** assets/2027-01-02-markup-calculator.jpg
 
 ---
 
@@ -2037,9 +1937,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-04 · Cron Expression Generator
+## 2027-01-04 · Color Contrast Checker
 
-**Category:** Developer · **Tool:** Build common cron expressions and readable schedules.
+**Category:** Developer · **Tool:** Check WCAG contrast ratios for text and backgrounds.
 
 **Hook:** Need to inspect a small sample?
 
@@ -2051,9 +1951,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: Cron Expression Generator
+**Title:** Inspect a small, non-sensitive sample before using the output: Color Contrast Checker
 
-QUICK WALKTHROUGH · Cron Expression Generator
+QUICK WALKTHROUGH · Color Contrast Checker
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -2065,54 +1965,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, step by step, online utility
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=cron-expression-generator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · Cron Expression Generator
+**Title:** Need to inspect a small sample · Color Contrast Checker
 
-Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.
+Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=cron-expression-generator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, quick tutorial, practical tip
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=cron-expression-generator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | Cron Expression Generator #Shorts
+**Title:** Need to inspect a small sample | Color Contrast Checker #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=cron-expression-generator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, how to, short tutorial
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=cron-expression-generator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -2120,7 +2020,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -2128,12 +2028,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-04-cron-expression-generator.jpg
+**JPEG preview:** assets/2027-01-04-color-contrast-checker.jpg
 
 ---
 
@@ -2637,9 +2537,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-10 · GPA Calculator
+## 2027-01-10 · VAT Calculator
 
-**Category:** Calculator · **Tool:** Calculate your GPA.
+**Category:** Calculator · **Tool:** Calculate VAT and taxes.
 
 **Hook:** Checking a calculation before you use it?
 
@@ -2651,9 +2551,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Estimate a result from your own inputs and check the assumptions: GPA Calculator
+**Title:** Estimate a result from your own inputs and check the assumptions: VAT Calculator
 
-QUICK WALKTHROUGH · GPA Calculator
+QUICK WALKTHROUGH · VAT Calculator
 
 Estimate a result from your own inputs and check the assumptions.
 
@@ -2665,54 +2565,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #Calculators
 
-**Keywords:** GPA Calculator, Calculator tool, Huzaifa Tools, gpa, calculator, step by step, online utility
+**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=gpa-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=vat-calculator_facebook
 
 ### Instagram Reels
 
-**Title:** Checking a calculation before you use it · GPA Calculator
+**Title:** Checking a calculation before you use it · VAT Calculator
 
-Checking a calculation before you use it? Here is a short, practical demo of GPA Calculator.
+Checking a calculation before you use it? Here is a short, practical demo of VAT Calculator.
 
 Enter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=gpa-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=vat-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #Calculators #QuickTutorial
 
-**Keywords:** GPA Calculator, Calculator tool, Huzaifa Tools, gpa, calculator, quick tutorial, practical tip
+**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=gpa-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=vat-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Checking a calculation before you use it | GPA Calculator #Shorts
+**Title:** Checking a calculation before you use it | VAT Calculator #Shorts
 
 Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=gpa-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=vat-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #Calculators
 
-**Keywords:** GPA Calculator, Calculator tool, Huzaifa Tools, gpa, calculator, how to, short tutorial
+**Keywords:** VAT Calculator, Calculator tool, Huzaifa Tools, vat, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=gpa-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270110&utm_content=vat-calculator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for GPA Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using GPA Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -2720,7 +2620,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for GPA Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using GPA Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -2728,12 +2628,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for GPA Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using GPA Calculator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for VAT Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using VAT Calculator.”
 - **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-10-gpa-calculator.jpg
+**JPEG preview:** assets/2027-01-10-vat-calculator.jpg
 
 ---
 
@@ -2837,107 +2737,207 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-12 · Color Contrast Checker
+## 2027-01-12 · Screen Resolution Tester
 
-**Category:** Developer · **Tool:** Check WCAG contrast ratios for text and backgrounds.
+**Category:** Utility · **Tool:** Check your screen resolution.
 
-**Hook:** Need to inspect a small sample?
+**Hook:** Need a quick way to check your screen resolution?
 
-**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
+**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
 
-**Check:** Use a small, non-sensitive sample and inspect the output before using it.
+**Check:** Check the result against the requirements of your task.
 
 **Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: Color Contrast Checker
+**Title:** Check your screen resolution: Screen Resolution Tester
 
-QUICK WALKTHROUGH · Color Contrast Checker
+QUICK WALKTHROUGH · Screen Resolution Tester
 
-Inspect a small, non-sensitive sample before using the output.
+Check your screen resolution.
 
-Paste a harmless sample, run the tool, and inspect the output or validation message.
+Try a short, non-sensitive example and compare the output with what your task requires.
 
-Use a small, non-sensitive sample and inspect the output before using it.
+Check the result against the requirements of your task.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #DeveloperTools
+#HuzaifaTools #OnlineTools
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, step by step, online utility
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=color-contrast-checker_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=screen-resolution_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · Color Contrast Checker
+**Title:** Need a quick way to check your screen resolution · Screen Resolution Tester
 
-Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.
+Need a quick way to check your screen resolution? Here is a short, practical demo of Screen Resolution Tester.
 
-Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
+Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=color-contrast-checker_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=screen-resolution_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #DeveloperTools #QuickTutorial
+#HuzaifaTools #OnlineTools #QuickTutorial
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, quick tutorial, practical tip
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=color-contrast-checker_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=screen-resolution_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | Color Contrast Checker #Shorts
+**Title:** Need a quick way to check your screen resolution | Screen Resolution Tester #Shorts
 
-Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
+Check your screen resolution. Try a short, non-sensitive example and compare the output with what your task requires.
 
-Use a small, non-sensitive sample and inspect the output before using it.
+Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=color-contrast-checker_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=screen-resolution_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #DeveloperTools
+#Shorts #HuzaifaTools #OnlineTools
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, how to, short tutorial
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=color-contrast-checker_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=screen-resolution_youtube
+
+### Facebook Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
+
+### Instagram Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
+
+### YouTube Shorts storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
+
+**JPEG preview:** assets/2027-01-12-screen-resolution.jpg
+
+---
+
+## 2027-01-13 · Password Strength Checker
+
+**Category:** Security · **Tool:** Check password strength and get security suggestions.
+
+**Hook:** Need to inspect a small sample?
+
+**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
+
+### Facebook Page
+
+**Title:** Inspect a small, non-sensitive sample before using the output: Password Strength Checker
+
+QUICK WALKTHROUGH · Password Strength Checker
+
+Inspect a small, non-sensitive sample before using the output.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Try one small example and tell us which everyday tool task to explain next.
+
+#HuzaifaTools #SecurityTools
+
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, step by step, online utility
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=password-strength-checker_facebook
+
+### Instagram Reels
+
+**Title:** Need to inspect a small sample · Password Strength Checker
+
+Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Save this Reel for later, then try the same steps with a non-sensitive example.
+
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=password-strength-checker_instagram
+
+Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
+
+#HuzaifaTools #SecurityTools #QuickTutorial
+
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, quick tutorial, practical tip
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=password-strength-checker_instagram
+
+**Link placement:** plain-text caption URL; not guaranteed tappable
+
+### YouTube Shorts
+
+**Title:** Need to inspect a small sample | Password Strength Checker #Shorts
+
+Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Tool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=password-strength-checker_youtube
+
+Follow for practical walkthroughs; the tracked tool link is in the description.
+
+#Shorts #HuzaifaTools #SecurityTools
+
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, how to, short tutorial
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=password-strength-checker_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-12-color-contrast-checker.jpg
+**JPEG preview:** assets/2027-01-13-password-strength-checker.jpg
 
 ---
 
-## 2027-01-13 · Commission Calculator
+## 2027-01-14 · Commission Calculator
 
 **Category:** Business · **Tool:** Calculate sales commission and total payout.
 
@@ -2967,7 +2967,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Commission Calculator, Business tool, Huzaifa Tools, commission, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=commission-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270114&utm_content=commission-calculator_facebook
 
 ### Instagram Reels
 
@@ -2979,7 +2979,7 @@ Enter a small example using the units shown, then inspect each input and the dis
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=commission-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270114&utm_content=commission-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -2987,7 +2987,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Commission Calculator, Business tool, Huzaifa Tools, commission, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=commission-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270114&utm_content=commission-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -2999,7 +2999,7 @@ Estimate a result from your own inputs and check the assumptions. Enter a small 
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=commission-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270114&utm_content=commission-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -3007,7 +3007,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Commission Calculator, Business tool, Huzaifa Tools, commission, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=commission-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270114&utm_content=commission-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -3033,6 +3033,6 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-13-commission-calculator.jpg
+**JPEG preview:** assets/2027-01-14-commission-calculator.jpg
 
 ---
