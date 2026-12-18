@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T18:10:47.567Z",
+  "generatedAt": "2026-12-18T17:57:09.152Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-17",
-    "end": "2027-01-15",
+    "start": "2026-12-18",
+    "end": "2027-01-16",
     "days": 30
   },
   "evidenceStatus": {
@@ -25,371 +25,9 @@
     "Finance": 1,
     "Health": 3,
     "Student": 1,
-    "Generator": 2
+    "Generator": 3
   },
   "items": [
-    {
-      "id": "2026-12-17-tip-calculator",
-      "date": "2026-12-17",
-      "version": 2,
-      "tool": {
-        "name": "Tip Calculator",
-        "slug": "tip-calculator",
-        "category": "Calculator",
-        "description": "Calculate tips easily."
-      },
-      "lesson": {
-        "hook": "Checking a calculation before you use it?",
-        "problem": "Estimate a result from your own inputs and check the assumptions",
-        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
-        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "factualBasis": [
-          "Calculate tips easily."
-        ]
-      },
-      "score": {
-        "total": 7.93,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 1,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Calculate a Tip and Split the Total Without Losing the Remainder",
-          "slug": "calculate-a-tip-and-split-the-total",
-          "primaryKeyword": "tip calculator"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_social",
-      "facebook": {
-        "title": "Estimate a result from your own inputs and check the assumptions: Tip Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "message": "QUICK WALKTHROUGH · Tip Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "caption": "QUICK WALKTHROUGH · Tip Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "keywords": [
-          "Tip Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "tip",
-          "calculator",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Tip Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Checking a calculation before you use it · Tip Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "caption": "Checking a calculation before you use it? Here is a short, practical demo of Tip Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
-        "keywords": [
-          "Tip Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "tip",
-          "calculator",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Tip Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-17-tip-calculator.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Checking a calculation before you use it | Tip Calculator #Shorts",
-        "hook": "Checking a calculation before you use it?",
-        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
-        "keywords": [
-          "Tip Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "tip",
-          "calculator",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/tip-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261217&utm_content=tip-calculator_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Tip Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Tip Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Tip Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Tip Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Tip Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Tip Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-17-tip-calculator.jpg",
-        "alt": "Tip Calculator practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-16T21:28:47.257Z",
-      "contentHashes": {
-        "facebook": "ce17cefa",
-        "instagram": "4096058f",
-        "youtube": "668c43a2"
-      }
-    },
     {
       "id": "2026-12-18-currency-converter",
       "date": "2026-12-18",
@@ -750,7 +388,7 @@
         "imagePath": "assets/2026-12-18-currency-converter.jpg",
         "alt": "Currency Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.519Z",
+      "createdAt": "2026-12-18T17:57:09.078Z",
       "contentHashes": {
         "facebook": "b882d682",
         "instagram": "6907a19f",
@@ -1122,7 +760,7 @@
         "imagePath": "assets/2026-12-19-url-parser.jpg",
         "alt": "URL Parser practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.522Z",
+      "createdAt": "2026-12-18T17:57:09.084Z",
       "contentHashes": {
         "facebook": "97ff81c5",
         "instagram": "6e8ceef4",
@@ -1494,7 +1132,7 @@
         "imagePath": "assets/2026-12-20-discount-calculator.jpg",
         "alt": "Discount Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.526Z",
+      "createdAt": "2026-12-18T17:57:09.089Z",
       "contentHashes": {
         "facebook": "3bc8c56e",
         "instagram": "59691ec7",
@@ -1858,7 +1496,7 @@
         "imagePath": "assets/2026-12-21-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.528Z",
+      "createdAt": "2026-12-18T17:57:09.092Z",
       "contentHashes": {
         "facebook": "ab18519f",
         "instagram": "cb59a28c",
@@ -2230,7 +1868,7 @@
         "imagePath": "assets/2026-12-22-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.530Z",
+      "createdAt": "2026-12-18T17:57:09.095Z",
       "contentHashes": {
         "facebook": "a7403c75",
         "instagram": "e73eb585",
@@ -2602,7 +2240,7 @@
         "imagePath": "assets/2026-12-23-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.531Z",
+      "createdAt": "2026-12-18T17:57:09.097Z",
       "contentHashes": {
         "facebook": "cc5f4178",
         "instagram": "adcd37aa",
@@ -2972,7 +2610,7 @@
         "imagePath": "assets/2026-12-24-password-strength-checker.jpg",
         "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.533Z",
+      "createdAt": "2026-12-18T17:57:09.100Z",
       "contentHashes": {
         "facebook": "7291e8fc",
         "instagram": "a3b04d5b",
@@ -3344,7 +2982,7 @@
         "imagePath": "assets/2026-12-25-markup-calculator.jpg",
         "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.534Z",
+      "createdAt": "2026-12-18T17:57:09.102Z",
       "contentHashes": {
         "facebook": "8333a20d",
         "instagram": "9f701ed",
@@ -3719,7 +3357,7 @@
         "imagePath": "assets/2026-12-26-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.536Z",
+      "createdAt": "2026-12-18T17:57:09.104Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "8135422",
@@ -4084,7 +3722,7 @@
         "imagePath": "assets/2026-12-27-cron-expression-generator.jpg",
         "alt": "Cron Expression Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.537Z",
+      "createdAt": "2026-12-18T17:57:09.106Z",
       "contentHashes": {
         "facebook": "66ddb406",
         "instagram": "c18a3e8",
@@ -4451,7 +4089,7 @@
         "imagePath": "assets/2026-12-28-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.539Z",
+      "createdAt": "2026-12-18T17:57:09.108Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "b4011e2e",
@@ -4818,7 +4456,7 @@
         "imagePath": "assets/2026-12-29-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.540Z",
+      "createdAt": "2026-12-18T17:57:09.111Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "aefed9e6",
@@ -5185,7 +4823,7 @@
         "imagePath": "assets/2026-12-30-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.542Z",
+      "createdAt": "2026-12-18T17:57:09.113Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "ba2517fa",
@@ -5552,7 +5190,7 @@
         "imagePath": "assets/2026-12-31-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.544Z",
+      "createdAt": "2026-12-18T17:57:09.116Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "2f58a877",
@@ -5927,7 +5565,7 @@
         "imagePath": "assets/2027-01-01-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.546Z",
+      "createdAt": "2026-12-18T17:57:09.119Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "31aceb66",
@@ -6294,7 +5932,7 @@
         "imagePath": "assets/2027-01-02-vat-calculator.jpg",
         "alt": "VAT Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.547Z",
+      "createdAt": "2026-12-18T17:57:09.120Z",
       "contentHashes": {
         "facebook": "d760c43c",
         "instagram": "997c3016",
@@ -6658,7 +6296,7 @@
         "imagePath": "assets/2027-01-03-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.549Z",
+      "createdAt": "2026-12-18T17:57:09.123Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "fc7d4c1",
@@ -7033,7 +6671,7 @@
         "imagePath": "assets/2027-01-04-color-contrast-checker.jpg",
         "alt": "Color Contrast Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.550Z",
+      "createdAt": "2026-12-18T17:57:09.124Z",
       "contentHashes": {
         "facebook": "c300dec1",
         "instagram": "859bdd99",
@@ -7405,7 +7043,7 @@
         "imagePath": "assets/2027-01-05-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.551Z",
+      "createdAt": "2026-12-18T17:57:09.126Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "efae473b",
@@ -7772,7 +7410,7 @@
         "imagePath": "assets/2027-01-06-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.553Z",
+      "createdAt": "2026-12-18T17:57:09.128Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "218b0ebe",
@@ -8144,7 +7782,7 @@
         "imagePath": "assets/2027-01-07-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.554Z",
+      "createdAt": "2026-12-18T17:57:09.131Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "4f1e02f0",
@@ -8519,7 +8157,7 @@
         "imagePath": "assets/2027-01-08-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.556Z",
+      "createdAt": "2026-12-18T17:57:09.133Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "a43fd3b5",
@@ -8891,7 +8529,7 @@
         "imagePath": "assets/2027-01-09-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.558Z",
+      "createdAt": "2026-12-18T17:57:09.136Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "3ccb0871",
@@ -9258,7 +8896,7 @@
         "imagePath": "assets/2027-01-10-gpa-calculator.jpg",
         "alt": "GPA Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.559Z",
+      "createdAt": "2026-12-18T17:57:09.138Z",
       "contentHashes": {
         "facebook": "29340cf1",
         "instagram": "da59649e",
@@ -9623,7 +9261,7 @@
         "imagePath": "assets/2027-01-11-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.561Z",
+      "createdAt": "2026-12-18T17:57:09.140Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "a78ba2b0",
@@ -9988,7 +9626,7 @@
         "imagePath": "assets/2027-01-12-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.562Z",
+      "createdAt": "2026-12-18T17:57:09.143Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "fbdcb17f",
@@ -10360,7 +9998,7 @@
         "imagePath": "assets/2027-01-13-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.564Z",
+      "createdAt": "2026-12-18T17:57:09.145Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "8abf124d",
@@ -10727,7 +10365,7 @@
         "imagePath": "assets/2027-01-14-commission-calculator.jpg",
         "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.565Z",
+      "createdAt": "2026-12-18T17:57:09.147Z",
       "contentHashes": {
         "facebook": "d7a1fad4",
         "instagram": "a1b4e0f5",
@@ -11092,11 +10730,383 @@
         "imagePath": "assets/2027-01-15-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-17T18:10:47.567Z",
+      "createdAt": "2026-12-18T17:57:09.149Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "be5e2762",
         "youtube": "4851aae5"
+      }
+    },
+    {
+      "id": "2027-01-16-color-picker",
+      "date": "2027-01-16",
+      "version": 2,
+      "tool": {
+        "name": "Color Picker",
+        "slug": "color-picker",
+        "category": "Generator",
+        "description": "Pick and convert colors."
+      },
+      "lesson": {
+        "hook": "Need a quick way to pick and convert colors?",
+        "problem": "Pick and convert colors",
+        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
+        "check": "Check the result against the requirements of your task.",
+        "takeaway": "Check the result against the requirements of your task.",
+        "factualBasis": [
+          "Pick and convert colors."
+        ]
+      },
+      "score": {
+        "total": -63.05,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 3,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 68
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Check Text Colour Contrast Against a Solid Background",
+          "slug": "check-text-colour-contrast-against-a-background",
+          "primaryKeyword": "color contrast checker"
+        },
+        {
+          "title": "Choose a Colour and Read Its HEX, RGB and HSL Values",
+          "slug": "choose-a-colour-and-read-hex-rgb-hsl",
+          "primaryKeyword": "color picker"
+        },
+        {
+          "title": "Two-Colour CSS Gradients with Readable Content Above Them",
+          "slug": "two-colour-css-gradients-with-readable-content",
+          "primaryKeyword": "gradient generator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_social",
+      "facebook": {
+        "title": "Pick and convert colors: Color Picker",
+        "hook": "Need a quick way to pick and convert colors?",
+        "message": "QUICK WALKTHROUGH · Color Picker\n\nPick and convert colors.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #OnlineTools",
+        "caption": "QUICK WALKTHROUGH · Color Picker\n\nPick and convert colors.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #OnlineTools",
+        "keywords": [
+          "Color Picker",
+          "Generator tool",
+          "Huzaifa Tools",
+          "color",
+          "picker",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#OnlineTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to pick and convert colors?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Color Picker."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need a quick way to pick and convert colors · Color Picker",
+        "hook": "Need a quick way to pick and convert colors?",
+        "caption": "Need a quick way to pick and convert colors? Here is a short, practical demo of Color Picker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #OnlineTools #QuickTutorial",
+        "keywords": [
+          "Color Picker",
+          "Generator tool",
+          "Huzaifa Tools",
+          "color",
+          "picker",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#OnlineTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to pick and convert colors?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Color Picker."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-16-color-picker.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need a quick way to pick and convert colors | Color Picker #Shorts",
+        "hook": "Need a quick way to pick and convert colors?",
+        "description": "Pick and convert colors. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #OnlineTools",
+        "keywords": [
+          "Color Picker",
+          "Generator tool",
+          "Huzaifa Tools",
+          "color",
+          "picker",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#OnlineTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to pick and convert colors?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Color Picker."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need a quick way to pick and convert colors?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Color Picker."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to pick and convert colors?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Color Picker."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to pick and convert colors?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Color Picker."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need a quick way to pick and convert colors?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Color Picker and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Color Picker."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-16-color-picker.jpg",
+        "alt": "Color Picker practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-18T17:57:09.152Z",
+      "contentHashes": {
+        "facebook": "daef6e5",
+        "instagram": "3186bc86",
+        "youtube": "8362949b"
       }
     }
   ]
