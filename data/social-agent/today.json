@@ -1,25 +1,25 @@
 {
-  "id": "2026-12-18-currency-converter",
-  "date": "2026-12-18",
+  "id": "2026-12-19-url-parser",
+  "date": "2026-12-19",
   "version": 2,
   "tool": {
-    "name": "Currency Converter",
-    "slug": "currency-converter",
-    "category": "Converter",
-    "description": "Convert between currencies."
+    "name": "URL Parser",
+    "slug": "url-parser",
+    "category": "Developer",
+    "description": "Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning."
   },
   "lesson": {
-    "hook": "Need to convert a value?",
-    "problem": "Convert a value and confirm the output units or format",
-    "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
-    "check": "Check the result against the requirements of your task.",
-    "takeaway": "Check the result against the requirements of your task.",
+    "hook": "Need to inspect a small sample?",
+    "problem": "Inspect a small, non-sensitive sample before using the output",
+    "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
+    "check": "Use a small, non-sensitive sample and inspect the output before using it.",
+    "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Convert between currencies."
+      "Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning."
     ]
   },
   "score": {
-    "total": 7.99,
+    "total": 7.97,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 2,
+        "relatedArticleCount": 3,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,62 +37,67 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Fixed-Rate Currency Conversion: A Worked Example, Not a Live Quote",
-      "slug": "fixed-rate-currency-conversion-example",
-      "primaryKeyword": "currency converter"
+      "title": "Create a QR Code and Verify the Destination Before Sharing",
+      "slug": "create-a-qr-code-and-verify-its-destination",
+      "primaryKeyword": "qr code generator"
     },
     {
-      "title": "Calculate Zakat with Gold or Silver Nisab: A Transparent Worksheet",
-      "slug": "calculate-zakat-gold-silver-nisab",
-      "primaryKeyword": "calculate Zakat with gold or silver nisab"
+      "title": "Scan a QR Code and Review the Decoded Text Before Acting",
+      "slug": "scan-a-qr-code-and-review-the-decoded-text",
+      "primaryKeyword": "qr code scanner"
+    },
+    {
+      "title": "Draft robots.txt Rules Without Accidentally Blocking Useful Content",
+      "slug": "draft-robots-txt-without-blocking-content",
+      "primaryKeyword": "robots.txt generator"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_social",
   "facebook": {
-    "title": "Convert a value and confirm the output units or format: Currency Converter",
-    "hook": "Need to convert a value?",
-    "message": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
-    "caption": "QUICK WALKTHROUGH · Currency Converter\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Converters",
+    "title": "Inspect a small, non-sensitive sample before using the output: URL Parser",
+    "hook": "Need to inspect a small sample?",
+    "message": "QUICK WALKTHROUGH · URL Parser\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · URL Parser\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Currency Converter",
-      "Converter tool",
+      "URL Parser",
+      "Developer tool",
       "Huzaifa Tools",
-      "currency",
-      "converter",
+      "url",
+      "parser",
       "step by step",
       "online utility"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Converters"
+      "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Currency Converter."
+        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using URL Parser."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -103,50 +108,50 @@
     ]
   },
   "instagram": {
-    "title": "Need to convert a value · Currency Converter",
-    "hook": "Need to convert a value?",
-    "caption": "Need to convert a value? Here is a short, practical demo of Currency Converter.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Converters #QuickTutorial",
+    "title": "Need to inspect a small sample · URL Parser",
+    "hook": "Need to inspect a small sample?",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of URL Parser.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "Currency Converter",
-      "Converter tool",
+      "URL Parser",
+      "Developer tool",
       "Huzaifa Tools",
-      "currency",
-      "converter",
+      "url",
+      "parser",
       "quick tutorial",
       "practical tip"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Converters",
+      "#DeveloperTools",
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Currency Converter."
+        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using URL Parser."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -155,53 +160,53 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-18-currency-converter.jpg"
+    "imagePath": "assets/2026-12-19-url-parser.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to convert a value | Currency Converter #Shorts",
-    "hook": "Need to convert a value?",
-    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Converters",
+    "title": "Need to inspect a small sample | URL Parser #Shorts",
+    "hook": "Need to inspect a small sample?",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Currency Converter",
-      "Converter tool",
+      "URL Parser",
+      "Developer tool",
       "Huzaifa Tools",
-      "currency",
-      "converter",
+      "url",
+      "parser",
       "how to",
       "short tutorial"
     ],
     "hashtags": [
       "#Shorts",
       "#HuzaifaTools",
-      "#Converters"
+      "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/currency-converter?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261218&utm_content=currency-converter_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Currency Converter."
+        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using URL Parser."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -228,25 +233,25 @@
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Need to convert a value?"
+        "voiceover": "Need to inspect a small sample?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Currency Converter."
+        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using URL Parser."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+        "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the result against the requirements of your task."
+        "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+        "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
       },
       {
         "seconds": "20–25",
@@ -261,25 +266,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Currency Converter."
+          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using URL Parser."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -293,25 +298,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Currency Converter."
+          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using URL Parser."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -325,25 +330,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Need to convert a value?"
+          "voiceover": "Need to inspect a small sample?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Currency Converter and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Currency Converter."
+          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using URL Parser."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the result against the requirements of your task."
+          "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
+          "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
         },
         {
           "seconds": "20–25",
@@ -355,13 +360,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-18-currency-converter.jpg",
-    "alt": "Currency Converter practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-19-url-parser.jpg",
+    "alt": "URL Parser practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-18T17:57:09.078Z",
+  "createdAt": "2026-12-19T17:25:23.370Z",
   "contentHashes": {
-    "facebook": "b882d682",
-    "instagram": "6907a19f",
-    "youtube": "41f4e559"
+    "facebook": "97ff81c5",
+    "instagram": "6e8ceef4",
+    "youtube": "6d80fd4e"
   }
 }
