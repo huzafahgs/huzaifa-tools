@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-19-url-parser",
-  "date": "2026-12-19",
+  "id": "2026-12-20-cron-expression-generator",
+  "date": "2026-12-20",
   "version": 2,
   "tool": {
-    "name": "URL Parser",
-    "slug": "url-parser",
+    "name": "Cron Expression Generator",
+    "slug": "cron-expression-generator",
     "category": "Developer",
-    "description": "Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning."
+    "description": "Build common cron expressions and readable schedules."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,11 +15,11 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning."
+      "Build common cron expressions and readable schedules."
     ]
   },
   "score": {
-    "total": 7.97,
+    "total": 8,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 8,
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,33 +37,24 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Create a QR Code and Verify the Destination Before Sharing",
-      "slug": "create-a-qr-code-and-verify-its-destination",
-      "primaryKeyword": "qr code generator"
-    },
-    {
-      "title": "Scan a QR Code and Review the Decoded Text Before Acting",
-      "slug": "scan-a-qr-code-and-review-the-decoded-text",
-      "primaryKeyword": "qr code scanner"
-    },
-    {
-      "title": "Draft robots.txt Rules Without Accidentally Blocking Useful Content",
-      "slug": "draft-robots-txt-without-blocking-content",
-      "primaryKeyword": "robots.txt generator"
+      "title": "Choose a Five-Field Cron Schedule and Verify the Scheduler",
+      "slug": "choose-a-five-field-cron-schedule",
+      "primaryKeyword": "cron expression generator"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: URL Parser",
+    "title": "Inspect a small, non-sensitive sample before using the output: Cron Expression Generator",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · URL Parser\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · URL Parser\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · Cron Expression Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · Cron Expression Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "URL Parser",
+      "Cron Expression Generator",
       "Developer tool",
       "Huzaifa Tools",
-      "url",
-      "parser",
+      "cron",
+      "expression",
+      "generator",
       "step by step",
       "online utility"
     ],
@@ -72,7 +63,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -84,8 +75,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Parser."
+        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
       },
       {
         "seconds": "7–14",
@@ -108,15 +99,16 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · URL Parser",
+    "title": "Need to inspect a small sample · Cron Expression Generator",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of URL Parser.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "URL Parser",
+      "Cron Expression Generator",
       "Developer tool",
       "Huzaifa Tools",
-      "url",
-      "parser",
+      "cron",
+      "expression",
+      "generator",
       "quick tutorial",
       "practical tip"
     ],
@@ -126,7 +118,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -138,8 +130,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Parser."
+        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
       },
       {
         "seconds": "7–14",
@@ -160,19 +152,20 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-19-url-parser.jpg"
+    "imagePath": "assets/2026-12-20-cron-expression-generator.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | URL Parser #Shorts",
+    "title": "Need to inspect a small sample | Cron Expression Generator #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "URL Parser",
+      "Cron Expression Generator",
       "Developer tool",
       "Huzaifa Tools",
-      "url",
-      "parser",
+      "cron",
+      "expression",
+      "generator",
       "how to",
       "short tutorial"
     ],
@@ -182,7 +175,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -193,8 +186,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Parser."
+        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
       },
       {
         "seconds": "7–14",
@@ -238,8 +231,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using URL Parser."
+        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
       },
       {
         "seconds": "7–14",
@@ -271,8 +264,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Parser."
+          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
         },
         {
           "seconds": "7–14",
@@ -303,8 +296,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Parser."
+          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
         },
         {
           "seconds": "7–14",
@@ -335,8 +328,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for URL Parser and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using URL Parser."
+          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
         },
         {
           "seconds": "7–14",
@@ -360,13 +353,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-19-url-parser.jpg",
-    "alt": "URL Parser practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-20-cron-expression-generator.jpg",
+    "alt": "Cron Expression Generator practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-19T17:25:23.370Z",
+  "createdAt": "2026-12-20T17:34:54.401Z",
   "contentHashes": {
-    "facebook": "97ff81c5",
-    "instagram": "6e8ceef4",
-    "youtube": "6d80fd4e"
+    "facebook": "66ddb406",
+    "instagram": "813348d7",
+    "youtube": "3682a9ce"
   }
 }

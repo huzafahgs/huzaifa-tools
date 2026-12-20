@@ -1,45 +1,45 @@
 # HGS Social Agent V2 · 30-day content pipeline
 
-Window: 2026-12-19 to 2027-01-17 (Asia/Karachi)
+Window: 2026-12-20 to 2027-01-18 (Asia/Karachi)
 Topics: 30 unique tools · catalog: 116 registered tools · article records: 119
 Search Console: no current GSC export supplied; demand left unknown
 
 | Day | Tool | Category | Topic hook | Evidence |
 |---|---|---|---|---|
-| 2026-12-19 | URL Parser | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-20 | Discount Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-21 | Stopwatch | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-22 | Prime Number Checker | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-23 | Distance Calculator | Utility | Need a quick way to calculate distance between coordinates? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-24 | Password Strength Checker | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-20 | Cron Expression Generator | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-21 | Discount Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-22 | Stopwatch | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-23 | Prime Number Checker | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-24 | Distance Calculator | Utility | Need a quick way to calculate distance between coordinates? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-25 | Markup Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-26 | Meta Tag Generator | SEO | Need a quick way to generate seo, open graph, and twitter meta tags? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2026-12-27 | Cron Expression Generator | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-26 | Password Strength Checker | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2026-12-27 | Color Contrast Checker | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-28 | ROI Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-29 | Retirement Calculator | Finance | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-30 | BMR Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2026-12-31 | Grade Calculator | Student | Need a quick way to calculate weighted grade scores for students? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-01 | QR Code Generator | Generator | Need a quick way to create qr codes instantly? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-02 | VAT Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-03 | Timer | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-04 | Color Contrast Checker | Developer | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-05 | Budget Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-06 | Calorie Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-07 | Password Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-03 | Meta Tag Generator | SEO | Need a quick way to generate seo, open graph, and twitter meta tags? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-04 | Robots.txt Generator | SEO | Need a quick way to create clean robots.txt rules for search engines? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-05 | HMAC Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-06 | Budget Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-07 | Calorie Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-08 | QR Code Scanner | Generator | Need a quick way to scan qr codes with your camera? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-09 | Fibonacci Generator | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-09 | Timer | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-10 | GPA Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-11 | Text to Speech | Utility | Need a quick way to convert text to speech? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-12 | Robots.txt Generator | SEO | Need a quick way to create clean robots.txt rules for search engines? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-13 | HMAC Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-11 | Fibonacci Generator | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-12 | Text to Speech | Utility | Need a quick way to convert text to speech? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-13 | Screen Resolution Tester | Utility | Need a quick way to check your screen resolution? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-14 | Commission Calculator | Business | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-15 | Ideal Weight Calculator | Health | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-16 | Color Picker | Generator | Need a quick way to pick and convert colors? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-| 2027-01-17 | Time Calculator | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-16 | Password Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-17 | Color Picker | Generator | Need a quick way to pick and convert colors? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
+| 2027-01-18 | Factorial Calculator | Calculator | Checking a calculation before you use it? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 
-## 2026-12-19 · URL Parser
+## 2026-12-20 · Cron Expression Generator
 
-**Category:** Developer · **Tool:** Inspect a web URL's origin, hostname, path, parameters, fragment, and credential warning.
+**Category:** Developer · **Tool:** Build common cron expressions and readable schedules.
 
 **Hook:** Need to inspect a small sample?
 
@@ -51,9 +51,9 @@ Search Console: no current GSC export supplied; demand left unknown
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: URL Parser
+**Title:** Inspect a small, non-sensitive sample before using the output: Cron Expression Generator
 
-QUICK WALKTHROUGH · URL Parser
+QUICK WALKTHROUGH · Cron Expression Generator
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -65,54 +65,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, step by step, online utility
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · URL Parser
+**Title:** Need to inspect a small sample · Cron Expression Generator
 
-Need to inspect a small sample? Here is a short, practical demo of URL Parser.
+Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, quick tutorial, practical tip
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | URL Parser #Shorts
+**Title:** Need to inspect a small sample | Cron Expression Generator #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** URL Parser, Developer tool, Huzaifa Tools, url, parser, how to, short tutorial
+**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/url-parser?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261219&utm_content=url-parser_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -120,7 +120,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -128,16 +128,16 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for URL Parser and show its actual controls. Voiceover: “Here is a quick walkthrough using URL Parser.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-19-url-parser.jpg
+**JPEG preview:** assets/2026-12-20-cron-expression-generator.jpg
 
 ---
 
-## 2026-12-20 · Discount Calculator
+## 2026-12-21 · Discount Calculator
 
 **Category:** Calculator · **Tool:** Calculate discounts and final price.
 
@@ -167,7 +167,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=discount-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=discount-calculator_facebook
 
 ### Instagram Reels
 
@@ -179,7 +179,7 @@ Enter a small example using the units shown, then inspect each input and the dis
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=discount-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=discount-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -187,7 +187,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=discount-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=discount-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -199,7 +199,7 @@ Estimate a result from your own inputs and check the assumptions. Enter a small 
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=discount-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=discount-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -207,7 +207,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Discount Calculator, Calculator tool, Huzaifa Tools, discount, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=discount-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/discount-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=discount-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -233,11 +233,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-20-discount-calculator.jpg
+**JPEG preview:** assets/2026-12-21-discount-calculator.jpg
 
 ---
 
-## 2026-12-21 · Stopwatch
+## 2026-12-22 · Stopwatch
 
 **Category:** Time · **Tool:** A simple stopwatch timer.
 
@@ -267,7 +267,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Stopwatch, Time tool, Huzaifa Tools, stopwatch, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=stopwatch_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=stopwatch_facebook
 
 ### Instagram Reels
 
@@ -279,7 +279,7 @@ Try a short, non-sensitive example and compare the output with what your task re
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=stopwatch_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=stopwatch_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -287,7 +287,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Stopwatch, Time tool, Huzaifa Tools, stopwatch, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=stopwatch_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=stopwatch_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -299,7 +299,7 @@ Convert a value and confirm the output units or format. Try a short, non-sensiti
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=stopwatch_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=stopwatch_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -307,7 +307,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Stopwatch, Time tool, Huzaifa Tools, stopwatch, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261221&utm_content=stopwatch_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=stopwatch_youtube
 
 ### Facebook Reels storyboard
 
@@ -333,11 +333,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-21-stopwatch.jpg
+**JPEG preview:** assets/2026-12-22-stopwatch.jpg
 
 ---
 
-## 2026-12-22 · Prime Number Checker
+## 2026-12-23 · Prime Number Checker
 
 **Category:** Number · **Tool:** Check if a number is prime.
 
@@ -367,7 +367,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Prime Number Checker, Number tool, Huzaifa Tools, prime, checker, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=prime-checker_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=prime-checker_facebook
 
 ### Instagram Reels
 
@@ -379,7 +379,7 @@ Try a short, non-sensitive example and compare the output with what your task re
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=prime-checker_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=prime-checker_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -387,7 +387,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Prime Number Checker, Number tool, Huzaifa Tools, prime, checker, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=prime-checker_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=prime-checker_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -399,7 +399,7 @@ Convert a value and confirm the output units or format. Try a short, non-sensiti
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=prime-checker_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=prime-checker_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -407,7 +407,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Prime Number Checker, Number tool, Huzaifa Tools, prime, checker, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=prime-checker_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=prime-checker_youtube
 
 ### Facebook Reels storyboard
 
@@ -433,11 +433,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-22-prime-checker.jpg
+**JPEG preview:** assets/2026-12-23-prime-checker.jpg
 
 ---
 
-## 2026-12-23 · Distance Calculator
+## 2026-12-24 · Distance Calculator
 
 **Category:** Utility · **Tool:** Calculate distance between coordinates.
 
@@ -467,7 +467,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Distance Calculator, Utility tool, Huzaifa Tools, distance, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=distance-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=distance-calculator_facebook
 
 ### Instagram Reels
 
@@ -479,7 +479,7 @@ Try a short, non-sensitive example and compare the output with what your task re
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=distance-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=distance-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -487,7 +487,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Distance Calculator, Utility tool, Huzaifa Tools, distance, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=distance-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=distance-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -499,7 +499,7 @@ Calculate distance between coordinates. Try a short, non-sensitive example and c
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=distance-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=distance-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -507,7 +507,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Distance Calculator, Utility tool, Huzaifa Tools, distance, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261223&utm_content=distance-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=distance-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -533,107 +533,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-23-distance-calculator.jpg
-
----
-
-## 2026-12-24 · Password Strength Checker
-
-**Category:** Security · **Tool:** Check password strength and get security suggestions.
-
-**Hook:** Need to inspect a small sample?
-
-**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
-
-### Facebook Page
-
-**Title:** Inspect a small, non-sensitive sample before using the output: Password Strength Checker
-
-QUICK WALKTHROUGH · Password Strength Checker
-
-Inspect a small, non-sensitive sample before using the output.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Try one small example and tell us which everyday tool task to explain next.
-
-#HuzaifaTools #SecurityTools
-
-**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, step by step, online utility
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=password-strength-checker_facebook
-
-### Instagram Reels
-
-**Title:** Need to inspect a small sample · Password Strength Checker
-
-Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Save this Reel for later, then try the same steps with a non-sensitive example.
-
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=password-strength-checker_instagram
-
-Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
-
-#HuzaifaTools #SecurityTools #QuickTutorial
-
-**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, quick tutorial, practical tip
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=password-strength-checker_instagram
-
-**Link placement:** plain-text caption URL; not guaranteed tappable
-
-### YouTube Shorts
-
-**Title:** Need to inspect a small sample | Password Strength Checker #Shorts
-
-Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Tool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=password-strength-checker_youtube
-
-Follow for practical walkthroughs; the tracked tool link is in the description.
-
-#Shorts #HuzaifaTools #SecurityTools
-
-**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, how to, short tutorial
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=password-strength-checker_youtube
-
-### Facebook Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
-
-### Instagram Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
-
-### YouTube Shorts storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
-
-**JPEG preview:** assets/2026-12-24-password-strength-checker.jpg
+**JPEG preview:** assets/2026-12-24-distance-calculator.jpg
 
 ---
 
@@ -737,109 +637,109 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2026-12-26 · Meta Tag Generator
+## 2026-12-26 · Password Strength Checker
 
-**Category:** SEO · **Tool:** Generate SEO, Open Graph, and Twitter meta tags.
+**Category:** Security · **Tool:** Check password strength and get security suggestions.
 
-**Hook:** Need a quick way to generate seo, open graph, and twitter meta tags?
+**Hook:** Need to inspect a small sample?
 
-**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
+**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
 
-**Check:** Check the result against the requirements of your task.
+**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
 
 **Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
 
 ### Facebook Page
 
-**Title:** Generate SEO, Open Graph, and Twitter meta tags: Meta Tag Generator
+**Title:** Inspect a small, non-sensitive sample before using the output: Password Strength Checker
 
-QUICK WALKTHROUGH · Meta Tag Generator
+QUICK WALKTHROUGH · Password Strength Checker
 
-Generate SEO, Open Graph, and Twitter meta tags.
+Inspect a small, non-sensitive sample before using the output.
 
-Try a short, non-sensitive example and compare the output with what your task requires.
+Paste a harmless sample, run the tool, and inspect the output or validation message.
 
-Check the result against the requirements of your task.
+Use sample values only. Never show real passwords, keys, tokens, or private data.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #SEOTools
+#HuzaifaTools #SecurityTools
 
-**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, step by step, online utility
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=meta-tag-generator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=password-strength-checker_facebook
 
 ### Instagram Reels
 
-**Title:** Need a quick way to generate seo, open graph, and twitter meta tags · Meta Tag Generator
+**Title:** Need to inspect a small sample · Password Strength Checker
 
-Need a quick way to generate seo, open graph, and twitter meta tags? Here is a short, practical demo of Meta Tag Generator.
+Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.
 
-Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
+Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=meta-tag-generator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=password-strength-checker_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #SEOTools #QuickTutorial
+#HuzaifaTools #SecurityTools #QuickTutorial
 
-**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, quick tutorial, practical tip
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=meta-tag-generator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=password-strength-checker_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need a quick way to generate seo, open graph, and twitter meta tags | Meta Tag Generator #Shorts
+**Title:** Need to inspect a small sample | Password Strength Checker #Shorts
 
-Generate SEO, Open Graph, and Twitter meta tags. Try a short, non-sensitive example and compare the output with what your task requires.
+Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
-Check the result against the requirements of your task.
+Use sample values only. Never show real passwords, keys, tokens, or private data.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=meta-tag-generator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=password-strength-checker_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #SEOTools
+#Shorts #HuzaifaTools #SecurityTools
 
-**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, how to, short tutorial
+**Keywords:** Password Strength Checker, Security tool, Huzaifa Tools, password, strength, checker, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=meta-tag-generator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=password-strength-checker_youtube
 
 ### Facebook Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Strength Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Strength Checker.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-26-meta-tag-generator.jpg
+**JPEG preview:** assets/2026-12-26-password-strength-checker.jpg
 
 ---
 
-## 2026-12-27 · Cron Expression Generator
+## 2026-12-27 · Color Contrast Checker
 
-**Category:** Developer · **Tool:** Build common cron expressions and readable schedules.
+**Category:** Developer · **Tool:** Check WCAG contrast ratios for text and backgrounds.
 
 **Hook:** Need to inspect a small sample?
 
@@ -851,9 +751,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: Cron Expression Generator
+**Title:** Inspect a small, non-sensitive sample before using the output: Color Contrast Checker
 
-QUICK WALKTHROUGH · Cron Expression Generator
+QUICK WALKTHROUGH · Color Contrast Checker
 
 Inspect a small, non-sensitive sample before using the output.
 
@@ -865,54 +765,54 @@ Try one small example and tell us which everyday tool task to explain next.
 
 #HuzaifaTools #DeveloperTools
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, step by step, online utility
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=color-contrast-checker_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · Cron Expression Generator
+**Title:** Need to inspect a small sample · Color Contrast Checker
 
-Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.
+Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.
 
 Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=color-contrast-checker_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
 #HuzaifaTools #DeveloperTools #QuickTutorial
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, quick tutorial, practical tip
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=color-contrast-checker_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | Cron Expression Generator #Shorts
+**Title:** Need to inspect a small sample | Color Contrast Checker #Shorts
 
 Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
 
 Use a small, non-sensitive sample and inspect the output before using it.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=color-contrast-checker_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
 #Shorts #HuzaifaTools #DeveloperTools
 
-**Keywords:** Cron Expression Generator, Developer tool, Huzaifa Tools, cron, expression, generator, how to, short tutorial
+**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=cron-expression-generator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=color-contrast-checker_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -920,7 +820,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -928,12 +828,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Cron Expression Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
 - **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2026-12-27-cron-expression-generator.jpg
+**JPEG preview:** assets/2026-12-27-color-contrast-checker.jpg
 
 ---
 
@@ -1537,11 +1437,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-03 · Timer
+## 2027-01-03 · Meta Tag Generator
 
-**Category:** Time · **Tool:** Set a countdown timer.
+**Category:** SEO · **Tool:** Generate SEO, Open Graph, and Twitter meta tags.
 
-**Hook:** Need to convert a value?
+**Hook:** Need a quick way to generate seo, open graph, and twitter meta tags?
 
 **Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
 
@@ -1551,11 +1451,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Convert a value and confirm the output units or format: Timer
+**Title:** Generate SEO, Open Graph, and Twitter meta tags: Meta Tag Generator
 
-QUICK WALKTHROUGH · Timer
+QUICK WALKTHROUGH · Meta Tag Generator
 
-Convert a value and confirm the output units or format.
+Generate SEO, Open Graph, and Twitter meta tags.
 
 Try a short, non-sensitive example and compare the output with what your task requires.
 
@@ -1563,181 +1463,281 @@ Check the result against the requirements of your task.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #TimeTools
+#HuzaifaTools #SEOTools
 
-**Keywords:** Timer, Time tool, Huzaifa Tools, timer, step by step, online utility
+**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=timer_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=meta-tag-generator_facebook
 
 ### Instagram Reels
 
-**Title:** Need to convert a value · Timer
+**Title:** Need a quick way to generate seo, open graph, and twitter meta tags · Meta Tag Generator
 
-Need to convert a value? Here is a short, practical demo of Timer.
+Need a quick way to generate seo, open graph, and twitter meta tags? Here is a short, practical demo of Meta Tag Generator.
 
 Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=timer_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=meta-tag-generator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #TimeTools #QuickTutorial
+#HuzaifaTools #SEOTools #QuickTutorial
 
-**Keywords:** Timer, Time tool, Huzaifa Tools, timer, quick tutorial, practical tip
+**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=timer_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=meta-tag-generator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to convert a value | Timer #Shorts
+**Title:** Need a quick way to generate seo, open graph, and twitter meta tags | Meta Tag Generator #Shorts
 
-Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
+Generate SEO, Open Graph, and Twitter meta tags. Try a short, non-sensitive example and compare the output with what your task requires.
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=timer_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=meta-tag-generator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #TimeTools
+#Shorts #HuzaifaTools #SEOTools
 
-**Keywords:** Timer, Time tool, Huzaifa Tools, timer, how to, short tutorial
+**Keywords:** Meta Tag Generator, SEO tool, Huzaifa Tools, meta, tag, generator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=timer_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270103&utm_content=meta-tag-generator_youtube
 
 ### Facebook Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to generate seo, open graph, and twitter meta tags?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Meta Tag Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Meta Tag Generator.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-03-timer.jpg
+**JPEG preview:** assets/2027-01-03-meta-tag-generator.jpg
 
 ---
 
-## 2027-01-04 · Color Contrast Checker
+## 2027-01-04 · Robots.txt Generator
 
-**Category:** Developer · **Tool:** Check WCAG contrast ratios for text and backgrounds.
+**Category:** SEO · **Tool:** Create clean robots.txt rules for search engines.
 
-**Hook:** Need to inspect a small sample?
+**Hook:** Need a quick way to create clean robots.txt rules for search engines?
 
-**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
+**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
 
-**Check:** Use a small, non-sensitive sample and inspect the output before using it.
+**Check:** Check the result against the requirements of your task.
 
 **Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
 
 ### Facebook Page
 
-**Title:** Inspect a small, non-sensitive sample before using the output: Color Contrast Checker
+**Title:** Create clean robots.txt rules for search engines: Robots.txt Generator
 
-QUICK WALKTHROUGH · Color Contrast Checker
+QUICK WALKTHROUGH · Robots.txt Generator
 
-Inspect a small, non-sensitive sample before using the output.
+Create clean robots.txt rules for search engines.
 
-Paste a harmless sample, run the tool, and inspect the output or validation message.
+Try a short, non-sensitive example and compare the output with what your task requires.
 
-Use a small, non-sensitive sample and inspect the output before using it.
+Check the result against the requirements of your task.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #DeveloperTools
+#HuzaifaTools #SEOTools
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, step by step, online utility
+**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=robots-txt-generator_facebook
 
 ### Instagram Reels
 
-**Title:** Need to inspect a small sample · Color Contrast Checker
+**Title:** Need a quick way to create clean robots.txt rules for search engines · Robots.txt Generator
 
-Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.
+Need a quick way to create clean robots.txt rules for search engines? Here is a short, practical demo of Robots.txt Generator.
 
-Paste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.
+Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=robots-txt-generator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #DeveloperTools #QuickTutorial
+#HuzaifaTools #SEOTools #QuickTutorial
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, quick tutorial, practical tip
+**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=robots-txt-generator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to inspect a small sample | Color Contrast Checker #Shorts
+**Title:** Need a quick way to create clean robots.txt rules for search engines | Robots.txt Generator #Shorts
 
-Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
+Create clean robots.txt rules for search engines. Try a short, non-sensitive example and compare the output with what your task requires.
 
-Use a small, non-sensitive sample and inspect the output before using it.
+Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=robots-txt-generator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #DeveloperTools
+#Shorts #HuzaifaTools #SEOTools
 
-**Keywords:** Color Contrast Checker, Developer tool, Huzaifa Tools, color, contrast, checker, how to, short tutorial
+**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=color-contrast-checker_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270104&utm_content=robots-txt-generator_youtube
+
+### Facebook Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
+
+### Instagram Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
+
+### YouTube Shorts storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
+
+**JPEG preview:** assets/2027-01-04-robots-txt-generator.jpg
+
+---
+
+## 2027-01-05 · HMAC Generator
+
+**Category:** Security · **Tool:** Generate HMAC signatures using Web Crypto.
+
+**Hook:** Need to inspect a small sample?
+
+**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
+
+### Facebook Page
+
+**Title:** Inspect a small, non-sensitive sample before using the output: HMAC Generator
+
+QUICK WALKTHROUGH · HMAC Generator
+
+Inspect a small, non-sensitive sample before using the output.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Try one small example and tell us which everyday tool task to explain next.
+
+#HuzaifaTools #SecurityTools
+
+**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, step by step, online utility
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=hmac-generator_facebook
+
+### Instagram Reels
+
+**Title:** Need to inspect a small sample · HMAC Generator
+
+Need to inspect a small sample? Here is a short, practical demo of HMAC Generator.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Save this Reel for later, then try the same steps with a non-sensitive example.
+
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=hmac-generator_instagram
+
+Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
+
+#HuzaifaTools #SecurityTools #QuickTutorial
+
+**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, quick tutorial, practical tip
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=hmac-generator_instagram
+
+**Link placement:** plain-text caption URL; not guaranteed tappable
+
+### YouTube Shorts
+
+**Title:** Need to inspect a small sample | HMAC Generator #Shorts
+
+Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Tool page: https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=hmac-generator_youtube
+
+Follow for practical walkthroughs; the tracked tool link is in the description.
+
+#Shorts #HuzaifaTools #SecurityTools
+
+**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, how to, short tutorial
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=hmac-generator_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls. Voiceover: “Here is a quick walkthrough using Color Contrast Checker.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
 - **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result. Voiceover: “Use a small, non-sensitive sample and inspect the output before using it.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-04-color-contrast-checker.jpg
+**JPEG preview:** assets/2027-01-05-hmac-generator.jpg
 
 ---
 
-## 2027-01-05 · Budget Calculator
+## 2027-01-06 · Budget Calculator
 
 **Category:** Business · **Tool:** Compare income, expenses, and monthly savings.
 
@@ -1767,7 +1767,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Budget Calculator, Business tool, Huzaifa Tools, budget, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=budget-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=budget-calculator_facebook
 
 ### Instagram Reels
 
@@ -1779,7 +1779,7 @@ Enter a small example using the units shown, then inspect each input and the dis
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=budget-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=budget-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -1787,7 +1787,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Budget Calculator, Business tool, Huzaifa Tools, budget, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=budget-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=budget-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -1799,7 +1799,7 @@ Estimate a result from your own inputs and check the assumptions. Enter a small 
 
 Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=budget-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=budget-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -1807,7 +1807,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Budget Calculator, Business tool, Huzaifa Tools, budget, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270105&utm_content=budget-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/budget-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=budget-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -1833,11 +1833,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-05-budget-calculator.jpg
+**JPEG preview:** assets/2027-01-06-budget-calculator.jpg
 
 ---
 
-## 2027-01-06 · Calorie Calculator
+## 2027-01-07 · Calorie Calculator
 
 **Category:** Health · **Tool:** Estimate daily calories based on activity level.
 
@@ -1867,7 +1867,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Calorie Calculator, Health tool, Huzaifa Tools, calorie, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=calorie-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=calorie-calculator_facebook
 
 ### Instagram Reels
 
@@ -1879,7 +1879,7 @@ Enter a small example using the units shown, then inspect each input and the dis
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=calorie-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=calorie-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -1887,7 +1887,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Calorie Calculator, Health tool, Huzaifa Tools, calorie, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=calorie-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=calorie-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -1899,7 +1899,7 @@ Estimate a result from your own inputs and check the assumptions. Enter a small 
 
 Treat calculator output as general information, not medical advice or diagnosis.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=calorie-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=calorie-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -1907,7 +1907,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Calorie Calculator, Health tool, Huzaifa Tools, calorie, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270106&utm_content=calorie-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/calorie-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=calorie-calculator_youtube
 
 ### Facebook Reels storyboard
 
@@ -1933,107 +1933,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Treat calculator output as general information, not medical advice or diagnosis. Pause long enough for viewers to read the real result. Voiceover: “Treat calculator output as general information, not medical advice or diagnosis.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-06-calorie-calculator.jpg
-
----
-
-## 2027-01-07 · Password Generator
-
-**Category:** Security · **Tool:** Generate a random password with selectable character sets.
-
-**Hook:** Need to inspect a small sample?
-
-**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
-
-### Facebook Page
-
-**Title:** Inspect a small, non-sensitive sample before using the output: Password Generator
-
-QUICK WALKTHROUGH · Password Generator
-
-Inspect a small, non-sensitive sample before using the output.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Try one small example and tell us which everyday tool task to explain next.
-
-#HuzaifaTools #SecurityTools
-
-**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, step by step, online utility
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=password-generator_facebook
-
-### Instagram Reels
-
-**Title:** Need to inspect a small sample · Password Generator
-
-Need to inspect a small sample? Here is a short, practical demo of Password Generator.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Save this Reel for later, then try the same steps with a non-sensitive example.
-
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=password-generator_instagram
-
-Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
-
-#HuzaifaTools #SecurityTools #QuickTutorial
-
-**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, quick tutorial, practical tip
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=password-generator_instagram
-
-**Link placement:** plain-text caption URL; not guaranteed tappable
-
-### YouTube Shorts
-
-**Title:** Need to inspect a small sample | Password Generator #Shorts
-
-Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Tool page: https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=password-generator_youtube
-
-Follow for practical walkthroughs; the tracked tool link is in the description.
-
-#Shorts #HuzaifaTools #SecurityTools
-
-**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, how to, short tutorial
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270107&utm_content=password-generator_youtube
-
-### Facebook Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
-
-### Instagram Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
-
-### YouTube Shorts storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
-
-**JPEG preview:** assets/2027-01-07-password-generator.jpg
+**JPEG preview:** assets/2027-01-07-calorie-calculator.jpg
 
 ---
 
@@ -2137,9 +2037,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-09 · Fibonacci Generator
+## 2027-01-09 · Timer
 
-**Category:** Number · **Tool:** Generate Fibonacci sequence.
+**Category:** Time · **Tool:** Set a countdown timer.
 
 **Hook:** Need to convert a value?
 
@@ -2151,9 +2051,9 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Convert a value and confirm the output units or format: Fibonacci Generator
+**Title:** Convert a value and confirm the output units or format: Timer
 
-QUICK WALKTHROUGH · Fibonacci Generator
+QUICK WALKTHROUGH · Timer
 
 Convert a value and confirm the output units or format.
 
@@ -2163,56 +2063,56 @@ Check the result against the requirements of your task.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #NumberTools
+#HuzaifaTools #TimeTools
 
-**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, step by step, online utility
+**Keywords:** Timer, Time tool, Huzaifa Tools, timer, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=fibonacci-generator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=timer_facebook
 
 ### Instagram Reels
 
-**Title:** Need to convert a value · Fibonacci Generator
+**Title:** Need to convert a value · Timer
 
-Need to convert a value? Here is a short, practical demo of Fibonacci Generator.
+Need to convert a value? Here is a short, practical demo of Timer.
 
 Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=fibonacci-generator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=timer_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #NumberTools #QuickTutorial
+#HuzaifaTools #TimeTools #QuickTutorial
 
-**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, quick tutorial, practical tip
+**Keywords:** Timer, Time tool, Huzaifa Tools, timer, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=fibonacci-generator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=timer_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to convert a value | Fibonacci Generator #Shorts
+**Title:** Need to convert a value | Timer #Shorts
 
 Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=fibonacci-generator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=timer_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #NumberTools
+#Shorts #HuzaifaTools #TimeTools
 
-**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, how to, short tutorial
+**Keywords:** Timer, Time tool, Huzaifa Tools, timer, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=fibonacci-generator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270109&utm_content=timer_youtube
 
 ### Facebook Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
@@ -2220,7 +2120,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### Instagram Reels storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
@@ -2228,12 +2128,12 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 ### YouTube Shorts storyboard
 
 - **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Timer and show its actual controls. Voiceover: “Here is a quick walkthrough using Timer.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-09-fibonacci-generator.jpg
+**JPEG preview:** assets/2027-01-09-timer.jpg
 
 ---
 
@@ -2337,7 +2237,107 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-11 · Text to Speech
+## 2027-01-11 · Fibonacci Generator
+
+**Category:** Number · **Tool:** Generate Fibonacci sequence.
+
+**Hook:** Need to convert a value?
+
+**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
+
+**Check:** Check the result against the requirements of your task.
+
+**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
+
+### Facebook Page
+
+**Title:** Convert a value and confirm the output units or format: Fibonacci Generator
+
+QUICK WALKTHROUGH · Fibonacci Generator
+
+Convert a value and confirm the output units or format.
+
+Try a short, non-sensitive example and compare the output with what your task requires.
+
+Check the result against the requirements of your task.
+
+Try one small example and tell us which everyday tool task to explain next.
+
+#HuzaifaTools #NumberTools
+
+**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, step by step, online utility
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=fibonacci-generator_facebook
+
+### Instagram Reels
+
+**Title:** Need to convert a value · Fibonacci Generator
+
+Need to convert a value? Here is a short, practical demo of Fibonacci Generator.
+
+Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
+
+Save this Reel for later, then try the same steps with a non-sensitive example.
+
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=fibonacci-generator_instagram
+
+Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
+
+#HuzaifaTools #NumberTools #QuickTutorial
+
+**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, quick tutorial, practical tip
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=fibonacci-generator_instagram
+
+**Link placement:** plain-text caption URL; not guaranteed tappable
+
+### YouTube Shorts
+
+**Title:** Need to convert a value | Fibonacci Generator #Shorts
+
+Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
+
+Check the result against the requirements of your task.
+
+Tool page: https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=fibonacci-generator_youtube
+
+Follow for practical walkthroughs; the tracked tool link is in the description.
+
+#Shorts #HuzaifaTools #NumberTools
+
+**Keywords:** Fibonacci Generator, Number tool, Huzaifa Tools, fibonacci, generator, how to, short tutorial
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/fibonacci-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=fibonacci-generator_youtube
+
+### Facebook Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
+
+### Instagram Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
+
+### YouTube Shorts storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Fibonacci Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Fibonacci Generator.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
+
+**JPEG preview:** assets/2027-01-11-fibonacci-generator.jpg
+
+---
+
+## 2027-01-12 · Text to Speech
 
 **Category:** Utility · **Tool:** Convert text to speech.
 
@@ -2367,7 +2367,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Text to Speech, Utility tool, Huzaifa Tools, text, to, speech, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=text-to-speech_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=text-to-speech_facebook
 
 ### Instagram Reels
 
@@ -2379,7 +2379,7 @@ Try a short, non-sensitive example and compare the output with what your task re
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=text-to-speech_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=text-to-speech_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -2387,7 +2387,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Text to Speech, Utility tool, Huzaifa Tools, text, to, speech, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=text-to-speech_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=text-to-speech_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -2399,7 +2399,7 @@ Convert text to speech. Try a short, non-sensitive example and compare the outpu
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=text-to-speech_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=text-to-speech_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -2407,7 +2407,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Text to Speech, Utility tool, Huzaifa Tools, text, to, speech, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270111&utm_content=text-to-speech_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/text-to-speech?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=text-to-speech_youtube
 
 ### Facebook Reels storyboard
 
@@ -2433,15 +2433,15 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-11-text-to-speech.jpg
+**JPEG preview:** assets/2027-01-12-text-to-speech.jpg
 
 ---
 
-## 2027-01-12 · Robots.txt Generator
+## 2027-01-13 · Screen Resolution Tester
 
-**Category:** SEO · **Tool:** Create clean robots.txt rules for search engines.
+**Category:** Utility · **Tool:** Check your screen resolution.
 
-**Hook:** Need a quick way to create clean robots.txt rules for search engines?
+**Hook:** Need a quick way to check your screen resolution?
 
 **Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
 
@@ -2451,11 +2451,11 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ### Facebook Page
 
-**Title:** Create clean robots.txt rules for search engines: Robots.txt Generator
+**Title:** Check your screen resolution: Screen Resolution Tester
 
-QUICK WALKTHROUGH · Robots.txt Generator
+QUICK WALKTHROUGH · Screen Resolution Tester
 
-Create clean robots.txt rules for search engines.
+Check your screen resolution.
 
 Try a short, non-sensitive example and compare the output with what your task requires.
 
@@ -2463,177 +2463,77 @@ Check the result against the requirements of your task.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #SEOTools
+#HuzaifaTools #OnlineTools
 
-**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, step by step, online utility
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=robots-txt-generator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=screen-resolution_facebook
 
 ### Instagram Reels
 
-**Title:** Need a quick way to create clean robots.txt rules for search engines · Robots.txt Generator
+**Title:** Need a quick way to check your screen resolution · Screen Resolution Tester
 
-Need a quick way to create clean robots.txt rules for search engines? Here is a short, practical demo of Robots.txt Generator.
+Need a quick way to check your screen resolution? Here is a short, practical demo of Screen Resolution Tester.
 
 Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=robots-txt-generator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=screen-resolution_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #SEOTools #QuickTutorial
+#HuzaifaTools #OnlineTools #QuickTutorial
 
-**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, quick tutorial, practical tip
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=robots-txt-generator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=screen-resolution_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need a quick way to create clean robots.txt rules for search engines | Robots.txt Generator #Shorts
+**Title:** Need a quick way to check your screen resolution | Screen Resolution Tester #Shorts
 
-Create clean robots.txt rules for search engines. Try a short, non-sensitive example and compare the output with what your task requires.
+Check your screen resolution. Try a short, non-sensitive example and compare the output with what your task requires.
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=robots-txt-generator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=screen-resolution_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #SEOTools
+#Shorts #HuzaifaTools #OnlineTools
 
-**Keywords:** Robots.txt Generator, SEO tool, Huzaifa Tools, robots, txt, generator, how to, short tutorial
+**Keywords:** Screen Resolution Tester, Utility tool, Huzaifa Tools, screen, resolution, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/robots-txt-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270112&utm_content=robots-txt-generator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/screen-resolution?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=screen-resolution_youtube
 
 ### Facebook Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to create clean robots.txt rules for search engines?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Robots.txt Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Robots.txt Generator.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need a quick way to check your screen resolution?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Screen Resolution Tester and show its actual controls. Voiceover: “Here is a quick walkthrough using Screen Resolution Tester.”
 - **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-12-robots-txt-generator.jpg
-
----
-
-## 2027-01-13 · HMAC Generator
-
-**Category:** Security · **Tool:** Generate HMAC signatures using Web Crypto.
-
-**Hook:** Need to inspect a small sample?
-
-**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
-
-### Facebook Page
-
-**Title:** Inspect a small, non-sensitive sample before using the output: HMAC Generator
-
-QUICK WALKTHROUGH · HMAC Generator
-
-Inspect a small, non-sensitive sample before using the output.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Try one small example and tell us which everyday tool task to explain next.
-
-#HuzaifaTools #SecurityTools
-
-**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, step by step, online utility
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=hmac-generator_facebook
-
-### Instagram Reels
-
-**Title:** Need to inspect a small sample · HMAC Generator
-
-Need to inspect a small sample? Here is a short, practical demo of HMAC Generator.
-
-Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Save this Reel for later, then try the same steps with a non-sensitive example.
-
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=hmac-generator_instagram
-
-Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
-
-#HuzaifaTools #SecurityTools #QuickTutorial
-
-**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, quick tutorial, practical tip
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=hmac-generator_instagram
-
-**Link placement:** plain-text caption URL; not guaranteed tappable
-
-### YouTube Shorts
-
-**Title:** Need to inspect a small sample | HMAC Generator #Shorts
-
-Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
-
-Use sample values only. Never show real passwords, keys, tokens, or private data.
-
-Tool page: https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=hmac-generator_youtube
-
-Follow for practical walkthroughs; the tracked tool link is in the description.
-
-#Shorts #HuzaifaTools #SecurityTools
-
-**Keywords:** HMAC Generator, Security tool, Huzaifa Tools, hmac, generator, how to, short tutorial
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/hmac-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270113&utm_content=hmac-generator_youtube
-
-### Facebook Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
-
-### Instagram Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
-
-### YouTube Shorts storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for HMAC Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using HMAC Generator.”
-- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
-- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
-
-**JPEG preview:** assets/2027-01-13-hmac-generator.jpg
+**JPEG preview:** assets/2027-01-13-screen-resolution.jpg
 
 ---
 
@@ -2837,7 +2737,107 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 ---
 
-## 2027-01-16 · Color Picker
+## 2027-01-16 · Password Generator
+
+**Category:** Security · **Tool:** Generate a random password with selectable character sets.
+
+**Hook:** Need to inspect a small sample?
+
+**Useful action:** Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+**Check:** Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
+
+### Facebook Page
+
+**Title:** Inspect a small, non-sensitive sample before using the output: Password Generator
+
+QUICK WALKTHROUGH · Password Generator
+
+Inspect a small, non-sensitive sample before using the output.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Try one small example and tell us which everyday tool task to explain next.
+
+#HuzaifaTools #SecurityTools
+
+**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, step by step, online utility
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=password-generator_facebook
+
+### Instagram Reels
+
+**Title:** Need to inspect a small sample · Password Generator
+
+Need to inspect a small sample? Here is a short, practical demo of Password Generator.
+
+Paste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Save this Reel for later, then try the same steps with a non-sensitive example.
+
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=password-generator_instagram
+
+Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
+
+#HuzaifaTools #SecurityTools #QuickTutorial
+
+**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, quick tutorial, practical tip
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=password-generator_instagram
+
+**Link placement:** plain-text caption URL; not guaranteed tappable
+
+### YouTube Shorts
+
+**Title:** Need to inspect a small sample | Password Generator #Shorts
+
+Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.
+
+Use sample values only. Never show real passwords, keys, tokens, or private data.
+
+Tool page: https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=password-generator_youtube
+
+Follow for practical walkthroughs; the tracked tool link is in the description.
+
+#Shorts #HuzaifaTools #SecurityTools
+
+**Keywords:** Password Generator, Security tool, Huzaifa Tools, password, generator, how to, short tutorial
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/password-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=password-generator_youtube
+
+### Facebook Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
+
+### Instagram Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
+
+### YouTube Shorts storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to inspect a small sample?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Password Generator and show its actual controls. Voiceover: “Here is a quick walkthrough using Password Generator.”
+- **7–14s · Demonstrate:** Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output. Voiceover: “Paste a harmless sample, run the tool, and inspect the output or validation message.”
+- **14–20s · Teach a check:** Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result. Voiceover: “Use sample values only. Never show real passwords, keys, tokens, or private data.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
+
+**JPEG preview:** assets/2027-01-16-password-generator.jpg
+
+---
+
+## 2027-01-17 · Color Picker
 
 **Category:** Generator · **Tool:** Pick and convert colors.
 
@@ -2867,7 +2867,7 @@ Try one small example and tell us which everyday tool task to explain next.
 
 **Keywords:** Color Picker, Generator tool, Huzaifa Tools, color, picker, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=color-picker_facebook
 
 ### Instagram Reels
 
@@ -2879,7 +2879,7 @@ Try a short, non-sensitive example and compare the output with what your task re
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=color-picker_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
@@ -2887,7 +2887,7 @@ Instagram may not make caption URLs tappable; the destination is also recorded s
 
 **Keywords:** Color Picker, Generator tool, Huzaifa Tools, color, picker, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=color-picker_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
@@ -2899,7 +2899,7 @@ Pick and convert colors. Try a short, non-sensitive example and compare the outp
 
 Check the result against the requirements of your task.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=color-picker_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
@@ -2907,7 +2907,7 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 
 **Keywords:** Color Picker, Generator tool, Huzaifa Tools, color, picker, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270116&utm_content=color-picker_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/color-picker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=color-picker_youtube
 
 ### Facebook Reels storyboard
 
@@ -2933,106 +2933,106 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-16-color-picker.jpg
+**JPEG preview:** assets/2027-01-17-color-picker.jpg
 
 ---
 
-## 2027-01-17 · Time Calculator
+## 2027-01-18 · Factorial Calculator
 
-**Category:** Time · **Tool:** Calculate time differences.
+**Category:** Calculator · **Tool:** Calculate factorials.
 
-**Hook:** Need to convert a value?
+**Hook:** Checking a calculation before you use it?
 
-**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
+**Useful action:** Enter a small example using the units shown, then inspect each input and the displayed result.
 
-**Check:** Check the result against the requirements of your task.
+**Check:** Check the inputs, units, rounding, and assumptions before using the result.
 
 **Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
 
 ### Facebook Page
 
-**Title:** Convert a value and confirm the output units or format: Time Calculator
+**Title:** Estimate a result from your own inputs and check the assumptions: Factorial Calculator
 
-QUICK WALKTHROUGH · Time Calculator
+QUICK WALKTHROUGH · Factorial Calculator
 
-Convert a value and confirm the output units or format.
+Estimate a result from your own inputs and check the assumptions.
 
-Try a short, non-sensitive example and compare the output with what your task requires.
+Enter a small example using the units shown, then inspect each input and the displayed result.
 
-Check the result against the requirements of your task.
+Check the inputs, units, rounding, and assumptions before using the result.
 
 Try one small example and tell us which everyday tool task to explain next.
 
-#HuzaifaTools #TimeTools
+#HuzaifaTools #Calculators
 
-**Keywords:** Time Calculator, Time tool, Huzaifa Tools, time, calculator, step by step, online utility
+**Keywords:** Factorial Calculator, Calculator tool, Huzaifa Tools, factorial, calculator, step by step, online utility
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=time-calculator_facebook
+**URL:** https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270118&utm_content=factorial-calculator_facebook
 
 ### Instagram Reels
 
-**Title:** Need to convert a value · Time Calculator
+**Title:** Checking a calculation before you use it · Factorial Calculator
 
-Need to convert a value? Here is a short, practical demo of Time Calculator.
+Checking a calculation before you use it? Here is a short, practical demo of Factorial Calculator.
 
-Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
+Enter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.
 
 Save this Reel for later, then try the same steps with a non-sensitive example.
 
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=time-calculator_instagram
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270118&utm_content=factorial-calculator_instagram
 
 Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
 
-#HuzaifaTools #TimeTools #QuickTutorial
+#HuzaifaTools #Calculators #QuickTutorial
 
-**Keywords:** Time Calculator, Time tool, Huzaifa Tools, time, calculator, quick tutorial, practical tip
+**Keywords:** Factorial Calculator, Calculator tool, Huzaifa Tools, factorial, calculator, quick tutorial, practical tip
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=time-calculator_instagram
+**URL:** https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270118&utm_content=factorial-calculator_instagram
 
 **Link placement:** plain-text caption URL; not guaranteed tappable
 
 ### YouTube Shorts
 
-**Title:** Need to convert a value | Time Calculator #Shorts
+**Title:** Checking a calculation before you use it | Factorial Calculator #Shorts
 
-Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
+Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.
 
-Check the result against the requirements of your task.
+Check the inputs, units, rounding, and assumptions before using the result.
 
-Tool page: https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=time-calculator_youtube
+Tool page: https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270118&utm_content=factorial-calculator_youtube
 
 Follow for practical walkthroughs; the tracked tool link is in the description.
 
-#Shorts #HuzaifaTools #TimeTools
+#Shorts #HuzaifaTools #Calculators
 
-**Keywords:** Time Calculator, Time tool, Huzaifa Tools, time, calculator, how to, short tutorial
+**Keywords:** Factorial Calculator, Calculator tool, Huzaifa Tools, factorial, calculator, how to, short tutorial
 
-**URL:** https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270117&utm_content=time-calculator_youtube
+**URL:** https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270118&utm_content=factorial-calculator_youtube
 
 ### Facebook Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Time Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Time Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Factorial Calculator.”
+- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
+- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
 
 ### Instagram Reels storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Time Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Time Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Factorial Calculator.”
+- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
+- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
 
 ### YouTube Shorts storyboard
 
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Time Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Time Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Checking a calculation before you use it?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Factorial Calculator.”
+- **7–14s · Demonstrate:** Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output. Voiceover: “Enter a small example using the units shown, then inspect each input and the displayed result.”
+- **14–20s · Teach a check:** Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result. Voiceover: “Check the inputs, units, rounding, and assumptions before using the result.”
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
-**JPEG preview:** assets/2027-01-17-time-calculator.jpg
+**JPEG preview:** assets/2027-01-18-factorial-calculator.jpg
 
 ---
