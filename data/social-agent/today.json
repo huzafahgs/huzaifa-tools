@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-20-cron-expression-generator",
-  "date": "2026-12-20",
+  "id": "2026-12-22-color-contrast-checker",
+  "date": "2026-12-22",
   "version": 2,
   "tool": {
-    "name": "Cron Expression Generator",
-    "slug": "cron-expression-generator",
+    "name": "Color Contrast Checker",
+    "slug": "color-contrast-checker",
     "category": "Developer",
-    "description": "Build common cron expressions and readable schedules."
+    "description": "Check WCAG contrast ratios for text and backgrounds."
   },
   "lesson": {
     "hook": "Need to inspect a small sample?",
@@ -15,7 +15,7 @@
     "check": "Use a small, non-sensitive sample and inspect the output before using it.",
     "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
     "factualBasis": [
-      "Build common cron expressions and readable schedules."
+      "Check WCAG contrast ratios for text and backgrounds."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 1,
+        "relatedArticleCount": 3,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,24 +37,34 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Choose a Five-Field Cron Schedule and Verify the Scheduler",
-      "slug": "choose-a-five-field-cron-schedule",
-      "primaryKeyword": "cron expression generator"
+      "title": "Check Text Colour Contrast Against a Solid Background",
+      "slug": "check-text-colour-contrast-against-a-background",
+      "primaryKeyword": "color contrast checker"
+    },
+    {
+      "title": "Choose a Colour and Read Its HEX, RGB and HSL Values",
+      "slug": "choose-a-colour-and-read-hex-rgb-hsl",
+      "primaryKeyword": "color picker"
+    },
+    {
+      "title": "Format CSS for a Readable Review, Then Check the Cascade",
+      "slug": "format-css-for-a-readable-review",
+      "primaryKeyword": "css formatter"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_social",
   "facebook": {
-    "title": "Inspect a small, non-sensitive sample before using the output: Cron Expression Generator",
+    "title": "Inspect a small, non-sensitive sample before using the output: Color Contrast Checker",
     "hook": "Need to inspect a small sample?",
-    "message": "QUICK WALKTHROUGH · Cron Expression Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-    "caption": "QUICK WALKTHROUGH · Cron Expression Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "message": "QUICK WALKTHROUGH · Color Contrast Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
+    "caption": "QUICK WALKTHROUGH · Color Contrast Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Cron Expression Generator",
+      "Color Contrast Checker",
       "Developer tool",
       "Huzaifa Tools",
-      "cron",
-      "expression",
-      "generator",
+      "color",
+      "contrast",
+      "checker",
       "step by step",
       "online utility"
     ],
@@ -63,7 +73,7 @@
       "#DeveloperTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -75,8 +85,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+        "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
       },
       {
         "seconds": "7–14",
@@ -99,16 +109,16 @@
     ]
   },
   "instagram": {
-    "title": "Need to inspect a small sample · Cron Expression Generator",
+    "title": "Need to inspect a small sample · Color Contrast Checker",
     "hook": "Need to inspect a small sample?",
-    "caption": "Need to inspect a small sample? Here is a short, practical demo of Cron Expression Generator.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
+    "caption": "Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
     "keywords": [
-      "Cron Expression Generator",
+      "Color Contrast Checker",
       "Developer tool",
       "Huzaifa Tools",
-      "cron",
-      "expression",
-      "generator",
+      "color",
+      "contrast",
+      "checker",
       "quick tutorial",
       "practical tip"
     ],
@@ -118,7 +128,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -130,8 +140,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+        "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
       },
       {
         "seconds": "7–14",
@@ -152,20 +162,20 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-20-cron-expression-generator.jpg"
+    "imagePath": "assets/2026-12-22-color-contrast-checker.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to inspect a small sample | Cron Expression Generator #Shorts",
+    "title": "Need to inspect a small sample | Color Contrast Checker #Shorts",
     "hook": "Need to inspect a small sample?",
-    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
+    "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
     "keywords": [
-      "Cron Expression Generator",
+      "Color Contrast Checker",
       "Developer tool",
       "Huzaifa Tools",
-      "cron",
-      "expression",
-      "generator",
+      "color",
+      "contrast",
+      "checker",
       "how to",
       "short tutorial"
     ],
@@ -175,7 +185,7 @@
       "#DeveloperTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/cron-expression-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261220&utm_content=cron-expression-generator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -186,8 +196,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+        "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
       },
       {
         "seconds": "7–14",
@@ -231,8 +241,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+        "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
       },
       {
         "seconds": "7–14",
@@ -264,8 +274,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+          "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
         },
         {
           "seconds": "7–14",
@@ -296,8 +306,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+          "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
         },
         {
           "seconds": "7–14",
@@ -328,8 +338,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Cron Expression Generator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Cron Expression Generator."
+          "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
         },
         {
           "seconds": "7–14",
@@ -353,13 +363,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-20-cron-expression-generator.jpg",
-    "alt": "Cron Expression Generator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-22-color-contrast-checker.jpg",
+    "alt": "Color Contrast Checker practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-20T17:34:54.401Z",
+  "createdAt": "2026-12-21T21:24:22.207Z",
   "contentHashes": {
-    "facebook": "66ddb406",
-    "instagram": "813348d7",
-    "youtube": "3682a9ce"
+    "facebook": "c300dec1",
+    "instagram": "41b77f86",
+    "youtube": "8fd02c64"
   }
 }
