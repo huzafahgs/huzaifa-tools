@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T21:24:22.273Z",
+  "generatedAt": "2026-12-22T19:46:23.499Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-22",
-    "end": "2027-01-20",
+    "start": "2026-12-23",
+    "end": "2027-01-21",
     "days": 30
   },
   "evidenceStatus": {
@@ -13,395 +13,19 @@
     "registeredToolInventory": 116
   },
   "categoryDistribution": {
-    "Developer": 1,
     "Calculator": 5,
     "Time": 3,
     "Number": 3,
     "Utility": 3,
     "Security": 3,
     "SEO": 2,
-    "Business": 2,
+    "Business": 3,
     "Finance": 1,
     "Health": 3,
     "Student": 1,
     "Generator": 3
   },
   "items": [
-    {
-      "id": "2026-12-22-color-contrast-checker",
-      "date": "2026-12-22",
-      "version": 2,
-      "tool": {
-        "name": "Color Contrast Checker",
-        "slug": "color-contrast-checker",
-        "category": "Developer",
-        "description": "Check WCAG contrast ratios for text and backgrounds."
-      },
-      "lesson": {
-        "hook": "Need to inspect a small sample?",
-        "problem": "Inspect a small, non-sensitive sample before using the output",
-        "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
-        "check": "Use a small, non-sensitive sample and inspect the output before using it.",
-        "takeaway": "Use a small, non-sensitive sample and inspect the output before using it.",
-        "factualBasis": [
-          "Check WCAG contrast ratios for text and backgrounds."
-        ]
-      },
-      "score": {
-        "total": 8,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 3,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Check Text Colour Contrast Against a Solid Background",
-          "slug": "check-text-colour-contrast-against-a-background",
-          "primaryKeyword": "color contrast checker"
-        },
-        {
-          "title": "Choose a Colour and Read Its HEX, RGB and HSL Values",
-          "slug": "choose-a-colour-and-read-hex-rgb-hsl",
-          "primaryKeyword": "color picker"
-        },
-        {
-          "title": "Format CSS for a Readable Review, Then Check the Cascade",
-          "slug": "format-css-for-a-readable-review",
-          "primaryKeyword": "css formatter"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_social",
-      "facebook": {
-        "title": "Inspect a small, non-sensitive sample before using the output: Color Contrast Checker",
-        "hook": "Need to inspect a small sample?",
-        "message": "QUICK WALKTHROUGH · Color Contrast Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-        "caption": "QUICK WALKTHROUGH · Color Contrast Checker\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #DeveloperTools",
-        "keywords": [
-          "Color Contrast Checker",
-          "Developer tool",
-          "Huzaifa Tools",
-          "color",
-          "contrast",
-          "checker",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#DeveloperTools"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Need to inspect a small sample · Color Contrast Checker",
-        "hook": "Need to inspect a small sample?",
-        "caption": "Need to inspect a small sample? Here is a short, practical demo of Color Contrast Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use a small, non-sensitive sample and inspect the output before using it.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #DeveloperTools #QuickTutorial",
-        "keywords": [
-          "Color Contrast Checker",
-          "Developer tool",
-          "Huzaifa Tools",
-          "color",
-          "contrast",
-          "checker",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#DeveloperTools",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-22-color-contrast-checker.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Need to inspect a small sample | Color Contrast Checker #Shorts",
-        "hook": "Need to inspect a small sample?",
-        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse a small, non-sensitive sample and inspect the output before using it.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #DeveloperTools",
-        "keywords": [
-          "Color Contrast Checker",
-          "Developer tool",
-          "Huzaifa Tools",
-          "color",
-          "contrast",
-          "checker",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#DeveloperTools"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/color-contrast-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261222&utm_content=color-contrast-checker_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Need to inspect a small sample?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-            "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Need to inspect a small sample?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Color Contrast Checker and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Color Contrast Checker."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Use a small, non-sensitive sample and inspect the output before using it. Pause long enough for viewers to read the real result.",
-              "voiceover": "Use a small, non-sensitive sample and inspect the output before using it."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-22-color-contrast-checker.jpg",
-        "alt": "Color Contrast Checker practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-21T21:24:22.207Z",
-      "contentHashes": {
-        "facebook": "c300dec1",
-        "instagram": "41b77f86",
-        "youtube": "8fd02c64"
-      }
-    },
     {
       "id": "2026-12-23-discount-calculator",
       "date": "2026-12-23",
@@ -767,7 +391,7 @@
         "imagePath": "assets/2026-12-23-discount-calculator.jpg",
         "alt": "Discount Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.212Z",
+      "createdAt": "2026-12-22T19:46:23.426Z",
       "contentHashes": {
         "facebook": "3bc8c56e",
         "instagram": "dca9d446",
@@ -1131,7 +755,7 @@
         "imagePath": "assets/2026-12-24-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.215Z",
+      "createdAt": "2026-12-22T19:46:23.432Z",
       "contentHashes": {
         "facebook": "ab18519f",
         "instagram": "a62d69f7",
@@ -1503,7 +1127,7 @@
         "imagePath": "assets/2026-12-25-markup-calculator.jpg",
         "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.216Z",
+      "createdAt": "2026-12-22T19:46:23.435Z",
       "contentHashes": {
         "facebook": "8333a20d",
         "instagram": "9f701ed",
@@ -1875,7 +1499,7 @@
         "imagePath": "assets/2026-12-26-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.219Z",
+      "createdAt": "2026-12-22T19:46:23.439Z",
       "contentHashes": {
         "facebook": "a7403c75",
         "instagram": "4e60a811",
@@ -2247,7 +1871,7 @@
         "imagePath": "assets/2026-12-27-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.221Z",
+      "createdAt": "2026-12-22T19:46:23.442Z",
       "contentHashes": {
         "facebook": "cc5f4178",
         "instagram": "5d516b0e",
@@ -2617,7 +2241,7 @@
         "imagePath": "assets/2026-12-28-password-strength-checker.jpg",
         "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.223Z",
+      "createdAt": "2026-12-22T19:46:23.445Z",
       "contentHashes": {
         "facebook": "7291e8fc",
         "instagram": "6a326447",
@@ -2992,7 +2616,7 @@
         "imagePath": "assets/2026-12-29-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.226Z",
+      "createdAt": "2026-12-22T19:46:23.447Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "7e981d3b",
@@ -3359,7 +2983,7 @@
         "imagePath": "assets/2026-12-30-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.228Z",
+      "createdAt": "2026-12-22T19:46:23.450Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "748af6d1",
@@ -3726,7 +3350,7 @@
         "imagePath": "assets/2026-12-31-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.231Z",
+      "createdAt": "2026-12-22T19:46:23.453Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "292ddb61",
@@ -4093,7 +3717,7 @@
         "imagePath": "assets/2027-01-01-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.233Z",
+      "createdAt": "2026-12-22T19:46:23.455Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "86569b07",
@@ -4460,7 +4084,7 @@
         "imagePath": "assets/2027-01-02-vat-calculator.jpg",
         "alt": "VAT Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.234Z",
+      "createdAt": "2026-12-22T19:46:23.456Z",
       "contentHashes": {
         "facebook": "d760c43c",
         "instagram": "997c3016",
@@ -4827,7 +4451,7 @@
         "imagePath": "assets/2027-01-03-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.236Z",
+      "createdAt": "2026-12-22T19:46:23.459Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "a092c1d",
@@ -5202,7 +4826,7 @@
         "imagePath": "assets/2027-01-04-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.239Z",
+      "createdAt": "2026-12-22T19:46:23.461Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "3c73d371",
@@ -5577,7 +5201,7 @@
         "imagePath": "assets/2027-01-05-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.241Z",
+      "createdAt": "2026-12-22T19:46:23.464Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "875211fe",
@@ -5941,7 +5565,7 @@
         "imagePath": "assets/2027-01-06-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.244Z",
+      "createdAt": "2026-12-22T19:46:23.466Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "87879972",
@@ -6313,7 +5937,7 @@
         "imagePath": "assets/2027-01-07-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.246Z",
+      "createdAt": "2026-12-22T19:46:23.469Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "5c5c7143",
@@ -6678,7 +6302,7 @@
         "imagePath": "assets/2027-01-08-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.248Z",
+      "createdAt": "2026-12-22T19:46:23.471Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "b184a6a",
@@ -7043,7 +6667,7 @@
         "imagePath": "assets/2027-01-09-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.250Z",
+      "createdAt": "2026-12-22T19:46:23.473Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "12411867",
@@ -7410,7 +7034,7 @@
         "imagePath": "assets/2027-01-10-gpa-calculator.jpg",
         "alt": "GPA Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.251Z",
+      "createdAt": "2026-12-22T19:46:23.474Z",
       "contentHashes": {
         "facebook": "29340cf1",
         "instagram": "da59649e",
@@ -7782,7 +7406,7 @@
         "imagePath": "assets/2027-01-11-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.253Z",
+      "createdAt": "2026-12-22T19:46:23.477Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "6b18719f",
@@ -8154,7 +7778,7 @@
         "imagePath": "assets/2027-01-12-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.255Z",
+      "createdAt": "2026-12-22T19:46:23.480Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "1b30ed63",
@@ -8521,7 +8145,7 @@
         "imagePath": "assets/2027-01-13-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.258Z",
+      "createdAt": "2026-12-22T19:46:23.482Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "2f4d60e4",
@@ -8886,7 +8510,7 @@
         "imagePath": "assets/2027-01-14-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.261Z",
+      "createdAt": "2026-12-22T19:46:23.484Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "41c599f9",
@@ -9258,7 +8882,7 @@
         "imagePath": "assets/2027-01-15-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.263Z",
+      "createdAt": "2026-12-22T19:46:23.486Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "4dab912d",
@@ -9630,7 +9254,7 @@
         "imagePath": "assets/2027-01-16-color-picker.jpg",
         "alt": "Color Picker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.265Z",
+      "createdAt": "2026-12-22T19:46:23.488Z",
       "contentHashes": {
         "facebook": "daef6e5",
         "instagram": "3186bc86",
@@ -10002,7 +9626,7 @@
         "imagePath": "assets/2027-01-17-time-calculator.jpg",
         "alt": "Time Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.267Z",
+      "createdAt": "2026-12-22T19:46:23.491Z",
       "contentHashes": {
         "facebook": "50a384b",
         "instagram": "8313210",
@@ -10374,7 +9998,7 @@
         "imagePath": "assets/2027-01-18-factorial-calculator.jpg",
         "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.268Z",
+      "createdAt": "2026-12-22T19:46:23.492Z",
       "contentHashes": {
         "facebook": "bff50788",
         "instagram": "11371eb",
@@ -10736,7 +10360,7 @@
         "imagePath": "assets/2027-01-19-roman-numeral.jpg",
         "alt": "Roman Numeral Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.270Z",
+      "createdAt": "2026-12-22T19:46:23.494Z",
       "contentHashes": {
         "facebook": "80aa27b",
         "instagram": "f6fb0bae",
@@ -11098,11 +10722,378 @@
         "imagePath": "assets/2027-01-20-screen-resolution.jpg",
         "alt": "Screen Resolution Tester practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-21T21:24:22.272Z",
+      "createdAt": "2026-12-22T19:46:23.496Z",
       "contentHashes": {
         "facebook": "7b8a9833",
         "instagram": "3910bd85",
         "youtube": "525a808a"
+      }
+    },
+    {
+      "id": "2027-01-21-commission-calculator",
+      "date": "2027-01-21",
+      "version": 2,
+      "tool": {
+        "name": "Commission Calculator",
+        "slug": "commission-calculator",
+        "category": "Business",
+        "description": "Calculate sales commission and total payout."
+      },
+      "lesson": {
+        "hook": "Checking a calculation before you use it?",
+        "problem": "Estimate a result from your own inputs and check the assumptions",
+        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
+        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
+        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
+        "factualBasis": [
+          "Calculate sales commission and total payout."
+        ]
+      },
+      "score": {
+        "total": -63.02,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 2,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 68
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "A Monthly Budget: Separate Entered Expenses from the Remaining Balance",
+          "slug": "monthly-budget-income-expenses-and-remainder",
+          "primaryKeyword": "budget calculator"
+        },
+        {
+          "title": "Flat-Rate Commission and Base Pay: Define Eligible Sales First",
+          "slug": "flat-rate-commission-and-base-pay",
+          "primaryKeyword": "commission calculator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_social",
+      "facebook": {
+        "title": "Estimate a result from your own inputs and check the assumptions: Commission Calculator",
+        "hook": "Checking a calculation before you use it?",
+        "message": "QUICK WALKTHROUGH · Commission Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #BusinessTools",
+        "caption": "QUICK WALKTHROUGH · Commission Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #BusinessTools",
+        "keywords": [
+          "Commission Calculator",
+          "Business tool",
+          "Huzaifa Tools",
+          "commission",
+          "calculator",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#BusinessTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Commission Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Checking a calculation before you use it · Commission Calculator",
+        "hook": "Checking a calculation before you use it?",
+        "caption": "Checking a calculation before you use it? Here is a short, practical demo of Commission Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #BusinessTools #QuickTutorial",
+        "keywords": [
+          "Commission Calculator",
+          "Business tool",
+          "Huzaifa Tools",
+          "commission",
+          "calculator",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#BusinessTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Commission Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-21-commission-calculator.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Checking a calculation before you use it | Commission Calculator #Shorts",
+        "hook": "Checking a calculation before you use it?",
+        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #BusinessTools",
+        "keywords": [
+          "Commission Calculator",
+          "Business tool",
+          "Huzaifa Tools",
+          "commission",
+          "calculator",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#BusinessTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/commission-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270121&utm_content=commission-calculator_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Commission Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Commission Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Commission Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Commission Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Commission Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Commission Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-21-commission-calculator.jpg",
+        "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-22T19:46:23.498Z",
+      "contentHashes": {
+        "facebook": "d7a1fad4",
+        "instagram": "db226719",
+        "youtube": "900132b6"
       }
     }
   ]
