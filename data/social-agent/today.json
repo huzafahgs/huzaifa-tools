@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-24-markup-calculator",
-  "date": "2026-12-24",
+  "id": "2026-12-25-vat-calculator",
+  "date": "2026-12-25",
   "version": 2,
   "tool": {
-    "name": "Markup Calculator",
-    "slug": "markup-calculator",
+    "name": "VAT Calculator",
+    "slug": "vat-calculator",
     "category": "Calculator",
-    "description": "Calculate markup pricing."
+    "description": "Calculate VAT and taxes."
   },
   "lesson": {
     "hook": "Checking a calculation before you use it?",
@@ -15,7 +15,7 @@
     "check": "Check the inputs, units, rounding, and assumptions before using the result.",
     "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
     "factualBasis": [
-      "Calculate markup pricing."
+      "Calculate VAT and taxes."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 2,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,32 +37,27 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Markup on Cost Is Different from Margin on Sales",
-      "slug": "markup-on-cost-versus-sales-margin",
-      "primaryKeyword": "markup calculator"
+      "title": "Discount Amount and Final Price: Check What the Offer Applies To",
+      "slug": "discount-amount-final-price-and-stacked-offers",
+      "primaryKeyword": "discount calculator"
     },
     {
-      "title": "Percentages: Choose the Base Before Increasing or Decreasing It",
-      "slug": "percentage-base-increase-and-decrease",
-      "primaryKeyword": "percentage calculator"
-    },
-    {
-      "title": "ROI with Extra Costs: Define the Denominator Before Comparing",
-      "slug": "roi-with-extra-costs-and-a-clear-denominator",
-      "primaryKeyword": "roi calculator"
+      "title": "Add an Entered VAT Rate to a Net Amount",
+      "slug": "add-vat-to-a-net-amount",
+      "primaryKeyword": "vat calculator"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_social",
   "facebook": {
-    "title": "Estimate a result from your own inputs and check the assumptions: Markup Calculator",
+    "title": "Estimate a result from your own inputs and check the assumptions: VAT Calculator",
     "hook": "Checking a calculation before you use it?",
-    "message": "QUICK WALKTHROUGH · Markup Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-    "caption": "QUICK WALKTHROUGH · Markup Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "message": "QUICK WALKTHROUGH · VAT Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "caption": "QUICK WALKTHROUGH · VAT Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
     "keywords": [
-      "Markup Calculator",
+      "VAT Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "markup",
+      "vat",
       "calculator",
       "step by step",
       "online utility"
@@ -72,7 +67,7 @@
       "#Calculators"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -84,8 +79,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Markup Calculator."
+        "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using VAT Calculator."
       },
       {
         "seconds": "7–14",
@@ -108,14 +103,14 @@
     ]
   },
   "instagram": {
-    "title": "Checking a calculation before you use it · Markup Calculator",
+    "title": "Checking a calculation before you use it · VAT Calculator",
     "hook": "Checking a calculation before you use it?",
-    "caption": "Checking a calculation before you use it? Here is a short, practical demo of Markup Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
+    "caption": "Checking a calculation before you use it? Here is a short, practical demo of VAT Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
     "keywords": [
-      "Markup Calculator",
+      "VAT Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "markup",
+      "vat",
       "calculator",
       "quick tutorial",
       "practical tip"
@@ -126,7 +121,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -138,8 +133,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Markup Calculator."
+        "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using VAT Calculator."
       },
       {
         "seconds": "7–14",
@@ -160,18 +155,18 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-24-markup-calculator.jpg"
+    "imagePath": "assets/2026-12-25-vat-calculator.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Checking a calculation before you use it | Markup Calculator #Shorts",
+    "title": "Checking a calculation before you use it | VAT Calculator #Shorts",
     "hook": "Checking a calculation before you use it?",
-    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
+    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
     "keywords": [
-      "Markup Calculator",
+      "VAT Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "markup",
+      "vat",
       "calculator",
       "how to",
       "short tutorial"
@@ -182,7 +177,7 @@
       "#Calculators"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/vat-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261225&utm_content=vat-calculator_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -193,8 +188,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Markup Calculator."
+        "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using VAT Calculator."
       },
       {
         "seconds": "7–14",
@@ -238,8 +233,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Markup Calculator."
+        "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using VAT Calculator."
       },
       {
         "seconds": "7–14",
@@ -271,8 +266,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Markup Calculator."
+          "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using VAT Calculator."
         },
         {
           "seconds": "7–14",
@@ -303,8 +298,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Markup Calculator."
+          "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using VAT Calculator."
         },
         {
           "seconds": "7–14",
@@ -335,8 +330,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Markup Calculator."
+          "visual": "Open the real Huzaifa Tools page for VAT Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using VAT Calculator."
         },
         {
           "seconds": "7–14",
@@ -360,13 +355,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-24-markup-calculator.jpg",
-    "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-25-vat-calculator.jpg",
+    "alt": "VAT Calculator practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-23T19:25:26.800Z",
+  "createdAt": "2026-12-24T19:20:37.666Z",
   "contentHashes": {
-    "facebook": "8333a20d",
-    "instagram": "51141752",
-    "youtube": "eb0080ac"
+    "facebook": "d760c43c",
+    "instagram": "93c33e2e",
+    "youtube": "2f955baf"
   }
 }

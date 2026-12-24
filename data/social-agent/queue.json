@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T19:25:26.872Z",
+  "generatedAt": "2026-12-24T19:20:37.729Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-22",
+    "start": "2026-12-25",
+    "end": "2027-01-23",
     "days": 30
   },
   "evidenceStatus": {
@@ -13,11 +13,11 @@
     "registeredToolInventory": 116
   },
   "categoryDistribution": {
-    "Calculator": 4,
+    "Calculator": 3,
     "Time": 3,
     "Number": 3,
     "Utility": 3,
-    "Security": 3,
+    "Security": 4,
     "SEO": 2,
     "Business": 3,
     "Finance": 1,
@@ -26,378 +26,6 @@
     "Generator": 3
   },
   "items": [
-    {
-      "id": "2026-12-24-markup-calculator",
-      "date": "2026-12-24",
-      "version": 2,
-      "tool": {
-        "name": "Markup Calculator",
-        "slug": "markup-calculator",
-        "category": "Calculator",
-        "description": "Calculate markup pricing."
-      },
-      "lesson": {
-        "hook": "Checking a calculation before you use it?",
-        "problem": "Estimate a result from your own inputs and check the assumptions",
-        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
-        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "factualBasis": [
-          "Calculate markup pricing."
-        ]
-      },
-      "score": {
-        "total": 8,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 3,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Markup on Cost Is Different from Margin on Sales",
-          "slug": "markup-on-cost-versus-sales-margin",
-          "primaryKeyword": "markup calculator"
-        },
-        {
-          "title": "Percentages: Choose the Base Before Increasing or Decreasing It",
-          "slug": "percentage-base-increase-and-decrease",
-          "primaryKeyword": "percentage calculator"
-        },
-        {
-          "title": "ROI with Extra Costs: Define the Denominator Before Comparing",
-          "slug": "roi-with-extra-costs-and-a-clear-denominator",
-          "primaryKeyword": "roi calculator"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_social",
-      "facebook": {
-        "title": "Estimate a result from your own inputs and check the assumptions: Markup Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "message": "QUICK WALKTHROUGH · Markup Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "caption": "QUICK WALKTHROUGH · Markup Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "keywords": [
-          "Markup Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "markup",
-          "calculator",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Markup Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Checking a calculation before you use it · Markup Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "caption": "Checking a calculation before you use it? Here is a short, practical demo of Markup Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
-        "keywords": [
-          "Markup Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "markup",
-          "calculator",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Markup Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-24-markup-calculator.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Checking a calculation before you use it | Markup Calculator #Shorts",
-        "hook": "Checking a calculation before you use it?",
-        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
-        "keywords": [
-          "Markup Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "markup",
-          "calculator",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/markup-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261224&utm_content=markup-calculator_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Markup Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Markup Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Markup Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Markup Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Markup Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Markup Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-24-markup-calculator.jpg",
-        "alt": "Markup Calculator practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-23T19:25:26.800Z",
-      "contentHashes": {
-        "facebook": "8333a20d",
-        "instagram": "51141752",
-        "youtube": "eb0080ac"
-      }
-    },
     {
       "id": "2026-12-25-vat-calculator",
       "date": "2026-12-25",
@@ -419,7 +47,7 @@
         ]
       },
       "score": {
-        "total": -26,
+        "total": 8,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -431,7 +59,7 @@
             "relatedArticleCount": 2,
             "editorialGapBoost": 0
           },
-          "categoryBalancePenalty": 34
+          "categoryBalancePenalty": 0
         }
       },
       "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
@@ -758,7 +386,7 @@
         "imagePath": "assets/2026-12-25-vat-calculator.jpg",
         "alt": "VAT Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.804Z",
+      "createdAt": "2026-12-24T19:20:37.666Z",
       "contentHashes": {
         "facebook": "d760c43c",
         "instagram": "93c33e2e",
@@ -1122,7 +750,7 @@
         "imagePath": "assets/2026-12-26-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.808Z",
+      "createdAt": "2026-12-24T19:20:37.672Z",
       "contentHashes": {
         "facebook": "ab18519f",
         "instagram": "c63af6d9",
@@ -1494,7 +1122,7 @@
         "imagePath": "assets/2026-12-27-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.811Z",
+      "createdAt": "2026-12-24T19:20:37.675Z",
       "contentHashes": {
         "facebook": "a7403c75",
         "instagram": "9c9355d6",
@@ -1866,7 +1494,7 @@
         "imagePath": "assets/2026-12-28-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.813Z",
+      "createdAt": "2026-12-24T19:20:37.677Z",
       "contentHashes": {
         "facebook": "cc5f4178",
         "instagram": "6966ddf7",
@@ -2236,7 +1864,7 @@
         "imagePath": "assets/2026-12-29-password-strength-checker.jpg",
         "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.816Z",
+      "createdAt": "2026-12-24T19:20:37.679Z",
       "contentHashes": {
         "facebook": "7291e8fc",
         "instagram": "31320a88",
@@ -2611,7 +2239,7 @@
         "imagePath": "assets/2026-12-30-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.818Z",
+      "createdAt": "2026-12-24T19:20:37.681Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "da199ba5",
@@ -2978,7 +2606,7 @@
         "imagePath": "assets/2026-12-31-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.821Z",
+      "createdAt": "2026-12-24T19:20:37.683Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "57be8b00",
@@ -3345,7 +2973,7 @@
         "imagePath": "assets/2027-01-01-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.823Z",
+      "createdAt": "2026-12-24T19:20:37.686Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "91578599",
@@ -3373,7 +3001,7 @@
         ]
       },
       "score": {
-        "total": -60.06,
+        "total": -26.06,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -3385,7 +3013,7 @@
             "relatedArticleCount": 2,
             "editorialGapBoost": 0
           },
-          "categoryBalancePenalty": 68
+          "categoryBalancePenalty": 34
         }
       },
       "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
@@ -3712,7 +3340,7 @@
         "imagePath": "assets/2027-01-02-gpa-calculator.jpg",
         "alt": "GPA Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.825Z",
+      "createdAt": "2026-12-24T19:20:37.687Z",
       "contentHashes": {
         "facebook": "29340cf1",
         "instagram": "1cb8f1b3",
@@ -4079,7 +3707,7 @@
         "imagePath": "assets/2027-01-03-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.827Z",
+      "createdAt": "2026-12-24T19:20:37.692Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "2faa3795",
@@ -4446,7 +4074,7 @@
         "imagePath": "assets/2027-01-04-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.829Z",
+      "createdAt": "2026-12-24T19:20:37.693Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "3d5a2c98",
@@ -4821,7 +4449,7 @@
         "imagePath": "assets/2027-01-05-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.832Z",
+      "createdAt": "2026-12-24T19:20:37.695Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "d3aa9fa",
@@ -5196,7 +4824,7 @@
         "imagePath": "assets/2027-01-06-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.835Z",
+      "createdAt": "2026-12-24T19:20:37.697Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "18ef33f",
@@ -5560,7 +5188,7 @@
         "imagePath": "assets/2027-01-07-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.837Z",
+      "createdAt": "2026-12-24T19:20:37.700Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "fd6b86ad",
@@ -5932,7 +5560,7 @@
         "imagePath": "assets/2027-01-08-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.839Z",
+      "createdAt": "2026-12-24T19:20:37.702Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "c806ca06",
@@ -6297,7 +5925,7 @@
         "imagePath": "assets/2027-01-09-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.842Z",
+      "createdAt": "2026-12-24T19:20:37.703Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "2fc7c303",
@@ -6325,7 +5953,7 @@
         ]
       },
       "score": {
-        "total": -94.09,
+        "total": -60.09,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 8,
@@ -6337,7 +5965,7 @@
             "relatedArticleCount": 3,
             "editorialGapBoost": 0
           },
-          "categoryBalancePenalty": 102
+          "categoryBalancePenalty": 68
         }
       },
       "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
@@ -6669,7 +6297,7 @@
         "imagePath": "assets/2027-01-10-factorial-calculator.jpg",
         "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.843Z",
+      "createdAt": "2026-12-24T19:20:37.704Z",
       "contentHashes": {
         "facebook": "bff50788",
         "instagram": "a5502963",
@@ -7034,7 +6662,7 @@
         "imagePath": "assets/2027-01-11-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.845Z",
+      "createdAt": "2026-12-24T19:20:37.706Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "6c2cd7f2",
@@ -7406,7 +7034,7 @@
         "imagePath": "assets/2027-01-12-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.847Z",
+      "createdAt": "2026-12-24T19:20:37.708Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "409ede14",
@@ -7778,7 +7406,7 @@
         "imagePath": "assets/2027-01-13-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.850Z",
+      "createdAt": "2026-12-24T19:20:37.710Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "c3f4bb70",
@@ -8145,7 +7773,7 @@
         "imagePath": "assets/2027-01-14-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.852Z",
+      "createdAt": "2026-12-24T19:20:37.712Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "691d6bab",
@@ -8510,7 +8138,7 @@
         "imagePath": "assets/2027-01-15-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.856Z",
+      "createdAt": "2026-12-24T19:20:37.713Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "be5e2762",
@@ -8882,7 +8510,7 @@
         "imagePath": "assets/2027-01-16-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.859Z",
+      "createdAt": "2026-12-24T19:20:37.716Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "a6b4b7fa",
@@ -9254,7 +8882,7 @@
         "imagePath": "assets/2027-01-17-color-picker.jpg",
         "alt": "Color Picker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.861Z",
+      "createdAt": "2026-12-24T19:20:37.719Z",
       "contentHashes": {
         "facebook": "daef6e5",
         "instagram": "6af6b3d7",
@@ -9626,7 +9254,7 @@
         "imagePath": "assets/2027-01-18-time-calculator.jpg",
         "alt": "Time Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.863Z",
+      "createdAt": "2026-12-24T19:20:37.720Z",
       "contentHashes": {
         "facebook": "50a384b",
         "instagram": "ec315221",
@@ -9988,7 +9616,7 @@
         "imagePath": "assets/2027-01-19-roman-numeral.jpg",
         "alt": "Roman Numeral Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.865Z",
+      "createdAt": "2026-12-24T19:20:37.722Z",
       "contentHashes": {
         "facebook": "80aa27b",
         "instagram": "f6fb0bae",
@@ -10350,7 +9978,7 @@
         "imagePath": "assets/2027-01-20-screen-resolution.jpg",
         "alt": "Screen Resolution Tester practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.868Z",
+      "createdAt": "2026-12-24T19:20:37.724Z",
       "contentHashes": {
         "facebook": "7b8a9833",
         "instagram": "3910bd85",
@@ -10717,7 +10345,7 @@
         "imagePath": "assets/2027-01-21-commission-calculator.jpg",
         "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.870Z",
+      "createdAt": "2026-12-24T19:20:37.726Z",
       "contentHashes": {
         "facebook": "d7a1fad4",
         "instagram": "db226719",
@@ -11089,11 +10717,378 @@
         "imagePath": "assets/2027-01-22-pace-calculator.jpg",
         "alt": "Pace Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-23T19:25:26.872Z",
+      "createdAt": "2026-12-24T19:20:37.727Z",
       "contentHashes": {
         "facebook": "d3ce08c0",
         "instagram": "93c13c72",
         "youtube": "2e300c21"
+      }
+    },
+    {
+      "id": "2027-01-23-md5-hash",
+      "date": "2027-01-23",
+      "version": 2,
+      "tool": {
+        "name": "MD5 Hash Generator",
+        "slug": "md5-hash",
+        "category": "Security",
+        "description": "Generate MD5 hashes."
+      },
+      "lesson": {
+        "hook": "Need to inspect a small sample?",
+        "problem": "Inspect a small, non-sensitive sample before using the output",
+        "action": "Paste a harmless sample, run the tool, and inspect the output or validation message.",
+        "check": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
+        "takeaway": "Use sample values only. Never show real passwords, keys, tokens, or private data.",
+        "factualBasis": [
+          "Generate MD5 hashes."
+        ]
+      },
+      "score": {
+        "total": -97.04,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 2,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 102
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "MD5 Text Digests for Legacy Comparisons, with Security Limits",
+          "slug": "md5-text-digest-for-legacy-comparisons",
+          "primaryKeyword": "md5 hash generator"
+        },
+        {
+          "title": "SHA-256 of Exact UTF-8 Text: Reproduce a Digest and Understand Its Scope",
+          "slug": "sha256-exact-utf8-text-and-integrity",
+          "primaryKeyword": "sha256 hash generator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_social",
+      "facebook": {
+        "title": "Inspect a small, non-sensitive sample before using the output: MD5 Hash Generator",
+        "hook": "Need to inspect a small sample?",
+        "message": "QUICK WALKTHROUGH · MD5 Hash Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
+        "caption": "QUICK WALKTHROUGH · MD5 Hash Generator\n\nInspect a small, non-sensitive sample before using the output.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #SecurityTools",
+        "keywords": [
+          "MD5 Hash Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "md5",
+          "hash",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SecurityTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need to inspect a small sample · MD5 Hash Generator",
+        "hook": "Need to inspect a small sample?",
+        "caption": "Need to inspect a small sample? Here is a short, practical demo of MD5 Hash Generator.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
+        "keywords": [
+          "MD5 Hash Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "md5",
+          "hash",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#SecurityTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-23-md5-hash.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need to inspect a small sample | MD5 Hash Generator #Shorts",
+        "hook": "Need to inspect a small sample?",
+        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
+        "keywords": [
+          "MD5 Hash Generator",
+          "Security tool",
+          "Huzaifa Tools",
+          "md5",
+          "hash",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#SecurityTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/md5-hash?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270123&utm_content=md5-hash_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to inspect a small sample?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+            "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to inspect a small sample?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for MD5 Hash Generator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using MD5 Hash Generator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Paste a harmless sample, run the tool, and inspect the output or validation message. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Paste a harmless sample, run the tool, and inspect the output or validation message."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Use sample values only. Never show real passwords, keys, tokens, or private data. Pause long enough for viewers to read the real result.",
+              "voiceover": "Use sample values only. Never show real passwords, keys, tokens, or private data."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-23-md5-hash.jpg",
+        "alt": "MD5 Hash Generator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-24T19:20:37.729Z",
+      "contentHashes": {
+        "facebook": "a640cbc2",
+        "instagram": "fb1a6b35",
+        "youtube": "9095bca0"
       }
     }
   ]
