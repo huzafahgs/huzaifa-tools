@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T19:09:34.566Z",
+  "generatedAt": "2026-12-26T17:53:50.288Z",
   "timezone": "Asia/Karachi",
   "window": {
     "start": "2026-12-26",
@@ -13,7 +13,7 @@
     "registeredToolInventory": 116
   },
   "categoryDistribution": {
-    "Calculator": 2,
+    "Calculator": 1,
     "Time": 3,
     "Number": 3,
     "Utility": 3,
@@ -394,8 +394,380 @@
       }
     },
     {
-      "id": "2026-12-27-stopwatch",
+      "id": "2026-12-27-factorial-calculator",
       "date": "2026-12-27",
+      "version": 2,
+      "tool": {
+        "name": "Factorial Calculator",
+        "slug": "factorial-calculator",
+        "category": "Calculator",
+        "description": "Calculate factorials."
+      },
+      "lesson": {
+        "hook": "Checking a calculation before you use it?",
+        "problem": "Estimate a result from your own inputs and check the assumptions",
+        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
+        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
+        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
+        "factualBasis": [
+          "Calculate factorials."
+        ]
+      },
+      "score": {
+        "total": 8,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 8,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 3,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 0
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Factorials: Repeated Products, Rapid Growth and Number Limits",
+          "slug": "factorials-products-growth-and-number-limits",
+          "primaryKeyword": "factorial calculator"
+        },
+        {
+          "title": "Fibonacci Sequences: Starting Values, Term Count and Precision",
+          "slug": "fibonacci-sequence-start-index-and-precision",
+          "primaryKeyword": "fibonacci generator"
+        },
+        {
+          "title": "Check Small Primes with Divisibility Reasoning",
+          "slug": "check-small-primes-with-divisibility-reasoning",
+          "primaryKeyword": "prime number checker"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_social",
+      "facebook": {
+        "title": "Estimate a result from your own inputs and check the assumptions: Factorial Calculator",
+        "hook": "Checking a calculation before you use it?",
+        "message": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+        "caption": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+        "keywords": [
+          "Factorial Calculator",
+          "Calculator tool",
+          "Huzaifa Tools",
+          "factorial",
+          "calculator",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#Calculators"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Checking a calculation before you use it · Factorial Calculator",
+        "hook": "Checking a calculation before you use it?",
+        "caption": "Checking a calculation before you use it? Here is a short, practical demo of Factorial Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
+        "keywords": [
+          "Factorial Calculator",
+          "Calculator tool",
+          "Huzaifa Tools",
+          "factorial",
+          "calculator",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#Calculators",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2026-12-27-factorial-calculator.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Checking a calculation before you use it | Factorial Calculator #Shorts",
+        "hook": "Checking a calculation before you use it?",
+        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
+        "keywords": [
+          "Factorial Calculator",
+          "Calculator tool",
+          "Huzaifa Tools",
+          "factorial",
+          "calculator",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#Calculators"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Checking a calculation before you use it?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Checking a calculation before you use it?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2026-12-27-factorial-calculator.jpg",
+        "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-26T17:53:50.215Z",
+      "contentHashes": {
+        "facebook": "bff50788",
+        "instagram": "4cb5d198",
+        "youtube": "80e0b01d"
+      }
+    },
+    {
+      "id": "2026-12-28-stopwatch",
+      "date": "2026-12-28",
       "version": 2,
       "tool": {
         "name": "Stopwatch",
@@ -442,7 +814,7 @@
           "primaryKeyword": "timer"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_social",
       "facebook": {
         "title": "Convert a value and confirm the output units or format: Stopwatch",
         "hook": "Need to convert a value?",
@@ -461,7 +833,7 @@
           "#TimeTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -499,7 +871,7 @@
       "instagram": {
         "title": "Need to convert a value · Stopwatch",
         "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+        "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
         "keywords": [
           "Stopwatch",
           "Time tool",
@@ -514,7 +886,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -548,13 +920,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-27-stopwatch.jpg"
+        "imagePath": "assets/2026-12-28-stopwatch.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need to convert a value | Stopwatch #Shorts",
         "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
         "keywords": [
           "Stopwatch",
           "Time tool",
@@ -569,7 +941,7 @@
           "#TimeTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=stopwatch_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=stopwatch_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -747,19 +1119,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-27-stopwatch.jpg",
+        "imagePath": "assets/2026-12-28-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.518Z",
+      "createdAt": "2026-12-26T17:53:50.220Z",
       "contentHashes": {
         "facebook": "ab18519f",
-        "instagram": "12bc128a",
-        "youtube": "50f8d5d4"
+        "instagram": "da705b",
+        "youtube": "20db8d47"
       }
     },
     {
-      "id": "2026-12-28-prime-checker",
-      "date": "2026-12-28",
+      "id": "2026-12-29-prime-checker",
+      "date": "2026-12-29",
       "version": 2,
       "tool": {
         "name": "Prime Number Checker",
@@ -811,7 +1183,7 @@
           "primaryKeyword": "prime number checker"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_social",
       "facebook": {
         "title": "Convert a value and confirm the output units or format: Prime Number Checker",
         "hook": "Need to convert a value?",
@@ -831,7 +1203,7 @@
           "#NumberTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -869,7 +1241,7 @@
       "instagram": {
         "title": "Need to convert a value · Prime Number Checker",
         "hook": "Need to convert a value?",
-        "caption": "Need to convert a value? Here is a short, practical demo of Prime Number Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #NumberTools #QuickTutorial",
+        "caption": "Need to convert a value? Here is a short, practical demo of Prime Number Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #NumberTools #QuickTutorial",
         "keywords": [
           "Prime Number Checker",
           "Number tool",
@@ -885,7 +1257,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -919,13 +1291,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-28-prime-checker.jpg"
+        "imagePath": "assets/2026-12-29-prime-checker.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need to convert a value | Prime Number Checker #Shorts",
         "hook": "Need to convert a value?",
-        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #NumberTools",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #NumberTools",
         "keywords": [
           "Prime Number Checker",
           "Number tool",
@@ -941,7 +1313,7 @@
           "#NumberTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261228&utm_content=prime-checker_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=prime-checker_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -1119,19 +1491,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-28-prime-checker.jpg",
+        "imagePath": "assets/2026-12-29-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.521Z",
+      "createdAt": "2026-12-26T17:53:50.224Z",
       "contentHashes": {
         "facebook": "a7403c75",
-        "instagram": "77e7d097",
-        "youtube": "a628285b"
+        "instagram": "1e54027c",
+        "youtube": "4986c2a2"
       }
     },
     {
-      "id": "2026-12-29-distance-calculator",
-      "date": "2026-12-29",
+      "id": "2026-12-30-distance-calculator",
+      "date": "2026-12-30",
       "version": 2,
       "tool": {
         "name": "Distance Calculator",
@@ -1183,7 +1555,7 @@
           "primaryKeyword": "pace calculator"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_social",
       "facebook": {
         "title": "Calculate distance between coordinates: Distance Calculator",
         "hook": "Need a quick way to calculate distance between coordinates?",
@@ -1203,7 +1575,7 @@
           "#OnlineTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1241,7 +1613,7 @@
       "instagram": {
         "title": "Need a quick way to calculate distance between coordinates · Distance Calculator",
         "hook": "Need a quick way to calculate distance between coordinates?",
-        "caption": "Need a quick way to calculate distance between coordinates? Here is a short, practical demo of Distance Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #OnlineTools #QuickTutorial",
+        "caption": "Need a quick way to calculate distance between coordinates? Here is a short, practical demo of Distance Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #OnlineTools #QuickTutorial",
         "keywords": [
           "Distance Calculator",
           "Utility tool",
@@ -1257,7 +1629,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -1291,13 +1663,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-29-distance-calculator.jpg"
+        "imagePath": "assets/2026-12-30-distance-calculator.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need a quick way to calculate distance between coordinates | Distance Calculator #Shorts",
         "hook": "Need a quick way to calculate distance between coordinates?",
-        "description": "Calculate distance between coordinates. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #OnlineTools",
+        "description": "Calculate distance between coordinates. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #OnlineTools",
         "keywords": [
           "Distance Calculator",
           "Utility tool",
@@ -1313,7 +1685,7 @@
           "#OnlineTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=distance-calculator_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/distance-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=distance-calculator_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -1491,19 +1863,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-29-distance-calculator.jpg",
+        "imagePath": "assets/2026-12-30-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.522Z",
+      "createdAt": "2026-12-26T17:53:50.227Z",
       "contentHashes": {
         "facebook": "cc5f4178",
-        "instagram": "97bdc920",
-        "youtube": "9f9f151b"
+        "instagram": "afd6eb26",
+        "youtube": "a279892d"
       }
     },
     {
-      "id": "2026-12-30-password-strength-checker",
-      "date": "2026-12-30",
+      "id": "2026-12-31-password-strength-checker",
+      "date": "2026-12-31",
       "version": 2,
       "tool": {
         "name": "Password Strength Checker",
@@ -1550,7 +1922,7 @@
           "primaryKeyword": "password strength checker"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_social",
       "facebook": {
         "title": "Inspect a small, non-sensitive sample before using the output: Password Strength Checker",
         "hook": "Need to inspect a small sample?",
@@ -1571,7 +1943,7 @@
           "#SecurityTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1609,7 +1981,7 @@
       "instagram": {
         "title": "Need to inspect a small sample · Password Strength Checker",
         "hook": "Need to inspect a small sample?",
-        "caption": "Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
+        "caption": "Need to inspect a small sample? Here is a short, practical demo of Password Strength Checker.\n\nPaste a harmless sample, run the tool, and inspect the output or validation message. Use sample values only. Never show real passwords, keys, tokens, or private data.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SecurityTools #QuickTutorial",
         "keywords": [
           "Password Strength Checker",
           "Security tool",
@@ -1626,7 +1998,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -1660,13 +2032,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-30-password-strength-checker.jpg"
+        "imagePath": "assets/2026-12-31-password-strength-checker.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need to inspect a small sample | Password Strength Checker #Shorts",
         "hook": "Need to inspect a small sample?",
-        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
+        "description": "Inspect a small, non-sensitive sample before using the output. Paste a harmless sample, run the tool, and inspect the output or validation message.\n\nUse sample values only. Never show real passwords, keys, tokens, or private data.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SecurityTools",
         "keywords": [
           "Password Strength Checker",
           "Security tool",
@@ -1683,7 +2055,7 @@
           "#SecurityTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=password-strength-checker_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/password-strength-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=password-strength-checker_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -1861,19 +2233,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-30-password-strength-checker.jpg",
+        "imagePath": "assets/2026-12-31-password-strength-checker.jpg",
         "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.524Z",
+      "createdAt": "2026-12-26T17:53:50.229Z",
       "contentHashes": {
         "facebook": "7291e8fc",
-        "instagram": "5a1052fe",
-        "youtube": "7d2a0559"
+        "instagram": "db333245",
+        "youtube": "bc082b3c"
       }
     },
     {
-      "id": "2026-12-31-meta-tag-generator",
-      "date": "2026-12-31",
+      "id": "2027-01-01-meta-tag-generator",
+      "date": "2027-01-01",
       "version": 2,
       "tool": {
         "name": "Meta Tag Generator",
@@ -1925,7 +2297,7 @@
           "primaryKeyword": "url slug generator"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_social",
       "facebook": {
         "title": "Generate SEO, Open Graph, and Twitter meta tags: Meta Tag Generator",
         "hook": "Need a quick way to generate seo, open graph, and twitter meta tags?",
@@ -1946,7 +2318,7 @@
           "#SEOTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -1984,7 +2356,7 @@
       "instagram": {
         "title": "Need a quick way to generate seo, open graph, and twitter meta tags · Meta Tag Generator",
         "hook": "Need a quick way to generate seo, open graph, and twitter meta tags?",
-        "caption": "Need a quick way to generate seo, open graph, and twitter meta tags? Here is a short, practical demo of Meta Tag Generator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SEOTools #QuickTutorial",
+        "caption": "Need a quick way to generate seo, open graph, and twitter meta tags? Here is a short, practical demo of Meta Tag Generator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #SEOTools #QuickTutorial",
         "keywords": [
           "Meta Tag Generator",
           "SEO tool",
@@ -2001,7 +2373,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -2035,13 +2407,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2026-12-31-meta-tag-generator.jpg"
+        "imagePath": "assets/2027-01-01-meta-tag-generator.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Need a quick way to generate seo, open graph, and twitter meta tags | Meta Tag Generator #Shorts",
         "hook": "Need a quick way to generate seo, open graph, and twitter meta tags?",
-        "description": "Generate SEO, Open Graph, and Twitter meta tags. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SEOTools",
+        "description": "Generate SEO, Open Graph, and Twitter meta tags. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #SEOTools",
         "keywords": [
           "Meta Tag Generator",
           "SEO tool",
@@ -2058,7 +2430,7 @@
           "#SEOTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=meta-tag-generator_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/meta-tag-generator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=meta-tag-generator_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -2236,19 +2608,19 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2026-12-31-meta-tag-generator.jpg",
+        "imagePath": "assets/2027-01-01-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.526Z",
+      "createdAt": "2026-12-26T17:53:50.232Z",
       "contentHashes": {
         "facebook": "c806974b",
-        "instagram": "e51dcf8e",
-        "youtube": "1cb62770"
+        "instagram": "6789a4a6",
+        "youtube": "2614bc"
       }
     },
     {
-      "id": "2027-01-01-roi-calculator",
-      "date": "2027-01-01",
+      "id": "2027-01-02-roi-calculator",
+      "date": "2027-01-02",
       "version": 2,
       "tool": {
         "name": "ROI Calculator",
@@ -2295,7 +2667,7 @@
           "primaryKeyword": "roi calculator"
         }
       ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_social",
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_social",
       "facebook": {
         "title": "Estimate a result from your own inputs and check the assumptions: ROI Calculator",
         "hook": "Checking a calculation before you use it?",
@@ -2315,7 +2687,7 @@
           "#BusinessTools"
         ],
         "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_facebook",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_facebook",
         "linkPlacement": "Facebook Page link attachment",
         "reelScript": [
           {
@@ -2353,7 +2725,7 @@
       "instagram": {
         "title": "Checking a calculation before you use it · ROI Calculator",
         "hook": "Checking a calculation before you use it?",
-        "caption": "Checking a calculation before you use it? Here is a short, practical demo of ROI Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #BusinessTools #QuickTutorial",
+        "caption": "Checking a calculation before you use it? Here is a short, practical demo of ROI Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #BusinessTools #QuickTutorial",
         "keywords": [
           "ROI Calculator",
           "Business tool",
@@ -2369,7 +2741,7 @@
           "#QuickTutorial"
         ],
         "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_instagram",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_instagram",
         "linkPlacement": "plain-text caption URL; not guaranteed tappable",
         "reelScript": [
           {
@@ -2403,13 +2775,13 @@
             "voiceover": "Save this Reel and follow for more practical walkthroughs."
           }
         ],
-        "imagePath": "assets/2027-01-01-roi-calculator.jpg"
+        "imagePath": "assets/2027-01-02-roi-calculator.jpg"
       },
       "youtube": {
         "status": "script_only",
         "title": "Checking a calculation before you use it | ROI Calculator #Shorts",
         "hook": "Checking a calculation before you use it?",
-        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #BusinessTools",
+        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #BusinessTools",
         "keywords": [
           "ROI Calculator",
           "Business tool",
@@ -2425,7 +2797,7 @@
           "#BusinessTools"
         ],
         "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=roi-calculator_youtube",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/roi-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=roi-calculator_youtube",
         "shortVideoScript": [
           {
             "seconds": "0–3",
@@ -2603,386 +2975,14 @@
         }
       },
       "asset": {
-        "imagePath": "assets/2027-01-01-roi-calculator.jpg",
+        "imagePath": "assets/2027-01-02-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.528Z",
+      "createdAt": "2026-12-26T17:53:50.235Z",
       "contentHashes": {
         "facebook": "64d92781",
-        "instagram": "b9986b88",
-        "youtube": "badb51fa"
-      }
-    },
-    {
-      "id": "2027-01-02-factorial-calculator",
-      "date": "2027-01-02",
-      "version": 2,
-      "tool": {
-        "name": "Factorial Calculator",
-        "slug": "factorial-calculator",
-        "category": "Calculator",
-        "description": "Calculate factorials."
-      },
-      "lesson": {
-        "hook": "Checking a calculation before you use it?",
-        "problem": "Estimate a result from your own inputs and check the assumptions",
-        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
-        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "factualBasis": [
-          "Calculate factorials."
-        ]
-      },
-      "score": {
-        "total": -26.07,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 3,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 34
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Factorials: Repeated Products, Rapid Growth and Number Limits",
-          "slug": "factorials-products-growth-and-number-limits",
-          "primaryKeyword": "factorial calculator"
-        },
-        {
-          "title": "Fibonacci Sequences: Starting Values, Term Count and Precision",
-          "slug": "fibonacci-sequence-start-index-and-precision",
-          "primaryKeyword": "fibonacci generator"
-        },
-        {
-          "title": "Check Small Primes with Divisibility Reasoning",
-          "slug": "check-small-primes-with-divisibility-reasoning",
-          "primaryKeyword": "prime number checker"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_social",
-      "facebook": {
-        "title": "Estimate a result from your own inputs and check the assumptions: Factorial Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "message": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "caption": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "keywords": [
-          "Factorial Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "factorial",
-          "calculator",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Checking a calculation before you use it · Factorial Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "caption": "Checking a calculation before you use it? Here is a short, practical demo of Factorial Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
-        "keywords": [
-          "Factorial Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "factorial",
-          "calculator",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2027-01-02-factorial-calculator.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Checking a calculation before you use it | Factorial Calculator #Shorts",
-        "hook": "Checking a calculation before you use it?",
-        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
-        "keywords": [
-          "Factorial Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "factorial",
-          "calculator",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=factorial-calculator_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using Factorial Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2027-01-02-factorial-calculator.jpg",
-        "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-25T19:09:34.529Z",
-      "contentHashes": {
-        "facebook": "bff50788",
-        "instagram": "e061c17e",
-        "youtube": "fade2287"
+        "instagram": "7404f5ff",
+        "youtube": "38112717"
       }
     },
     {
@@ -3006,7 +3006,7 @@
         ]
       },
       "score": {
-        "total": 4.95,
+        "total": 5,
         "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
         "signals": {
           "catalogUtility": 5,
@@ -3345,7 +3345,7 @@
         "imagePath": "assets/2027-01-03-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.531Z",
+      "createdAt": "2026-12-26T17:53:50.237Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "141bba5b",
@@ -3712,7 +3712,7 @@
         "imagePath": "assets/2027-01-04-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.533Z",
+      "createdAt": "2026-12-26T17:53:50.240Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "f2ddc736",
@@ -4079,7 +4079,7 @@
         "imagePath": "assets/2027-01-05-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.534Z",
+      "createdAt": "2026-12-26T17:53:50.242Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "84092f4f",
@@ -4454,7 +4454,7 @@
         "imagePath": "assets/2027-01-06-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.536Z",
+      "createdAt": "2026-12-26T17:53:50.245Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "f8edc537",
@@ -4829,7 +4829,7 @@
         "imagePath": "assets/2027-01-07-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.538Z",
+      "createdAt": "2026-12-26T17:53:50.247Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "7c6d6764",
@@ -5193,7 +5193,7 @@
         "imagePath": "assets/2027-01-08-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.540Z",
+      "createdAt": "2026-12-26T17:53:50.250Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "7e7d1a7c",
@@ -5565,7 +5565,7 @@
         "imagePath": "assets/2027-01-09-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.541Z",
+      "createdAt": "2026-12-26T17:53:50.253Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "3ccb0871",
@@ -5930,7 +5930,7 @@
         "imagePath": "assets/2027-01-10-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.543Z",
+      "createdAt": "2026-12-26T17:53:50.255Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "70f07c89",
@@ -6295,7 +6295,7 @@
         "imagePath": "assets/2027-01-11-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.544Z",
+      "createdAt": "2026-12-26T17:53:50.257Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "6c2cd7f2",
@@ -6667,7 +6667,7 @@
         "imagePath": "assets/2027-01-12-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.546Z",
+      "createdAt": "2026-12-26T17:53:50.259Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "409ede14",
@@ -7039,7 +7039,7 @@
         "imagePath": "assets/2027-01-13-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.548Z",
+      "createdAt": "2026-12-26T17:53:50.261Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "c3f4bb70",
@@ -7406,7 +7406,7 @@
         "imagePath": "assets/2027-01-14-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.550Z",
+      "createdAt": "2026-12-26T17:53:50.264Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "691d6bab",
@@ -7771,7 +7771,7 @@
         "imagePath": "assets/2027-01-15-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.551Z",
+      "createdAt": "2026-12-26T17:53:50.266Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "be5e2762",
@@ -8143,7 +8143,7 @@
         "imagePath": "assets/2027-01-16-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.553Z",
+      "createdAt": "2026-12-26T17:53:50.269Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "a6b4b7fa",
@@ -8515,7 +8515,7 @@
         "imagePath": "assets/2027-01-17-color-picker.jpg",
         "alt": "Color Picker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.554Z",
+      "createdAt": "2026-12-26T17:53:50.271Z",
       "contentHashes": {
         "facebook": "daef6e5",
         "instagram": "6af6b3d7",
@@ -8887,7 +8887,7 @@
         "imagePath": "assets/2027-01-18-time-calculator.jpg",
         "alt": "Time Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.557Z",
+      "createdAt": "2026-12-26T17:53:50.273Z",
       "contentHashes": {
         "facebook": "50a384b",
         "instagram": "ec315221",
@@ -9249,7 +9249,7 @@
         "imagePath": "assets/2027-01-19-roman-numeral.jpg",
         "alt": "Roman Numeral Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.558Z",
+      "createdAt": "2026-12-26T17:53:50.277Z",
       "contentHashes": {
         "facebook": "80aa27b",
         "instagram": "f6fb0bae",
@@ -9611,7 +9611,7 @@
         "imagePath": "assets/2027-01-20-screen-resolution.jpg",
         "alt": "Screen Resolution Tester practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.560Z",
+      "createdAt": "2026-12-26T17:53:50.279Z",
       "contentHashes": {
         "facebook": "7b8a9833",
         "instagram": "3910bd85",
@@ -9978,7 +9978,7 @@
         "imagePath": "assets/2027-01-21-commission-calculator.jpg",
         "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.562Z",
+      "createdAt": "2026-12-26T17:53:50.281Z",
       "contentHashes": {
         "facebook": "d7a1fad4",
         "instagram": "db226719",
@@ -10350,7 +10350,7 @@
         "imagePath": "assets/2027-01-22-pace-calculator.jpg",
         "alt": "Pace Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.563Z",
+      "createdAt": "2026-12-26T17:53:50.283Z",
       "contentHashes": {
         "facebook": "d3ce08c0",
         "instagram": "93c13c72",
@@ -10717,7 +10717,7 @@
         "imagePath": "assets/2027-01-23-md5-hash.jpg",
         "alt": "MD5 Hash Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.565Z",
+      "createdAt": "2026-12-26T17:53:50.286Z",
       "contentHashes": {
         "facebook": "a640cbc2",
         "instagram": "fb1a6b35",
@@ -11089,7 +11089,7 @@
         "imagePath": "assets/2027-01-24-gradient-generator.jpg",
         "alt": "Gradient Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-25T19:09:34.566Z",
+      "createdAt": "2026-12-26T17:53:50.288Z",
       "contentHashes": {
         "facebook": "bb56fda7",
         "instagram": "b21440b5",
