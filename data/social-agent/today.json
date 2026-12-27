@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-26-gpa-calculator",
-  "date": "2026-12-26",
+  "id": "2026-12-27-factorial-calculator",
+  "date": "2026-12-27",
   "version": 2,
   "tool": {
-    "name": "GPA Calculator",
-    "slug": "gpa-calculator",
+    "name": "Factorial Calculator",
+    "slug": "factorial-calculator",
     "category": "Calculator",
-    "description": "Calculate your GPA."
+    "description": "Calculate factorials."
   },
   "lesson": {
     "hook": "Checking a calculation before you use it?",
@@ -15,7 +15,7 @@
     "check": "Check the inputs, units, rounding, and assumptions before using the result.",
     "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
     "factualBasis": [
-      "Calculate your GPA."
+      "Calculate factorials."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 2,
+        "relatedArticleCount": 3,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,27 +37,32 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Credit-Weighted GPA on a Simple Four-Point Scale",
-      "slug": "credit-weighted-gpa-on-a-simple-four-point-scale",
-      "primaryKeyword": "gpa calculator"
+      "title": "Factorials: Repeated Products, Rapid Growth and Number Limits",
+      "slug": "factorials-products-growth-and-number-limits",
+      "primaryKeyword": "factorial calculator"
     },
     {
-      "title": "Weighted Course Grades: Check Scores and Assessment Weights Separately",
-      "slug": "weighted-course-grade-and-assessment-weights",
-      "primaryKeyword": "grade calculator"
+      "title": "Fibonacci Sequences: Starting Values, Term Count and Precision",
+      "slug": "fibonacci-sequence-start-index-and-precision",
+      "primaryKeyword": "fibonacci generator"
+    },
+    {
+      "title": "Check Small Primes with Divisibility Reasoning",
+      "slug": "check-small-primes-with-divisibility-reasoning",
+      "primaryKeyword": "prime number checker"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_social",
   "facebook": {
-    "title": "Estimate a result from your own inputs and check the assumptions: GPA Calculator",
+    "title": "Estimate a result from your own inputs and check the assumptions: Factorial Calculator",
     "hook": "Checking a calculation before you use it?",
-    "message": "QUICK WALKTHROUGH · GPA Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-    "caption": "QUICK WALKTHROUGH · GPA Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "message": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "caption": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
     "keywords": [
-      "GPA Calculator",
+      "Factorial Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "gpa",
+      "factorial",
       "calculator",
       "step by step",
       "online utility"
@@ -67,7 +72,7 @@
       "#Calculators"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -79,8 +84,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using GPA Calculator."
+        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
       },
       {
         "seconds": "7–14",
@@ -103,14 +108,14 @@
     ]
   },
   "instagram": {
-    "title": "Checking a calculation before you use it · GPA Calculator",
+    "title": "Checking a calculation before you use it · Factorial Calculator",
     "hook": "Checking a calculation before you use it?",
-    "caption": "Checking a calculation before you use it? Here is a short, practical demo of GPA Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
+    "caption": "Checking a calculation before you use it? Here is a short, practical demo of Factorial Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
     "keywords": [
-      "GPA Calculator",
+      "Factorial Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "gpa",
+      "factorial",
       "calculator",
       "quick tutorial",
       "practical tip"
@@ -121,7 +126,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -133,8 +138,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using GPA Calculator."
+        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
       },
       {
         "seconds": "7–14",
@@ -155,18 +160,18 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-26-gpa-calculator.jpg"
+    "imagePath": "assets/2026-12-27-factorial-calculator.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Checking a calculation before you use it | GPA Calculator #Shorts",
+    "title": "Checking a calculation before you use it | Factorial Calculator #Shorts",
     "hook": "Checking a calculation before you use it?",
-    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
+    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
     "keywords": [
-      "GPA Calculator",
+      "Factorial Calculator",
       "Calculator tool",
       "Huzaifa Tools",
-      "gpa",
+      "factorial",
       "calculator",
       "how to",
       "short tutorial"
@@ -177,7 +182,7 @@
       "#Calculators"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -188,8 +193,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using GPA Calculator."
+        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
       },
       {
         "seconds": "7–14",
@@ -233,8 +238,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using GPA Calculator."
+        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
       },
       {
         "seconds": "7–14",
@@ -266,8 +271,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using GPA Calculator."
+          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
         },
         {
           "seconds": "7–14",
@@ -298,8 +303,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using GPA Calculator."
+          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
         },
         {
           "seconds": "7–14",
@@ -330,8 +335,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using GPA Calculator."
+          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
         },
         {
           "seconds": "7–14",
@@ -355,13 +360,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-26-gpa-calculator.jpg",
-    "alt": "GPA Calculator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-27-factorial-calculator.jpg",
+    "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-25T19:09:34.515Z",
+  "createdAt": "2026-12-27T18:19:01.785Z",
   "contentHashes": {
-    "facebook": "29340cf1",
-    "instagram": "88b6616c",
-    "youtube": "4ac3283e"
+    "facebook": "bff50788",
+    "instagram": "4cb5d198",
+    "youtube": "80e0b01d"
   }
 }

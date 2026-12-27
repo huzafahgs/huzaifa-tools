@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T17:53:50.288Z",
+  "generatedAt": "2026-12-27T18:19:01.860Z",
   "timezone": "Asia/Karachi",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-24",
+    "start": "2026-12-27",
+    "end": "2027-01-25",
     "days": 30
   },
   "evidenceStatus": {
@@ -14,7 +14,7 @@
   },
   "categoryDistribution": {
     "Calculator": 1,
-    "Time": 3,
+    "Time": 4,
     "Number": 3,
     "Utility": 3,
     "Security": 4,
@@ -26,373 +26,6 @@
     "Generator": 4
   },
   "items": [
-    {
-      "id": "2026-12-26-gpa-calculator",
-      "date": "2026-12-26",
-      "version": 2,
-      "tool": {
-        "name": "GPA Calculator",
-        "slug": "gpa-calculator",
-        "category": "Calculator",
-        "description": "Calculate your GPA."
-      },
-      "lesson": {
-        "hook": "Checking a calculation before you use it?",
-        "problem": "Estimate a result from your own inputs and check the assumptions",
-        "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
-        "check": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
-        "factualBasis": [
-          "Calculate your GPA."
-        ]
-      },
-      "score": {
-        "total": 8,
-        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
-        "signals": {
-          "catalogUtility": 8,
-          "searchConsole": null,
-          "searchConsoleBoost": 0,
-          "socialMetrics": null,
-          "socialMetricsBoost": 0,
-          "articleCoverage": {
-            "relatedArticleCount": 2,
-            "editorialGapBoost": 0
-          },
-          "categoryBalancePenalty": 0
-        }
-      },
-      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
-      "articleReferences": [
-        {
-          "title": "Credit-Weighted GPA on a Simple Four-Point Scale",
-          "slug": "credit-weighted-gpa-on-a-simple-four-point-scale",
-          "primaryKeyword": "gpa calculator"
-        },
-        {
-          "title": "Weighted Course Grades: Check Scores and Assessment Weights Separately",
-          "slug": "weighted-course-grade-and-assessment-weights",
-          "primaryKeyword": "grade calculator"
-        }
-      ],
-      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_social",
-      "facebook": {
-        "title": "Estimate a result from your own inputs and check the assumptions: GPA Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "message": "QUICK WALKTHROUGH · GPA Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "caption": "QUICK WALKTHROUGH · GPA Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-        "keywords": [
-          "GPA Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "gpa",
-          "calculator",
-          "step by step",
-          "online utility"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Try one small example and tell us which everyday tool task to explain next.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_facebook",
-        "linkPlacement": "Facebook Page link attachment",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using GPA Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-          }
-        ]
-      },
-      "instagram": {
-        "title": "Checking a calculation before you use it · GPA Calculator",
-        "hook": "Checking a calculation before you use it?",
-        "caption": "Checking a calculation before you use it? Here is a short, practical demo of GPA Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
-        "keywords": [
-          "GPA Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "gpa",
-          "calculator",
-          "quick tutorial",
-          "practical tip"
-        ],
-        "hashtags": [
-          "#HuzaifaTools",
-          "#Calculators",
-          "#QuickTutorial"
-        ],
-        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_instagram",
-        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
-        "reelScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using GPA Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-            "voiceover": "Save this Reel and follow for more practical walkthroughs."
-          }
-        ],
-        "imagePath": "assets/2026-12-26-gpa-calculator.jpg"
-      },
-      "youtube": {
-        "status": "script_only",
-        "title": "Checking a calculation before you use it | GPA Calculator #Shorts",
-        "hook": "Checking a calculation before you use it?",
-        "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
-        "keywords": [
-          "GPA Calculator",
-          "Calculator tool",
-          "Huzaifa Tools",
-          "gpa",
-          "calculator",
-          "how to",
-          "short tutorial"
-        ],
-        "hashtags": [
-          "#Shorts",
-          "#HuzaifaTools",
-          "#Calculators"
-        ],
-        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-        "link": "https://ai-tools-by-huzaifa.vercel.app/gpa-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261226&utm_content=gpa-calculator_youtube",
-        "shortVideoScript": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using GPA Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-          }
-        ]
-      },
-      "video": {
-        "status": "storyboard_only",
-        "durationSeconds": 25,
-        "targetFormats": [
-          "YouTube Shorts",
-          "Instagram Reels",
-          "Facebook Reels"
-        ],
-        "provider": {
-          "id": null,
-          "configured": false
-        },
-        "storyboard": [
-          {
-            "seconds": "0–3",
-            "goal": "Retention hook",
-            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-            "voiceover": "Checking a calculation before you use it?"
-          },
-          {
-            "seconds": "3–7",
-            "goal": "Orient",
-            "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-            "voiceover": "Here is a quick walkthrough using GPA Calculator."
-          },
-          {
-            "seconds": "7–14",
-            "goal": "Demonstrate",
-            "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-            "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-          },
-          {
-            "seconds": "14–20",
-            "goal": "Teach a check",
-            "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-            "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-          },
-          {
-            "seconds": "20–25",
-            "goal": "Useful CTA",
-            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
-            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
-          }
-        ],
-        "platformScripts": {
-          "facebook": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using GPA Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
-              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
-            }
-          ],
-          "instagram": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using GPA Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
-              "voiceover": "Save this Reel and follow for more practical walkthroughs."
-            }
-          ],
-          "youtube": [
-            {
-              "seconds": "0–3",
-              "goal": "Retention hook",
-              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-              "voiceover": "Checking a calculation before you use it?"
-            },
-            {
-              "seconds": "3–7",
-              "goal": "Orient",
-              "visual": "Open the real Huzaifa Tools page for GPA Calculator and show its actual controls.",
-              "voiceover": "Here is a quick walkthrough using GPA Calculator."
-            },
-            {
-              "seconds": "7–14",
-              "goal": "Demonstrate",
-              "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-              "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
-            },
-            {
-              "seconds": "14–20",
-              "goal": "Teach a check",
-              "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-              "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
-            },
-            {
-              "seconds": "20–25",
-              "goal": "Useful CTA",
-              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
-              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
-            }
-          ]
-        }
-      },
-      "asset": {
-        "imagePath": "assets/2026-12-26-gpa-calculator.jpg",
-        "alt": "GPA Calculator practical walkthrough card for Huzaifa Tools"
-      },
-      "createdAt": "2026-12-25T19:09:34.515Z",
-      "contentHashes": {
-        "facebook": "29340cf1",
-        "instagram": "88b6616c",
-        "youtube": "4ac3283e"
-      }
-    },
     {
       "id": "2026-12-27-factorial-calculator",
       "date": "2026-12-27",
@@ -758,7 +391,7 @@
         "imagePath": "assets/2026-12-27-factorial-calculator.jpg",
         "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.215Z",
+      "createdAt": "2026-12-27T18:19:01.785Z",
       "contentHashes": {
         "facebook": "bff50788",
         "instagram": "4cb5d198",
@@ -1122,7 +755,7 @@
         "imagePath": "assets/2026-12-28-stopwatch.jpg",
         "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.220Z",
+      "createdAt": "2026-12-27T18:19:01.790Z",
       "contentHashes": {
         "facebook": "ab18519f",
         "instagram": "da705b",
@@ -1494,7 +1127,7 @@
         "imagePath": "assets/2026-12-29-prime-checker.jpg",
         "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.224Z",
+      "createdAt": "2026-12-27T18:19:01.793Z",
       "contentHashes": {
         "facebook": "a7403c75",
         "instagram": "1e54027c",
@@ -1866,7 +1499,7 @@
         "imagePath": "assets/2026-12-30-distance-calculator.jpg",
         "alt": "Distance Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.227Z",
+      "createdAt": "2026-12-27T18:19:01.796Z",
       "contentHashes": {
         "facebook": "cc5f4178",
         "instagram": "afd6eb26",
@@ -2236,7 +1869,7 @@
         "imagePath": "assets/2026-12-31-password-strength-checker.jpg",
         "alt": "Password Strength Checker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.229Z",
+      "createdAt": "2026-12-27T18:19:01.799Z",
       "contentHashes": {
         "facebook": "7291e8fc",
         "instagram": "db333245",
@@ -2611,7 +2244,7 @@
         "imagePath": "assets/2027-01-01-meta-tag-generator.jpg",
         "alt": "Meta Tag Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.232Z",
+      "createdAt": "2026-12-27T18:19:01.801Z",
       "contentHashes": {
         "facebook": "c806974b",
         "instagram": "6789a4a6",
@@ -2978,7 +2611,7 @@
         "imagePath": "assets/2027-01-02-roi-calculator.jpg",
         "alt": "ROI Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.235Z",
+      "createdAt": "2026-12-27T18:19:01.804Z",
       "contentHashes": {
         "facebook": "64d92781",
         "instagram": "7404f5ff",
@@ -3345,7 +2978,7 @@
         "imagePath": "assets/2027-01-03-retirement-calculator.jpg",
         "alt": "Retirement Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.237Z",
+      "createdAt": "2026-12-27T18:19:01.807Z",
       "contentHashes": {
         "facebook": "3c4e410",
         "instagram": "141bba5b",
@@ -3712,7 +3345,7 @@
         "imagePath": "assets/2027-01-04-bmr-calculator.jpg",
         "alt": "BMR Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.240Z",
+      "createdAt": "2026-12-27T18:19:01.809Z",
       "contentHashes": {
         "facebook": "48128f34",
         "instagram": "f2ddc736",
@@ -4079,7 +3712,7 @@
         "imagePath": "assets/2027-01-05-grade-calculator.jpg",
         "alt": "Grade Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.242Z",
+      "createdAt": "2026-12-27T18:19:01.811Z",
       "contentHashes": {
         "facebook": "d6aa4586",
         "instagram": "84092f4f",
@@ -4454,7 +4087,7 @@
         "imagePath": "assets/2027-01-06-qr-code-generator.jpg",
         "alt": "QR Code Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.245Z",
+      "createdAt": "2026-12-27T18:19:01.814Z",
       "contentHashes": {
         "facebook": "2392b81b",
         "instagram": "f8edc537",
@@ -4829,7 +4462,7 @@
         "imagePath": "assets/2027-01-07-qr-code-scanner.jpg",
         "alt": "QR Code Scanner practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.247Z",
+      "createdAt": "2026-12-27T18:19:01.816Z",
       "contentHashes": {
         "facebook": "ddfa08d3",
         "instagram": "7c6d6764",
@@ -5193,7 +4826,7 @@
         "imagePath": "assets/2027-01-08-timer.jpg",
         "alt": "Timer practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.250Z",
+      "createdAt": "2026-12-27T18:19:01.819Z",
       "contentHashes": {
         "facebook": "de50019",
         "instagram": "7e7d1a7c",
@@ -5565,7 +5198,7 @@
         "imagePath": "assets/2027-01-09-fibonacci-generator.jpg",
         "alt": "Fibonacci Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.253Z",
+      "createdAt": "2026-12-27T18:19:01.822Z",
       "contentHashes": {
         "facebook": "f87cb48d",
         "instagram": "3ccb0871",
@@ -5930,7 +5563,7 @@
         "imagePath": "assets/2027-01-10-text-to-speech.jpg",
         "alt": "Text to Speech practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.255Z",
+      "createdAt": "2026-12-27T18:19:01.824Z",
       "contentHashes": {
         "facebook": "7c60905e",
         "instagram": "70f07c89",
@@ -6295,7 +5928,7 @@
         "imagePath": "assets/2027-01-11-robots-txt-generator.jpg",
         "alt": "Robots.txt Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.257Z",
+      "createdAt": "2026-12-27T18:19:01.826Z",
       "contentHashes": {
         "facebook": "ebfd22c",
         "instagram": "6c2cd7f2",
@@ -6667,7 +6300,7 @@
         "imagePath": "assets/2027-01-12-hmac-generator.jpg",
         "alt": "HMAC Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.259Z",
+      "createdAt": "2026-12-27T18:19:01.828Z",
       "contentHashes": {
         "facebook": "94905139",
         "instagram": "409ede14",
@@ -7039,7 +6672,7 @@
         "imagePath": "assets/2027-01-13-budget-calculator.jpg",
         "alt": "Budget Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.261Z",
+      "createdAt": "2026-12-27T18:19:01.831Z",
       "contentHashes": {
         "facebook": "d489d87c",
         "instagram": "c3f4bb70",
@@ -7406,7 +7039,7 @@
         "imagePath": "assets/2027-01-14-calorie-calculator.jpg",
         "alt": "Calorie Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.264Z",
+      "createdAt": "2026-12-27T18:19:01.833Z",
       "contentHashes": {
         "facebook": "1c432e5e",
         "instagram": "691d6bab",
@@ -7771,7 +7404,7 @@
         "imagePath": "assets/2027-01-15-ideal-weight-calculator.jpg",
         "alt": "Ideal Weight Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.266Z",
+      "createdAt": "2026-12-27T18:19:01.836Z",
       "contentHashes": {
         "facebook": "6fd6037c",
         "instagram": "be5e2762",
@@ -8143,7 +7776,7 @@
         "imagePath": "assets/2027-01-16-password-generator.jpg",
         "alt": "Password Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.269Z",
+      "createdAt": "2026-12-27T18:19:01.838Z",
       "contentHashes": {
         "facebook": "541c8903",
         "instagram": "a6b4b7fa",
@@ -8515,7 +8148,7 @@
         "imagePath": "assets/2027-01-17-color-picker.jpg",
         "alt": "Color Picker practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.271Z",
+      "createdAt": "2026-12-27T18:19:01.841Z",
       "contentHashes": {
         "facebook": "daef6e5",
         "instagram": "6af6b3d7",
@@ -8887,7 +8520,7 @@
         "imagePath": "assets/2027-01-18-time-calculator.jpg",
         "alt": "Time Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.273Z",
+      "createdAt": "2026-12-27T18:19:01.843Z",
       "contentHashes": {
         "facebook": "50a384b",
         "instagram": "ec315221",
@@ -9249,7 +8882,7 @@
         "imagePath": "assets/2027-01-19-roman-numeral.jpg",
         "alt": "Roman Numeral Converter practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.277Z",
+      "createdAt": "2026-12-27T18:19:01.847Z",
       "contentHashes": {
         "facebook": "80aa27b",
         "instagram": "f6fb0bae",
@@ -9611,7 +9244,7 @@
         "imagePath": "assets/2027-01-20-screen-resolution.jpg",
         "alt": "Screen Resolution Tester practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.279Z",
+      "createdAt": "2026-12-27T18:19:01.849Z",
       "contentHashes": {
         "facebook": "7b8a9833",
         "instagram": "3910bd85",
@@ -9978,7 +9611,7 @@
         "imagePath": "assets/2027-01-21-commission-calculator.jpg",
         "alt": "Commission Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.281Z",
+      "createdAt": "2026-12-27T18:19:01.852Z",
       "contentHashes": {
         "facebook": "d7a1fad4",
         "instagram": "db226719",
@@ -10350,7 +9983,7 @@
         "imagePath": "assets/2027-01-22-pace-calculator.jpg",
         "alt": "Pace Calculator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.283Z",
+      "createdAt": "2026-12-27T18:19:01.854Z",
       "contentHashes": {
         "facebook": "d3ce08c0",
         "instagram": "93c13c72",
@@ -10717,7 +10350,7 @@
         "imagePath": "assets/2027-01-23-md5-hash.jpg",
         "alt": "MD5 Hash Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.286Z",
+      "createdAt": "2026-12-27T18:19:01.856Z",
       "contentHashes": {
         "facebook": "a640cbc2",
         "instagram": "fb1a6b35",
@@ -11089,11 +10722,373 @@
         "imagePath": "assets/2027-01-24-gradient-generator.jpg",
         "alt": "Gradient Generator practical walkthrough card for Huzaifa Tools"
       },
-      "createdAt": "2026-12-26T17:53:50.288Z",
+      "createdAt": "2026-12-27T18:19:01.858Z",
       "contentHashes": {
         "facebook": "bb56fda7",
         "instagram": "b21440b5",
         "youtube": "f253638c"
+      }
+    },
+    {
+      "id": "2027-01-25-uptime-calculator",
+      "date": "2027-01-25",
+      "version": 2,
+      "tool": {
+        "name": "Uptime Calculator",
+        "slug": "uptime-calculator",
+        "category": "Time",
+        "description": "Calculate system uptime."
+      },
+      "lesson": {
+        "hook": "Need to convert a value?",
+        "problem": "Convert a value and confirm the output units or format",
+        "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
+        "check": "Check the result against the requirements of your task.",
+        "takeaway": "Check the result against the requirements of your task.",
+        "factualBasis": [
+          "Calculate system uptime."
+        ]
+      },
+      "score": {
+        "total": -97.03,
+        "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
+        "signals": {
+          "catalogUtility": 5,
+          "searchConsole": null,
+          "searchConsoleBoost": 0,
+          "socialMetrics": null,
+          "socialMetricsBoost": 0,
+          "articleCoverage": {
+            "relatedArticleCount": 1,
+            "editorialGapBoost": 0
+          },
+          "categoryBalancePenalty": 102
+        }
+      },
+      "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
+      "articleReferences": [
+        {
+          "title": "Uptime Duration Totals and the Missing Availability Denominator",
+          "slug": "uptime-duration-totals-and-availability-denominator",
+          "primaryKeyword": "uptime calculator"
+        }
+      ],
+      "landingPage": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_social",
+      "facebook": {
+        "title": "Convert a value and confirm the output units or format: Uptime Calculator",
+        "hook": "Need to convert a value?",
+        "message": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+        "caption": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+        "keywords": [
+          "Uptime Calculator",
+          "Time tool",
+          "Huzaifa Tools",
+          "uptime",
+          "calculator",
+          "step by step",
+          "online utility"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#TimeTools"
+        ],
+        "cta": "Try one small example and tell us which everyday tool task to explain next.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_facebook",
+        "linkPlacement": "Facebook Page link attachment",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+            "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+          }
+        ]
+      },
+      "instagram": {
+        "title": "Need to convert a value · Uptime Calculator",
+        "hook": "Need to convert a value?",
+        "caption": "Need to convert a value? Here is a short, practical demo of Uptime Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+        "keywords": [
+          "Uptime Calculator",
+          "Time tool",
+          "Huzaifa Tools",
+          "uptime",
+          "calculator",
+          "quick tutorial",
+          "practical tip"
+        ],
+        "hashtags": [
+          "#HuzaifaTools",
+          "#TimeTools",
+          "#QuickTutorial"
+        ],
+        "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_instagram",
+        "linkPlacement": "plain-text caption URL; not guaranteed tappable",
+        "reelScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+            "voiceover": "Save this Reel and follow for more practical walkthroughs."
+          }
+        ],
+        "imagePath": "assets/2027-01-25-uptime-calculator.jpg"
+      },
+      "youtube": {
+        "status": "script_only",
+        "title": "Need to convert a value | Uptime Calculator #Shorts",
+        "hook": "Need to convert a value?",
+        "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+        "keywords": [
+          "Uptime Calculator",
+          "Time tool",
+          "Huzaifa Tools",
+          "uptime",
+          "calculator",
+          "how to",
+          "short tutorial"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#HuzaifaTools",
+          "#TimeTools"
+        ],
+        "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
+        "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270125&utm_content=uptime-calculator_youtube",
+        "shortVideoScript": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+            "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+          }
+        ]
+      },
+      "video": {
+        "status": "storyboard_only",
+        "durationSeconds": 25,
+        "targetFormats": [
+          "YouTube Shorts",
+          "Instagram Reels",
+          "Facebook Reels"
+        ],
+        "provider": {
+          "id": null,
+          "configured": false
+        },
+        "storyboard": [
+          {
+            "seconds": "0–3",
+            "goal": "Retention hook",
+            "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+            "voiceover": "Need to convert a value?"
+          },
+          {
+            "seconds": "3–7",
+            "goal": "Orient",
+            "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+            "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          },
+          {
+            "seconds": "7–14",
+            "goal": "Demonstrate",
+            "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+            "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+          },
+          {
+            "seconds": "14–20",
+            "goal": "Teach a check",
+            "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+            "voiceover": "Check the result against the requirements of your task."
+          },
+          {
+            "seconds": "20–25",
+            "goal": "Useful CTA",
+            "visual": "Show a branded end card with the tool name. Put the link in the caption/description; do not fabricate a result.",
+            "voiceover": "Save this for your next task, and follow Huzaifa Tools for more practical demos."
+          }
+        ],
+        "platformScripts": {
+          "facebook": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it.",
+              "voiceover": "Follow the Huzaifa Tools Page; open the attached tool link to try it."
+            }
+          ],
+          "instagram": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs.",
+              "voiceover": "Save this Reel and follow for more practical walkthroughs."
+            }
+          ],
+          "youtube": [
+            {
+              "seconds": "0–3",
+              "goal": "Retention hook",
+              "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
+              "voiceover": "Need to convert a value?"
+            },
+            {
+              "seconds": "3–7",
+              "goal": "Orient",
+              "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+              "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+            },
+            {
+              "seconds": "7–14",
+              "goal": "Demonstrate",
+              "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+              "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
+            },
+            {
+              "seconds": "14–20",
+              "goal": "Teach a check",
+              "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+              "voiceover": "Check the result against the requirements of your task."
+            },
+            {
+              "seconds": "20–25",
+              "goal": "Useful CTA",
+              "visual": "Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description.",
+              "voiceover": "Follow for more practical Shorts; open the tracked tool link in the description."
+            }
+          ]
+        }
+      },
+      "asset": {
+        "imagePath": "assets/2027-01-25-uptime-calculator.jpg",
+        "alt": "Uptime Calculator practical walkthrough card for Huzaifa Tools"
+      },
+      "createdAt": "2026-12-27T18:19:01.860Z",
+      "contentHashes": {
+        "facebook": "41559c64",
+        "instagram": "44c147e4",
+        "youtube": "f7afe7db"
       }
     }
   ]
