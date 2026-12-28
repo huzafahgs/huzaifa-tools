@@ -1,34 +1,34 @@
 {
-  "id": "2026-12-27-factorial-calculator",
-  "date": "2026-12-27",
+  "id": "2026-12-29-stopwatch",
+  "date": "2026-12-29",
   "version": 2,
   "tool": {
-    "name": "Factorial Calculator",
-    "slug": "factorial-calculator",
-    "category": "Calculator",
-    "description": "Calculate factorials."
+    "name": "Stopwatch",
+    "slug": "stopwatch",
+    "category": "Time",
+    "description": "A simple stopwatch timer."
   },
   "lesson": {
-    "hook": "Checking a calculation before you use it?",
-    "problem": "Estimate a result from your own inputs and check the assumptions",
-    "action": "Enter a small example using the units shown, then inspect each input and the displayed result.",
-    "check": "Check the inputs, units, rounding, and assumptions before using the result.",
-    "takeaway": "Check the inputs, units, rounding, and assumptions before using the result.",
+    "hook": "Need to convert a value?",
+    "problem": "Convert a value and confirm the output units or format",
+    "action": "Try a short, non-sensitive example and compare the output with what your task requires.",
+    "check": "Check the result against the requirements of your task.",
+    "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "Calculate factorials."
+      "A simple stopwatch timer."
     ]
   },
   "score": {
-    "total": 8,
+    "total": 4.99,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
-      "catalogUtility": 8,
+      "catalogUtility": 5,
       "searchConsole": null,
       "searchConsoleBoost": 0,
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 2,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,67 +37,61 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Factorials: Repeated Products, Rapid Growth and Number Limits",
-      "slug": "factorials-products-growth-and-number-limits",
-      "primaryKeyword": "factorial calculator"
+      "title": "Browser Stopwatch Laps and the Limits of Interval Timing",
+      "slug": "browser-stopwatch-laps-and-timing-drift",
+      "primaryKeyword": "stopwatch"
     },
     {
-      "title": "Fibonacci Sequences: Starting Values, Term Count and Precision",
-      "slug": "fibonacci-sequence-start-index-and-precision",
-      "primaryKeyword": "fibonacci generator"
-    },
-    {
-      "title": "Check Small Primes with Divisibility Reasoning",
-      "slug": "check-small-primes-with-divisibility-reasoning",
-      "primaryKeyword": "prime number checker"
+      "title": "Set a Browser Countdown and Keep Its Timing Limits in View",
+      "slug": "set-a-browser-countdown-and-check-its-limits",
+      "primaryKeyword": "timer"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_social",
   "facebook": {
-    "title": "Estimate a result from your own inputs and check the assumptions: Factorial Calculator",
-    "hook": "Checking a calculation before you use it?",
-    "message": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
-    "caption": "QUICK WALKTHROUGH · Factorial Calculator\n\nEstimate a result from your own inputs and check the assumptions.\n\nEnter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #Calculators",
+    "title": "Convert a value and confirm the output units or format: Stopwatch",
+    "hook": "Need to convert a value?",
+    "message": "QUICK WALKTHROUGH · Stopwatch\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "caption": "QUICK WALKTHROUGH · Stopwatch\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
     "keywords": [
-      "Factorial Calculator",
-      "Calculator tool",
+      "Stopwatch",
+      "Time tool",
       "Huzaifa Tools",
-      "factorial",
-      "calculator",
+      "stopwatch",
       "step by step",
       "online utility"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Calculators"
+      "#TimeTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Checking a calculation before you use it?"
+        "voiceover": "Need to convert a value?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Stopwatch."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the result against the requirements of your task."
       },
       {
         "seconds": "20–25",
@@ -108,50 +102,49 @@
     ]
   },
   "instagram": {
-    "title": "Checking a calculation before you use it · Factorial Calculator",
-    "hook": "Checking a calculation before you use it?",
-    "caption": "Checking a calculation before you use it? Here is a short, practical demo of Factorial Calculator.\n\nEnter a small example using the units shown, then inspect each input and the displayed result. Check the inputs, units, rounding, and assumptions before using the result.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #Calculators #QuickTutorial",
+    "title": "Need to convert a value · Stopwatch",
+    "hook": "Need to convert a value?",
+    "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
     "keywords": [
-      "Factorial Calculator",
-      "Calculator tool",
+      "Stopwatch",
+      "Time tool",
       "Huzaifa Tools",
-      "factorial",
-      "calculator",
+      "stopwatch",
       "quick tutorial",
       "practical tip"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#Calculators",
+      "#TimeTools",
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Checking a calculation before you use it?"
+        "voiceover": "Need to convert a value?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Stopwatch."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the result against the requirements of your task."
       },
       {
         "seconds": "20–25",
@@ -160,53 +153,52 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-27-factorial-calculator.jpg"
+    "imagePath": "assets/2026-12-29-stopwatch.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Checking a calculation before you use it | Factorial Calculator #Shorts",
-    "hook": "Checking a calculation before you use it?",
-    "description": "Estimate a result from your own inputs and check the assumptions. Enter a small example using the units shown, then inspect each input and the displayed result.\n\nCheck the inputs, units, rounding, and assumptions before using the result.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #Calculators",
+    "title": "Need to convert a value | Stopwatch #Shorts",
+    "hook": "Need to convert a value?",
+    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
     "keywords": [
-      "Factorial Calculator",
-      "Calculator tool",
+      "Stopwatch",
+      "Time tool",
       "Huzaifa Tools",
-      "factorial",
-      "calculator",
+      "stopwatch",
       "how to",
       "short tutorial"
     ],
     "hashtags": [
       "#Shorts",
       "#HuzaifaTools",
-      "#Calculators"
+      "#TimeTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/factorial-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261227&utm_content=factorial-calculator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Checking a calculation before you use it?"
+        "voiceover": "Need to convert a value?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Stopwatch."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the result against the requirements of your task."
       },
       {
         "seconds": "20–25",
@@ -233,25 +225,25 @@
         "seconds": "0–3",
         "goal": "Retention hook",
         "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-        "voiceover": "Checking a calculation before you use it?"
+        "voiceover": "Need to convert a value?"
       },
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Stopwatch."
       },
       {
         "seconds": "7–14",
         "goal": "Demonstrate",
-        "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-        "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+        "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+        "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
       },
       {
         "seconds": "14–20",
         "goal": "Teach a check",
-        "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-        "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+        "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+        "voiceover": "Check the result against the requirements of your task."
       },
       {
         "seconds": "20–25",
@@ -266,25 +258,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Checking a calculation before you use it?"
+          "voiceover": "Need to convert a value?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Stopwatch."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the result against the requirements of your task."
         },
         {
           "seconds": "20–25",
@@ -298,25 +290,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Checking a calculation before you use it?"
+          "voiceover": "Need to convert a value?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Stopwatch."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the result against the requirements of your task."
         },
         {
           "seconds": "20–25",
@@ -330,25 +322,25 @@
           "seconds": "0–3",
           "goal": "Retention hook",
           "visual": "Show the everyday task first; keep the tool name off-screen for the opening beat.",
-          "voiceover": "Checking a calculation before you use it?"
+          "voiceover": "Need to convert a value?"
         },
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Factorial Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Factorial Calculator."
+          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Stopwatch."
         },
         {
           "seconds": "7–14",
           "goal": "Demonstrate",
-          "visual": "Enter a small example using the units shown, then inspect each input and the displayed result. Use only a real, harmless sample and show the actual interface output.",
-          "voiceover": "Enter a small example using the units shown, then inspect each input and the displayed result."
+          "visual": "Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output.",
+          "voiceover": "Try a short, non-sensitive example and compare the output with what your task requires."
         },
         {
           "seconds": "14–20",
           "goal": "Teach a check",
-          "visual": "Check the inputs, units, rounding, and assumptions before using the result. Pause long enough for viewers to read the real result.",
-          "voiceover": "Check the inputs, units, rounding, and assumptions before using the result."
+          "visual": "Check the result against the requirements of your task. Pause long enough for viewers to read the real result.",
+          "voiceover": "Check the result against the requirements of your task."
         },
         {
           "seconds": "20–25",
@@ -360,13 +352,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-27-factorial-calculator.jpg",
-    "alt": "Factorial Calculator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-29-stopwatch.jpg",
+    "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-27T18:19:01.785Z",
+  "createdAt": "2026-12-28T23:08:37.381Z",
   "contentHashes": {
-    "facebook": "bff50788",
-    "instagram": "4cb5d198",
-    "youtube": "80e0b01d"
+    "facebook": "ab18519f",
+    "instagram": "6e7abda4",
+    "youtube": "e2cd31e2"
   }
 }
