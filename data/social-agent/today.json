@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-29-stopwatch",
-  "date": "2026-12-29",
+  "id": "2026-12-30-timer",
+  "date": "2026-12-30",
   "version": 2,
   "tool": {
-    "name": "Stopwatch",
-    "slug": "stopwatch",
+    "name": "Timer",
+    "slug": "timer",
     "category": "Time",
-    "description": "A simple stopwatch timer."
+    "description": "Set a countdown timer."
   },
   "lesson": {
     "hook": "Need to convert a value?",
@@ -15,11 +15,11 @@
     "check": "Check the result against the requirements of your task.",
     "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "A simple stopwatch timer."
+      "Set a countdown timer."
     ]
   },
   "score": {
-    "total": 4.99,
+    "total": 5,
     "basis": "catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet",
     "signals": {
       "catalogUtility": 5,
@@ -47,17 +47,17 @@
       "primaryKeyword": "timer"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_social",
   "facebook": {
-    "title": "Convert a value and confirm the output units or format: Stopwatch",
+    "title": "Convert a value and confirm the output units or format: Timer",
     "hook": "Need to convert a value?",
-    "message": "QUICK WALKTHROUGH · Stopwatch\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
-    "caption": "QUICK WALKTHROUGH · Stopwatch\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "message": "QUICK WALKTHROUGH · Timer\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "caption": "QUICK WALKTHROUGH · Timer\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
     "keywords": [
-      "Stopwatch",
+      "Timer",
       "Time tool",
       "Huzaifa Tools",
-      "stopwatch",
+      "timer",
       "step by step",
       "online utility"
     ],
@@ -66,7 +66,7 @@
       "#TimeTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -78,8 +78,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Stopwatch."
+        "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Timer."
       },
       {
         "seconds": "7–14",
@@ -102,14 +102,14 @@
     ]
   },
   "instagram": {
-    "title": "Need to convert a value · Stopwatch",
+    "title": "Need to convert a value · Timer",
     "hook": "Need to convert a value?",
-    "caption": "Need to convert a value? Here is a short, practical demo of Stopwatch.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+    "caption": "Need to convert a value? Here is a short, practical demo of Timer.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
     "keywords": [
-      "Stopwatch",
+      "Timer",
       "Time tool",
       "Huzaifa Tools",
-      "stopwatch",
+      "timer",
       "quick tutorial",
       "practical tip"
     ],
@@ -119,7 +119,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -131,8 +131,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Stopwatch."
+        "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Timer."
       },
       {
         "seconds": "7–14",
@@ -153,18 +153,18 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-29-stopwatch.jpg"
+    "imagePath": "assets/2026-12-30-timer.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to convert a value | Stopwatch #Shorts",
+    "title": "Need to convert a value | Timer #Shorts",
     "hook": "Need to convert a value?",
-    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
     "keywords": [
-      "Stopwatch",
+      "Timer",
       "Time tool",
       "Huzaifa Tools",
-      "stopwatch",
+      "timer",
       "how to",
       "short tutorial"
     ],
@@ -174,7 +174,7 @@
       "#TimeTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/stopwatch?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261229&utm_content=stopwatch_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/timer?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261230&utm_content=timer_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -185,8 +185,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Stopwatch."
+        "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Timer."
       },
       {
         "seconds": "7–14",
@@ -230,8 +230,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Stopwatch."
+        "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Timer."
       },
       {
         "seconds": "7–14",
@@ -263,8 +263,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Stopwatch."
+          "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Timer."
         },
         {
           "seconds": "7–14",
@@ -295,8 +295,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Stopwatch."
+          "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Timer."
         },
         {
           "seconds": "7–14",
@@ -327,8 +327,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Stopwatch and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Stopwatch."
+          "visual": "Open the real Huzaifa Tools page for Timer and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Timer."
         },
         {
           "seconds": "7–14",
@@ -352,13 +352,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-29-stopwatch.jpg",
-    "alt": "Stopwatch practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2026-12-30-timer.jpg",
+    "alt": "Timer practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-28T23:08:37.381Z",
+  "createdAt": "2026-12-29T20:34:50.273Z",
   "contentHashes": {
-    "facebook": "ab18519f",
-    "instagram": "6e7abda4",
-    "youtube": "e2cd31e2"
+    "facebook": "de50019",
+    "instagram": "82adfd5c",
+    "youtube": "f078e1dc"
   }
 }
