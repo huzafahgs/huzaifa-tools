@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-31-time-calculator",
-  "date": "2026-12-31",
+  "id": "2027-01-01-uptime-calculator",
+  "date": "2027-01-01",
   "version": 2,
   "tool": {
-    "name": "Time Calculator",
-    "slug": "time-calculator",
+    "name": "Uptime Calculator",
+    "slug": "uptime-calculator",
     "category": "Time",
-    "description": "Calculate time differences."
+    "description": "Calculate system uptime."
   },
   "lesson": {
     "hook": "Need to convert a value?",
@@ -15,7 +15,7 @@
     "check": "Check the result against the requirements of your task.",
     "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "Calculate time differences."
+      "Calculate system uptime."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 3,
+        "relatedArticleCount": 1,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,32 +37,22 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Age from a Birth Date: Calendar Years and Elapsed-Time Caveats",
-      "slug": "age-from-a-birth-date-calendar-caveats",
-      "primaryKeyword": "age calculator"
-    },
-    {
-      "title": "Choose a Five-Field Cron Schedule and Verify the Scheduler",
-      "slug": "choose-a-five-field-cron-schedule",
-      "primaryKeyword": "cron expression generator"
-    },
-    {
-      "title": "Elapsed Time Between Two Date Values: Absolute Difference and Calendar Limits",
-      "slug": "elapsed-time-between-two-date-values",
-      "primaryKeyword": "time calculator"
+      "title": "Uptime Duration Totals and the Missing Availability Denominator",
+      "slug": "uptime-duration-totals-and-availability-denominator",
+      "primaryKeyword": "uptime calculator"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_social",
   "facebook": {
-    "title": "Convert a value and confirm the output units or format: Time Calculator",
+    "title": "Convert a value and confirm the output units or format: Uptime Calculator",
     "hook": "Need to convert a value?",
-    "message": "QUICK WALKTHROUGH · Time Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
-    "caption": "QUICK WALKTHROUGH · Time Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "message": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "caption": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
     "keywords": [
-      "Time Calculator",
+      "Uptime Calculator",
       "Time tool",
       "Huzaifa Tools",
-      "time",
+      "uptime",
       "calculator",
       "step by step",
       "online utility"
@@ -72,7 +62,7 @@
       "#TimeTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -84,8 +74,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Time Calculator."
+        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
       },
       {
         "seconds": "7–14",
@@ -108,14 +98,14 @@
     ]
   },
   "instagram": {
-    "title": "Need to convert a value · Time Calculator",
+    "title": "Need to convert a value · Uptime Calculator",
     "hook": "Need to convert a value?",
-    "caption": "Need to convert a value? Here is a short, practical demo of Time Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+    "caption": "Need to convert a value? Here is a short, practical demo of Uptime Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
     "keywords": [
-      "Time Calculator",
+      "Uptime Calculator",
       "Time tool",
       "Huzaifa Tools",
-      "time",
+      "uptime",
       "calculator",
       "quick tutorial",
       "practical tip"
@@ -126,7 +116,7 @@
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -138,8 +128,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Time Calculator."
+        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
       },
       {
         "seconds": "7–14",
@@ -160,18 +150,18 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2026-12-31-time-calculator.jpg"
+    "imagePath": "assets/2027-01-01-uptime-calculator.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to convert a value | Time Calculator #Shorts",
+    "title": "Need to convert a value | Uptime Calculator #Shorts",
     "hook": "Need to convert a value?",
-    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
     "keywords": [
-      "Time Calculator",
+      "Uptime Calculator",
       "Time tool",
       "Huzaifa Tools",
-      "time",
+      "uptime",
       "calculator",
       "how to",
       "short tutorial"
@@ -182,7 +172,7 @@
       "#TimeTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/time-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20261231&utm_content=time-calculator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -193,8 +183,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Time Calculator."
+        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
       },
       {
         "seconds": "7–14",
@@ -238,8 +228,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Time Calculator."
+        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
       },
       {
         "seconds": "7–14",
@@ -271,8 +261,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Time Calculator."
+          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
         },
         {
           "seconds": "7–14",
@@ -303,8 +293,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Time Calculator."
+          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
         },
         {
           "seconds": "7–14",
@@ -335,8 +325,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Time Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Time Calculator."
+          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
         },
         {
           "seconds": "7–14",
@@ -360,13 +350,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2026-12-31-time-calculator.jpg",
-    "alt": "Time Calculator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2027-01-01-uptime-calculator.jpg",
+    "alt": "Uptime Calculator practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-30T19:59:43.382Z",
+  "createdAt": "2026-12-31T20:21:23.862Z",
   "contentHashes": {
-    "facebook": "50a384b",
-    "instagram": "8d000be3",
-    "youtube": "9105a373"
+    "facebook": "41559c64",
+    "instagram": "56796602",
+    "youtube": "7803d455"
   }
 }
