@@ -1,12 +1,11 @@
 # HGS Social Agent V2 · 30-day content pipeline
 
-Window: 2027-01-01 to 2027-01-30 (Asia/Karachi)
+Window: 2027-01-02 to 2027-01-31 (Asia/Karachi)
 Topics: 30 unique tools · catalog: 116 registered tools · article records: 119
 Search Console: no current GSC export supplied; demand left unknown
 
 | Day | Tool | Category | Topic hook | Evidence |
 |---|---|---|---|---|
-| 2027-01-01 | Uptime Calculator | Time | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-02 | Prime Number Checker | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-03 | Distance Calculator | Utility | Need a quick way to calculate distance between coordinates? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-04 | Password Strength Checker | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
@@ -36,106 +35,7 @@ Search Console: no current GSC export supplied; demand left unknown
 | 2027-01-28 | Image Compressor | Utility | Need a quick way to compress images online? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-29 | SHA256 Hash Generator | Security | Need to inspect a small sample? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 | 2027-01-30 | Decimal to Binary | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
-
-## 2027-01-01 · Uptime Calculator
-
-**Category:** Time · **Tool:** Calculate system uptime.
-
-**Hook:** Need to convert a value?
-
-**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
-
-**Check:** Check the result against the requirements of your task.
-
-**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
-
-### Facebook Page
-
-**Title:** Convert a value and confirm the output units or format: Uptime Calculator
-
-QUICK WALKTHROUGH · Uptime Calculator
-
-Convert a value and confirm the output units or format.
-
-Try a short, non-sensitive example and compare the output with what your task requires.
-
-Check the result against the requirements of your task.
-
-Try one small example and tell us which everyday tool task to explain next.
-
-#HuzaifaTools #TimeTools
-
-**Keywords:** Uptime Calculator, Time tool, Huzaifa Tools, uptime, calculator, step by step, online utility
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_facebook
-
-### Instagram Reels
-
-**Title:** Need to convert a value · Uptime Calculator
-
-Need to convert a value? Here is a short, practical demo of Uptime Calculator.
-
-Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
-
-Save this Reel for later, then try the same steps with a non-sensitive example.
-
-Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram
-
-Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
-
-#HuzaifaTools #TimeTools #QuickTutorial
-
-**Keywords:** Uptime Calculator, Time tool, Huzaifa Tools, uptime, calculator, quick tutorial, practical tip
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram
-
-**Link placement:** plain-text caption URL; not guaranteed tappable
-
-### YouTube Shorts
-
-**Title:** Need to convert a value | Uptime Calculator #Shorts
-
-Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
-
-Check the result against the requirements of your task.
-
-Tool page: https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube
-
-Follow for practical walkthroughs; the tracked tool link is in the description.
-
-#Shorts #HuzaifaTools #TimeTools
-
-**Keywords:** Uptime Calculator, Time tool, Huzaifa Tools, uptime, calculator, how to, short tutorial
-
-**URL:** https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube
-
-### Facebook Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Uptime Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
-
-### Instagram Reels storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Uptime Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
-
-### YouTube Shorts storyboard
-
-- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
-- **3–7s · Orient:** Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls. Voiceover: “Here is a quick walkthrough using Uptime Calculator.”
-- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
-- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
-- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
-
-**JPEG preview:** assets/2027-01-01-uptime-calculator.jpg
-
----
+| 2027-01-31 | Binary to Decimal | Number | Need to convert a value? | catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet |
 
 ## 2027-01-02 · Prime Number Checker
 
@@ -3034,5 +2934,105 @@ Follow for practical walkthroughs; the tracked tool link is in the description.
 - **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
 
 **JPEG preview:** assets/2027-01-30-decimal-to-binary.jpg
+
+---
+
+## 2027-01-31 · Binary to Decimal
+
+**Category:** Number · **Tool:** Convert binary to decimal.
+
+**Hook:** Need to convert a value?
+
+**Useful action:** Try a short, non-sensitive example and compare the output with what your task requires.
+
+**Check:** Check the result against the requirements of your task.
+
+**Score basis:** catalog utility and category rotation; no current Search Console page-level evidence; no social performance metrics yet
+
+### Facebook Page
+
+**Title:** Convert a value and confirm the output units or format: Binary to Decimal
+
+QUICK WALKTHROUGH · Binary to Decimal
+
+Convert a value and confirm the output units or format.
+
+Try a short, non-sensitive example and compare the output with what your task requires.
+
+Check the result against the requirements of your task.
+
+Try one small example and tell us which everyday tool task to explain next.
+
+#HuzaifaTools #NumberTools
+
+**Keywords:** Binary to Decimal, Number tool, Huzaifa Tools, binary, to, decimal, step by step, online utility
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/binary-to-decimal?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270131&utm_content=binary-to-decimal_facebook
+
+### Instagram Reels
+
+**Title:** Need to convert a value · Binary to Decimal
+
+Need to convert a value? Here is a short, practical demo of Binary to Decimal.
+
+Try a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.
+
+Save this Reel for later, then try the same steps with a non-sensitive example.
+
+Tool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/binary-to-decimal?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270131&utm_content=binary-to-decimal_instagram
+
+Instagram may not make caption URLs tappable; the destination is also recorded separately for tracking.
+
+#HuzaifaTools #NumberTools #QuickTutorial
+
+**Keywords:** Binary to Decimal, Number tool, Huzaifa Tools, binary, to, decimal, quick tutorial, practical tip
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/binary-to-decimal?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270131&utm_content=binary-to-decimal_instagram
+
+**Link placement:** plain-text caption URL; not guaranteed tappable
+
+### YouTube Shorts
+
+**Title:** Need to convert a value | Binary to Decimal #Shorts
+
+Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.
+
+Check the result against the requirements of your task.
+
+Tool page: https://ai-tools-by-huzaifa.vercel.app/binary-to-decimal?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270131&utm_content=binary-to-decimal_youtube
+
+Follow for practical walkthroughs; the tracked tool link is in the description.
+
+#Shorts #HuzaifaTools #NumberTools
+
+**Keywords:** Binary to Decimal, Number tool, Huzaifa Tools, binary, to, decimal, how to, short tutorial
+
+**URL:** https://ai-tools-by-huzaifa.vercel.app/binary-to-decimal?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270131&utm_content=binary-to-decimal_youtube
+
+### Facebook Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Binary to Decimal and show its actual controls. Voiceover: “Here is a quick walkthrough using Binary to Decimal.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Facebook Reels end card. Follow the Huzaifa Tools Page; open the attached tool link to try it. Voiceover: “Follow the Huzaifa Tools Page; open the attached tool link to try it.”
+
+### Instagram Reels storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Binary to Decimal and show its actual controls. Voiceover: “Here is a quick walkthrough using Binary to Decimal.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools Instagram Reels end card. Save this Reel and follow for more practical walkthroughs. Voiceover: “Save this Reel and follow for more practical walkthroughs.”
+
+### YouTube Shorts storyboard
+
+- **0–3s · Retention hook:** Show the everyday task first; keep the tool name off-screen for the opening beat. Voiceover: “Need to convert a value?”
+- **3–7s · Orient:** Open the real Huzaifa Tools page for Binary to Decimal and show its actual controls. Voiceover: “Here is a quick walkthrough using Binary to Decimal.”
+- **7–14s · Demonstrate:** Try a short, non-sensitive example and compare the output with what your task requires. Use only a real, harmless sample and show the actual interface output. Voiceover: “Try a short, non-sensitive example and compare the output with what your task requires.”
+- **14–20s · Teach a check:** Check the result against the requirements of your task. Pause long enough for viewers to read the real result. Voiceover: “Check the result against the requirements of your task.”
+- **20–25s · Useful CTA:** Show the Huzaifa Tools YouTube Shorts end card. Follow for more practical Shorts; open the tracked tool link in the description. Voiceover: “Follow for more practical Shorts; open the tracked tool link in the description.”
+
+**JPEG preview:** assets/2027-01-31-binary-to-decimal.jpg
 
 ---

@@ -1,12 +1,12 @@
 {
-  "id": "2027-01-01-uptime-calculator",
-  "date": "2027-01-01",
+  "id": "2027-01-02-prime-checker",
+  "date": "2027-01-02",
   "version": 2,
   "tool": {
-    "name": "Uptime Calculator",
-    "slug": "uptime-calculator",
-    "category": "Time",
-    "description": "Calculate system uptime."
+    "name": "Prime Number Checker",
+    "slug": "prime-checker",
+    "category": "Number",
+    "description": "Check if a number is prime."
   },
   "lesson": {
     "hook": "Need to convert a value?",
@@ -15,7 +15,7 @@
     "check": "Check the result against the requirements of your task.",
     "takeaway": "Check the result against the requirements of your task.",
     "factualBasis": [
-      "Calculate system uptime."
+      "Check if a number is prime."
     ]
   },
   "score": {
@@ -28,7 +28,7 @@
       "socialMetrics": null,
       "socialMetricsBoost": 0,
       "articleCoverage": {
-        "relatedArticleCount": 1,
+        "relatedArticleCount": 3,
         "editorialGapBoost": 0
       },
       "categoryBalancePenalty": 0
@@ -37,32 +37,42 @@
   "contentAngle": "Original real-interface walkthrough with one concrete verification step; distinguish it from any related long-form guide and do not reuse article prose.",
   "articleReferences": [
     {
-      "title": "Uptime Duration Totals and the Missing Availability Denominator",
-      "slug": "uptime-duration-totals-and-availability-denominator",
-      "primaryKeyword": "uptime calculator"
+      "title": "Factorials: Repeated Products, Rapid Growth and Number Limits",
+      "slug": "factorials-products-growth-and-number-limits",
+      "primaryKeyword": "factorial calculator"
+    },
+    {
+      "title": "Fibonacci Sequences: Starting Values, Term Count and Precision",
+      "slug": "fibonacci-sequence-start-index-and-precision",
+      "primaryKeyword": "fibonacci generator"
+    },
+    {
+      "title": "Check Small Primes with Divisibility Reasoning",
+      "slug": "check-small-primes-with-divisibility-reasoning",
+      "primaryKeyword": "prime number checker"
     }
   ],
-  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_social",
+  "landingPage": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=social&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_social",
   "facebook": {
-    "title": "Convert a value and confirm the output units or format: Uptime Calculator",
+    "title": "Convert a value and confirm the output units or format: Prime Number Checker",
     "hook": "Need to convert a value?",
-    "message": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
-    "caption": "QUICK WALKTHROUGH · Uptime Calculator\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #TimeTools",
+    "message": "QUICK WALKTHROUGH · Prime Number Checker\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #NumberTools",
+    "caption": "QUICK WALKTHROUGH · Prime Number Checker\n\nConvert a value and confirm the output units or format.\n\nTry a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTry one small example and tell us which everyday tool task to explain next.\n\n#HuzaifaTools #NumberTools",
     "keywords": [
-      "Uptime Calculator",
-      "Time tool",
+      "Prime Number Checker",
+      "Number tool",
       "Huzaifa Tools",
-      "uptime",
-      "calculator",
+      "prime",
+      "checker",
       "step by step",
       "online utility"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#TimeTools"
+      "#NumberTools"
     ],
     "cta": "Try one small example and tell us which everyday tool task to explain next.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_facebook",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=facebook&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_facebook",
     "linkPlacement": "Facebook Page link attachment",
     "reelScript": [
       {
@@ -74,8 +84,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+        "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Prime Number Checker."
       },
       {
         "seconds": "7–14",
@@ -98,25 +108,25 @@
     ]
   },
   "instagram": {
-    "title": "Need to convert a value · Uptime Calculator",
+    "title": "Need to convert a value · Prime Number Checker",
     "hook": "Need to convert a value?",
-    "caption": "Need to convert a value? Here is a short, practical demo of Uptime Calculator.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #TimeTools #QuickTutorial",
+    "caption": "Need to convert a value? Here is a short, practical demo of Prime Number Checker.\n\nTry a short, non-sensitive example and compare the output with what your task requires. Check the result against the requirements of your task.\n\nSave this Reel for later, then try the same steps with a non-sensitive example.\n\nTool page (plain-text URL): https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_instagram\n\nInstagram may not make caption URLs tappable; the destination is also recorded separately for tracking.\n\n#HuzaifaTools #NumberTools #QuickTutorial",
     "keywords": [
-      "Uptime Calculator",
-      "Time tool",
+      "Prime Number Checker",
+      "Number tool",
       "Huzaifa Tools",
-      "uptime",
-      "calculator",
+      "prime",
+      "checker",
       "quick tutorial",
       "practical tip"
     ],
     "hashtags": [
       "#HuzaifaTools",
-      "#TimeTools",
+      "#NumberTools",
       "#QuickTutorial"
     ],
     "cta": "Save this Reel for later, then try the same steps with a non-sensitive example.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_instagram",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=instagram&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_instagram",
     "linkPlacement": "plain-text caption URL; not guaranteed tappable",
     "reelScript": [
       {
@@ -128,8 +138,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+        "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Prime Number Checker."
       },
       {
         "seconds": "7–14",
@@ -150,29 +160,29 @@
         "voiceover": "Save this Reel and follow for more practical walkthroughs."
       }
     ],
-    "imagePath": "assets/2027-01-01-uptime-calculator.jpg"
+    "imagePath": "assets/2027-01-02-prime-checker.jpg"
   },
   "youtube": {
     "status": "script_only",
-    "title": "Need to convert a value | Uptime Calculator #Shorts",
+    "title": "Need to convert a value | Prime Number Checker #Shorts",
     "hook": "Need to convert a value?",
-    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #TimeTools",
+    "description": "Convert a value and confirm the output units or format. Try a short, non-sensitive example and compare the output with what your task requires.\n\nCheck the result against the requirements of your task.\n\nTool page: https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_youtube\n\nFollow for practical walkthroughs; the tracked tool link is in the description.\n\n#Shorts #HuzaifaTools #NumberTools",
     "keywords": [
-      "Uptime Calculator",
-      "Time tool",
+      "Prime Number Checker",
+      "Number tool",
       "Huzaifa Tools",
-      "uptime",
-      "calculator",
+      "prime",
+      "checker",
       "how to",
       "short tutorial"
     ],
     "hashtags": [
       "#Shorts",
       "#HuzaifaTools",
-      "#TimeTools"
+      "#NumberTools"
     ],
     "cta": "Follow for practical walkthroughs; the tracked tool link is in the description.",
-    "link": "https://ai-tools-by-huzaifa.vercel.app/uptime-calculator?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270101&utm_content=uptime-calculator_youtube",
+    "link": "https://ai-tools-by-huzaifa.vercel.app/prime-checker?utm_source=youtube&utm_medium=organic_social&utm_campaign=hgs_social_v2_20270102&utm_content=prime-checker_youtube",
     "shortVideoScript": [
       {
         "seconds": "0–3",
@@ -183,8 +193,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+        "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Prime Number Checker."
       },
       {
         "seconds": "7–14",
@@ -228,8 +238,8 @@
       {
         "seconds": "3–7",
         "goal": "Orient",
-        "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-        "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+        "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+        "voiceover": "Here is a quick walkthrough using Prime Number Checker."
       },
       {
         "seconds": "7–14",
@@ -261,8 +271,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Prime Number Checker."
         },
         {
           "seconds": "7–14",
@@ -293,8 +303,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Prime Number Checker."
         },
         {
           "seconds": "7–14",
@@ -325,8 +335,8 @@
         {
           "seconds": "3–7",
           "goal": "Orient",
-          "visual": "Open the real Huzaifa Tools page for Uptime Calculator and show its actual controls.",
-          "voiceover": "Here is a quick walkthrough using Uptime Calculator."
+          "visual": "Open the real Huzaifa Tools page for Prime Number Checker and show its actual controls.",
+          "voiceover": "Here is a quick walkthrough using Prime Number Checker."
         },
         {
           "seconds": "7–14",
@@ -350,13 +360,13 @@
     }
   },
   "asset": {
-    "imagePath": "assets/2027-01-01-uptime-calculator.jpg",
-    "alt": "Uptime Calculator practical walkthrough card for Huzaifa Tools"
+    "imagePath": "assets/2027-01-02-prime-checker.jpg",
+    "alt": "Prime Number Checker practical walkthrough card for Huzaifa Tools"
   },
-  "createdAt": "2026-12-31T20:21:23.862Z",
+  "createdAt": "2027-01-01T20:38:12.477Z",
   "contentHashes": {
-    "facebook": "41559c64",
-    "instagram": "56796602",
-    "youtube": "7803d455"
+    "facebook": "a7403c75",
+    "instagram": "7a089a0",
+    "youtube": "796c7ac6"
   }
 }
